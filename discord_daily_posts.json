@@ -1,145 +1,4 @@
 {
-  "2026-10-28": {
-    "run_state": {
-      "section_headers": {
-        "free": {
-          "message_id": "1565076450598584403",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-10-28T18:55:03.806534+00:00"
-        },
-        "paid": {
-          "message_id": "1565076502218018831",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-10-28T18:55:16.197186+00:00"
-        }
-      },
-      "last_attempt_at_utc": "2026-10-28T18:55:00.517838+00:00",
-      "intro": {
-        "message_id": "1565076438497886369",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-10-28T18:55:02.196421+00:00"
-      },
-      "footer": {
-        "message_id": "1565076562951405681",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-10-28T18:55:30.917399+00:00"
-      },
-      "completed": true,
-      "completed_at_utc": "2026-10-28T18:55:32.124426+00:00"
-    },
-    "items": [
-      {
-        "item_key": "7a1724acb16da7c3",
-        "section": "free",
-        "title": "Unturned",
-        "url": "https://store.steampowered.com/app/304930/",
-        "message_id": "1565076457330577490",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-10-28T18:55:05.987622+00:00",
-        "description": "Unturned is an open-world zombie survival sandbox game. As one of the few not yet turned, you must fight to remain among the living."
-      },
-      {
-        "item_key": "403862495ee9c4f8",
-        "section": "free",
-        "title": "Path of Exile",
-        "url": "https://store.steampowered.com/app/238960/",
-        "message_id": "1565076467698892921",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-10-28T18:55:08.412519+00:00",
-        "description": "You are an Exile, struggling to survive on the dark continent of Wraeclast, as you fight to earn power that will allow you to exact your revenge against those who wronged you. Path of Exile is an online Action RPG set in a dark fantasy world. The game is completely free and will never be pay-to-win."
-      },
-      {
-        "item_key": "155f3cf7f568e8b3",
-        "section": "free",
-        "title": "War Selection",
-        "url": "https://store.steampowered.com/app/1022450/",
-        "message_id": "1565076476695674940",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-10-28T18:55:10.702409+00:00",
-        "description": "War Selection is a compelling RTS game featuring base building, resource extraction and warfare. Evolve from a stone age tribe to a distinct industrial nation with unique game mechanics and battle for supremacy with dozens of players on a unique procedurally generated map."
-      },
-      {
-        "item_key": "6b3fc02e8112cd09",
-        "section": "free",
-        "title": "Goose Goose Duck",
-        "url": "https://store.steampowered.com/app/1568590/",
-        "message_id": "1565076486107435090",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-10-28T18:55:12.659762+00:00",
-        "description": "Goose Goose Duck is a game of social deduction for up to 16 players. Players are separated into different groups that are each assigned a different objective. Complete your team’s objective to win!"
-      },
-      {
-        "item_key": "288c3768c5988af7",
-        "section": "free",
-        "title": "Asphalt Legends",
-        "url": "https://store.steampowered.com/app/1815780/",
-        "message_id": "1565076494382796811",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-10-28T18:55:14.488861+00:00",
-        "description": "Spark your competitive soul with Asphalt Legends and feel the collective heartbeat of the road! Join forces with other players to speed through intense arcade races, perform jaw-dropping stunts, and charge towards victory while driving the finest hypercars!"
-      },
-      {
-        "item_key": "347cc4d21236c756",
-        "section": "paid",
-        "title": "Chained Beasts",
-        "url": "https://store.steampowered.com/app/3569420/",
-        "message_id": "1565076509318717570",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-10-28T18:55:20.646083+00:00",
-        "description": "Chained Beasts is a 1-4 player co-op gladiator roguelike. Fight chaotic battles chained to your friends. Use your chains or the arena to beat up foes in creative ways and win over the bloodthirsty crowd. Endure physical and mental injuries to defeat fearsome bosses and survive the day."
-      },
-      {
-        "item_key": "50354b8b2694a93b",
-        "section": "paid",
-        "title": "CRACK",
-        "url": "https://store.steampowered.com/app/4312190/",
-        "message_id": "1565076527882702928",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-10-28T18:55:22.544277+00:00",
-        "description": "Why is there a giant egg in this lab? Your job is simple: crack it open. Don't ask questions. CRACK is a 1-4 player co-op incremental adventure about uncovering what's inside a mysterious giant egg."
-      },
-      {
-        "item_key": "22195408a36c31b8",
-        "section": "paid",
-        "title": "PAO PAO",
-        "url": "https://store.steampowered.com/app/3024130/",
-        "message_id": "1565076535948611766",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-10-28T18:55:24.456564+00:00",
-        "description": "Welcome to PAO PAO! Discover a cozy seaside town full of little joys! Play solo or in co-op with up to three friends. Cook delicious meals, go fishing, grow crops, and create a home of your own by the sea."
-      },
-      {
-        "item_key": "168ceae0df7be7d9",
-        "section": "paid",
-        "title": "Rust",
-        "url": "https://store.steampowered.com/app/252490/",
-        "message_id": "1565076543825379441",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-10-28T18:55:26.279369+00:00",
-        "description": "The only aim in Rust is to survive. Everything wants you to die - the island’s wildlife, other inhabitants, the environment, and other survivors. Do whatever it takes to last another night."
-      },
-      {
-        "item_key": "9e0e1e52ebc99a54",
-        "section": "paid",
-        "title": "The Outlast Trials",
-        "url": "https://store.steampowered.com/app/1304930/",
-        "message_id": "1565076551131734229",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-10-28T18:55:27.972891+00:00",
-        "description": "Red Barrels invites you to experience mind-numbing terror, this time with friends. Whether you go through the trials alone or in teams, if you survive long enough and complete the therapy, Murkoff will happily let you leave… but will you be the same?"
-      }
-    ]
-  },
   "2026-10-29": {
     "run_state": {
       "section_headers": {
@@ -4191,6 +4050,163 @@
         "source_type": "paid_under_20",
         "posted_at": "2026-11-27T22:09:36.880516+00:00",
         "description": "SHRED A BILLION is a first-person incremental game about a mountain of money! Grab bills by hand, scoop them with a bucket, level up and feed a billion dollars to the shredder. Only 999,999,999 bills left to go!"
+      }
+    ]
+  },
+  "2026-11-28": {
+    "run_state": {
+      "section_headers": {
+        "demo_playtest": {
+          "message_id": "1576341841245110443",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-11-28T20:59:42.224489+00:00"
+        },
+        "free": {
+          "message_id": "1576341855057084578",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-11-28T20:59:45.670232+00:00"
+        },
+        "paid": {
+          "message_id": "1576341914444239041",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-11-28T20:59:59.991025+00:00"
+        }
+      },
+      "last_attempt_at_utc": "2026-11-28T20:59:38.681490+00:00",
+      "intro": {
+        "message_id": "1576341827911684127",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-11-28T20:59:40.650400+00:00"
+      },
+      "footer": {
+        "message_id": "1576341968332652675",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-11-28T21:00:12.700472+00:00"
+      },
+      "completed": true,
+      "completed_at_utc": "2026-11-28T21:00:13.985134+00:00"
+    },
+    "items": [
+      {
+        "item_key": "0c474883904cc39e",
+        "section": "demo_playtest",
+        "title": "Hawthorn Proof-of-Concept Demo",
+        "url": "https://store.steampowered.com/app/4787870/",
+        "message_id": "1576341847792681062",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_demo_playtest",
+        "posted_at": "2026-11-28T20:59:43.931212+00:00",
+        "description": "Former developers from Bethesda, BioWare, and Naughty Dog bring you a sandbox RPG realm of anthropomorphic animals and fairy creatures. Play co-op or solo as you build a village of memorable NPCs, farm, craft, explore, and celebrate the seasons in an ever-changing world bigger than you."
+      },
+      {
+        "item_key": "97d163a3892a14c2",
+        "section": "free",
+        "title": "Poker Master - Texas Hold'em, Roulette, Blackjack, Baccarat, Omaha, Slots, Teen Patti, Mahjong, Landlord, Showhand, Bullfighting, Chinese poker",
+        "url": "https://store.steampowered.com/app/994910/",
+        "message_id": "1576341862619545602",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-11-28T20:59:48.414553+00:00",
+        "description": "Free chips!Including Texas Hold'em, Slots, Blackjack, Teen Patti, Omaha, Baccarat, Roulette, Mahjong, Landlord and more poker games."
+      },
+      {
+        "item_key": "639965f044516bb7",
+        "section": "free",
+        "title": "Marbles on Stream",
+        "url": "https://store.steampowered.com/app/1170970/",
+        "message_id": "1576341874040381470",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-11-28T20:59:50.587628+00:00",
+        "description": "The marble racing game your chat plays with you. Viewers type !play to drop in as their own marble, then race, battle, tilt and survive across dozens of tracks and modes. Stream it to your community, race on your own, or team up with friends. Free to play. Let's roll!"
+      },
+      {
+        "item_key": "1563beed7e9db9f8",
+        "section": "free",
+        "title": "FrontWars",
+        "url": "https://store.steampowered.com/app/4002270/",
+        "message_id": "1576341883259584573",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-11-28T20:59:54.085166+00:00",
+        "description": "FrontWars is a free-to-play multiplayer strategy game where hundreds of players battle for global domination! Build alliances, command armies, grow your economy, and unleash nuclear strikes to wipe your rivals off the map. No pay-to-win: only the strongest will rule the world."
+      },
+      {
+        "item_key": "155f3cf7f568e8b3",
+        "section": "free",
+        "title": "War Selection",
+        "url": "https://store.steampowered.com/app/1022450/",
+        "message_id": "1576341897562038482",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-11-28T20:59:55.927475+00:00",
+        "description": "War Selection is a compelling RTS game featuring base building, resource extraction and warfare. Evolve from a stone age tribe to a distinct industrial nation with unique game mechanics and battle for supremacy with dozens of players on a unique procedurally generated map."
+      },
+      {
+        "item_key": "ad87be601591caf7",
+        "section": "free",
+        "title": "Idle Clans",
+        "url": "https://store.steampowered.com/app/2103530/",
+        "message_id": "1576341905426350140",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-11-28T20:59:58.080101+00:00",
+        "description": "Idle Clans offers the classic MMORPG grind and experience we all know and love, but in a way that respects your time. Dozens of skills, clans, a player-driven economy, quests, bosses, raids and more. Frequently updated and shaped by the community."
+      },
+      {
+        "item_key": "a1f3607f408fcd54",
+        "section": "paid",
+        "title": "Deep Dish Dungeon",
+        "url": "https://store.steampowered.com/app/2871520/",
+        "message_id": "1576341922312622263",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-11-28T21:00:01.686860+00:00",
+        "description": "A survival exploration game where you navigate through a puzzly hand-crafted dungeon, with metroidvania and crafting elements. Unravel the enigmas of the dungeon’s depths solo or online co-op multiplayer."
+      },
+      {
+        "item_key": "3de2f752cefeb15c",
+        "section": "paid",
+        "title": "the cabin game",
+        "url": "https://store.steampowered.com/app/4406280/",
+        "message_id": "1576341929518440648",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-11-28T21:00:03.586109+00:00",
+        "description": "the cabin game is a 1-4 player, chaotic horror game where you are trapped inside a cabin and the only way out is through a game of cards. Just beware, as the cards you play have a surprising twist on this humble abode..."
+      },
+      {
+        "item_key": "de297b2fb39ed4c6",
+        "section": "paid",
+        "title": "Rekindled: Cozy Tavern Life",
+        "url": "https://store.steampowered.com/app/4156500/",
+        "message_id": "1576341937877950635",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-11-28T21:00:06.855052+00:00",
+        "description": "Rekindled is a co-op tavern game with a twist - there's no stress! Forage, Fish, Farm and Cook at your own pace, then decorate your dishes and tavern before welcoming your customers in."
+      },
+      {
+        "item_key": "7cbb99bf092cb898",
+        "section": "paid",
+        "title": "Squad",
+        "url": "https://store.steampowered.com/app/393380/",
+        "message_id": "1576341951177822339",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-11-28T21:00:08.882733+00:00",
+        "description": "Squad is a tactical FPS that provides authentic combat experiences through teamwork, communication, and realistic combat. It bridges the gap between arcade shooter and military realism with 100-player battles, combined-arms warfare, and base building."
+      },
+      {
+        "item_key": "65a7f77f97f0f2e5",
+        "section": "paid",
+        "title": "Need for Speed™ Heat",
+        "url": "https://store.steampowered.com/app/1222680/",
+        "message_id": "1576341959444799642",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-11-28T21:00:10.749904+00:00",
+        "description": "Hustle by day and risk it all at night in Need for Speed™ Heat Deluxe Edition, a white-knuckle street racer, where the lines of the law fade as the sun starts to set."
       }
     ]
   }
