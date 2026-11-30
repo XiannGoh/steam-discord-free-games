@@ -1,145 +1,4 @@
 {
-  "2026-10-29": {
-    "run_state": {
-      "section_headers": {
-        "free": {
-          "message_id": "1565441150687383656",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-10-29T19:04:15.161660+00:00"
-        },
-        "paid": {
-          "message_id": "1565441201417490453",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-10-29T19:04:27.438713+00:00"
-        }
-      },
-      "last_attempt_at_utc": "2026-10-29T19:04:12.099510+00:00",
-      "intro": {
-        "message_id": "1565441140071596127",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-10-29T19:04:13.450774+00:00"
-      },
-      "footer": {
-        "message_id": "1565441255293587549",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-10-29T19:04:40.414212+00:00"
-      },
-      "completed": true,
-      "completed_at_utc": "2026-10-29T19:04:41.619102+00:00"
-    },
-    "items": [
-      {
-        "item_key": "639965f044516bb7",
-        "section": "free",
-        "title": "Marbles on Stream",
-        "url": "https://store.steampowered.com/app/1170970/",
-        "message_id": "1565441157775757450",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-10-29T19:04:17.123390+00:00",
-        "description": "The marble racing game your chat plays with you. Viewers type !play to drop in as their own marble, then race, battle, tilt and survive across dozens of tracks and modes. Stream it to your community, race on your own, or team up with friends. Free to play. Let's roll!"
-      },
-      {
-        "item_key": "97d163a3892a14c2",
-        "section": "free",
-        "title": "Poker Master - Texas Hold'em, Roulette, Blackjack, Baccarat, Omaha, Slots, Teen Patti, Mahjong, Landlord, Showhand, Bullfighting, Chinese poker",
-        "url": "https://store.steampowered.com/app/994910/",
-        "message_id": "1565441165761708225",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-10-29T19:04:18.983280+00:00",
-        "description": "Free chips!Including Texas Hold'em, Slots, Blackjack, Teen Patti, Omaha, Baccarat, Roulette, Mahjong, Landlord and more poker games."
-      },
-      {
-        "item_key": "88465a6d5ff5c917",
-        "section": "free",
-        "title": "WAKFU",
-        "url": "https://store.steampowered.com/app/215080/",
-        "message_id": "1565441173911244914",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-10-29T19:04:20.935030+00:00",
-        "description": "Immerse yourself in the WAKFU universe with this free to play MMORPG. Select your class, travel the world, meet adventurers to challenge powerful monsters in epic turn-based battles.Participate in the kingdom’s economy and politics and create your own legend!"
-      },
-      {
-        "item_key": "ad87be601591caf7",
-        "section": "free",
-        "title": "Idle Clans",
-        "url": "https://store.steampowered.com/app/2103530/",
-        "message_id": "1565441181867970672",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-10-29T19:04:23.476522+00:00",
-        "description": "Idle Clans offers the classic MMORPG grind and experience we all know and love, but in a way that respects your time. Dozens of skills, clans, a player-driven economy, quests, bosses, raids and more. Frequently updated and shaped by the community."
-      },
-      {
-        "item_key": "f9d2fea77b1c976f",
-        "section": "free",
-        "title": "Champions Online",
-        "url": "https://store.steampowered.com/app/9880/",
-        "message_id": "1565441192689274981",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-10-29T19:04:25.494275+00:00",
-        "description": "Grab your cape and defend Millennium City in this comic book-style action MMORPG! Design your hero and costume from thousands of costume pieces, face super-villains like Dr. Destroyer, and create your own unique nemesis."
-      },
-      {
-        "item_key": "34759c5b9757946c",
-        "section": "paid",
-        "title": "Gunfire Reborn",
-        "url": "https://store.steampowered.com/app/1217060/",
-        "message_id": "1565441209256771694",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-10-29T19:04:29.275725+00:00",
-        "description": "Gunfire Reborn is a level-based adventure game featuring FPS, Roguelite and RPG. Players can control heroes with various abilities to experience diverse Build gameplay, use various weapons to explore procedurally-generated levels. You can play the game alone, or join 4-player coop."
-      },
-      {
-        "item_key": "3dfbd7d7c138a06e",
-        "section": "paid",
-        "title": "Funnel Runners",
-        "url": "https://store.steampowered.com/app/3712080/",
-        "message_id": "1565441216987009236",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-10-29T19:04:31.305238+00:00",
-        "description": "Trapped in a doomed city, you and up to 7 friends must scavenge parts, fix your van, and escape the brutal tornado that approaches. A first-person co-op survival game with escalating disasters and total environmental destruction."
-      },
-      {
-        "item_key": "3cc326090564e109",
-        "section": "paid",
-        "title": "Machine Party",
-        "url": "https://store.steampowered.com/app/4108000/",
-        "message_id": "1565441225904095322",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-10-29T19:04:33.595152+00:00",
-        "description": "Machine Party is a collection of violent party games where failure is lethal. Gather your friends and endure high stakes situations to prove your life is worth more than theirs. Survival is unlikely."
-      },
-      {
-        "item_key": "194c5df3c112d740",
-        "section": "paid",
-        "title": "Deep Rock Galactic",
-        "url": "https://store.steampowered.com/app/548430/",
-        "message_id": "1565441235601330330",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-10-29T19:04:35.991450+00:00",
-        "description": "Deep Rock Galactic is a 1-4 player co-op FPS featuring dwarven space miners, procedurally-generated destructible environments, and endless hordes of alien monsters. Explore cave systems, mine for minerals, and work together to survive!"
-      },
-      {
-        "item_key": "2510430facc87c1f",
-        "section": "paid",
-        "title": "Cat Mail Co.",
-        "url": "https://store.steampowered.com/app/4380490/",
-        "message_id": "1565441245050835087",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-10-29T19:04:38.078174+00:00",
-        "description": "Run a cozy cat post office. Sort and deliver parcels from the daily boat, organizing everything your way. At night, the moon reveals hidden truths about packages. Clear a strange backlog, help locals, and unlock new abilities and destinations."
-      }
-    ]
-  },
   "2026-10-30": {
     "run_state": {
       "section_headers": {
@@ -4207,6 +4066,147 @@
         "source_type": "paid_under_20",
         "posted_at": "2026-11-28T21:00:10.749904+00:00",
         "description": "Hustle by day and risk it all at night in Need for Speed™ Heat Deluxe Edition, a white-knuckle street racer, where the lines of the law fade as the sun starts to set."
+      }
+    ]
+  },
+  "2026-11-29": {
+    "run_state": {
+      "section_headers": {
+        "free": {
+          "message_id": "1576709895645040793",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-11-29T21:22:13.888562+00:00"
+        },
+        "paid": {
+          "message_id": "1576709954683932883",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-11-29T21:22:27.351695+00:00"
+        }
+      },
+      "last_attempt_at_utc": "2026-11-29T21:22:09.859438+00:00",
+      "intro": {
+        "message_id": "1576709883179438121",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-11-29T21:22:11.601129+00:00"
+      },
+      "footer": {
+        "message_id": "1576710019469279492",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-11-29T21:22:42.914606+00:00"
+      },
+      "completed": true,
+      "completed_at_utc": "2026-11-29T21:22:44.120340+00:00"
+    },
+    "items": [
+      {
+        "item_key": "215024575597e491",
+        "section": "free",
+        "title": "Digimon Masters Online",
+        "url": "https://store.steampowered.com/app/537180/",
+        "message_id": "1576709905073570022",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-11-29T21:22:16.598202+00:00",
+        "description": "DMO is MMO featuring the ever-popular Digimon franchise. This long awaited game will feature a deeper RPG experience, enhanced graphics and adrenaline-pumping real-time combat. Both new and long-time Digimon fans can now immerse themselves into this new epic adventure with their very own Digimons."
+      },
+      {
+        "item_key": "b5af5604704bda00",
+        "section": "free",
+        "title": "Fate War",
+        "url": "https://store.steampowered.com/app/3581600/",
+        "message_id": "1576709916536873110",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-11-29T21:22:18.859764+00:00",
+        "description": "2025's latest epic strategy simulation game! Lead your Tribe in a vast world with dynamic seasons. Survive using your wit and uncover the secrets of a lost god."
+      },
+      {
+        "item_key": "dcfb1af7202023a9",
+        "section": "free",
+        "title": "Tanki Online",
+        "url": "https://store.steampowered.com/app/562010/",
+        "message_id": "1576709926338957522",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-11-29T21:22:21.346407+00:00",
+        "description": "Tanki Online is the free-to-play MMO-shooter with real-time PvP-battles. Throw yourself into furious tank battles shoulder to shoulder with other living players and master your skills – destroy enemy tanks, customize your futuristic armored vehicle and compete with tankers from all over the world."
+      },
+      {
+        "item_key": "cadc257b39432194",
+        "section": "free",
+        "title": "War Planet Online: Global Conquest",
+        "url": "https://store.steampowered.com/app/719640/",
+        "message_id": "1576709936191115405",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-11-29T21:22:23.468739+00:00",
+        "description": "Build your army, dominate your region and lead your alliance to conquer the globe!"
+      },
+      {
+        "item_key": "daf051a30c11f8df",
+        "section": "free",
+        "title": "SWORD OF JUSTICE",
+        "url": "https://store.steampowered.com/app/2782500/",
+        "message_id": "1576709945083044033",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-11-29T21:22:25.717901+00:00",
+        "description": "“Sword of Justice” is sparking a rebellion against outdated RPG builds! This groundbreaking Open World MMO defies tradition with stunning visuals and an immersive, lifelike atmosphere that deeply influences the game world. Step into \"The Pulsing Martial World\" and experience its breath-taking allure"
+      },
+      {
+        "item_key": "3f075733622b4252",
+        "section": "paid",
+        "title": "Overcooked! All You Can Eat",
+        "url": "https://store.steampowered.com/app/1243830/",
+        "message_id": "1576709961717911794",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-11-29T21:22:29.373848+00:00",
+        "description": "Experience all the Onion Kingdom has to offer, Overcooked! 1 & 2 infused with 4k goodness running at a smooth 60 FPS. Fully remastered and cooked up from scratch. Enjoy 200+ levels (22 new) and 80+ chefs (3 new), this is the ultimate Overcooked! experience."
+      },
+      {
+        "item_key": "fc3303a67cab4f26",
+        "section": "paid",
+        "title": "Guild Wars® Reforged",
+        "url": "https://store.steampowered.com/app/29720/",
+        "message_id": "1576709970177556550",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-11-29T21:22:31.282656+00:00",
+        "description": "Step into Guild Wars Reforged, the award-winning online roleplaying game enjoyed by millions, now re-energized with system enhancements and Steam Deck verified. Experience the complete saga— from the fall of Ascalon to the desperate stand against Nightfall. Your adventure is just getting started!"
+      },
+      {
+        "item_key": "ba330d77dd4afb4a",
+        "section": "paid",
+        "title": "Plants vs. Zombies™ Garden Warfare 2: Deluxe Edition",
+        "url": "https://store.steampowered.com/app/1922560/",
+        "message_id": "1576709978612437134",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-11-29T21:22:35.949481+00:00",
+        "description": "Ready the Peashooters and prepare for the craziest, funniest shooter in the universe: Plants vs. Zombies Garden Warfare 2."
+      },
+      {
+        "item_key": "0f1e409befc2afe0",
+        "section": "paid",
+        "title": "OPERATOR",
+        "url": "https://store.steampowered.com/app/1913370/",
+        "message_id": "1576709997595861103",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-11-29T21:22:37.758654+00:00",
+        "description": "In OPERATOR, you will play as an elite Tier 1 operator undergoing dangerous clandestine operations all over the globe. With a strategic, measured, and unforgiving style of gameplay. You are the tactical advantage, Good luck."
+      },
+      {
+        "item_key": "f3aa470bb2fa04b6",
+        "section": "paid",
+        "title": "Among Us",
+        "url": "https://store.steampowered.com/app/945360/",
+        "message_id": "1576710005326090312",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-11-29T21:22:40.165819+00:00",
+        "description": "An online and local party game of teamwork and betrayal for 4-15 players...in space!"
       }
     ]
   }
