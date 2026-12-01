@@ -1,145 +1,4 @@
 {
-  "2026-10-30": {
-    "run_state": {
-      "section_headers": {
-        "free": {
-          "message_id": "1565797340705726590",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-10-30T18:39:37.707822+00:00"
-        },
-        "paid": {
-          "message_id": "1565797394501607585",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-10-30T18:39:50.183299+00:00"
-        }
-      },
-      "last_attempt_at_utc": "2026-10-30T18:39:35.080615+00:00",
-      "intro": {
-        "message_id": "1565797332627488820",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-10-30T18:39:35.729681+00:00"
-      },
-      "footer": {
-        "message_id": "1565797443650457681",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-10-30T18:40:01.942794+00:00"
-      },
-      "completed": true,
-      "completed_at_utc": "2026-10-30T18:40:03.147621+00:00"
-    },
-    "items": [
-      {
-        "item_key": "df8ba87011407b3a",
-        "section": "free",
-        "title": "Soulworker",
-        "url": "https://store.steampowered.com/app/1377580/",
-        "message_id": "1565797349190803539",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-10-30T18:39:40.388893+00:00",
-        "description": "Fierce emotions help fuel SoulWorkers to save the world from the devastated scene of a post-apocalyptic world. In a world where only dark devastation reigns – you are the only SoulWorker to come to the rescue."
-      },
-      {
-        "item_key": "af1ad76bff5b73bf",
-        "section": "free",
-        "title": "Wurm Online",
-        "url": "https://store.steampowered.com/app/1179680/",
-        "message_id": "1565797360037273790",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-10-30T18:39:42.796819+00:00",
-        "description": "A sandbox MMORPG that has pushed the boundaries on what it means to be open world and stood the test of time. Dig, mine, shape the world around you and make your lasting mark!"
-      },
-      {
-        "item_key": "cadc257b39432194",
-        "section": "free",
-        "title": "War Planet Online: Global Conquest",
-        "url": "https://store.steampowered.com/app/719640/",
-        "message_id": "1565797369797419041",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-10-30T18:39:44.994514+00:00",
-        "description": "Build your army, dominate your region and lead your alliance to conquer the globe!"
-      },
-      {
-        "item_key": "7db9c3356cee2d5c",
-        "section": "free",
-        "title": "Alien Swarm: Reactive Drop",
-        "url": "https://store.steampowered.com/app/563560/",
-        "message_id": "1565797379322417232",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-10-30T18:39:46.821232+00:00",
-        "description": "Co-operative top-down shooter game available for free. An epic bug hunt featuring a unique blend of co-op play and squad-level tactics."
-      },
-      {
-        "item_key": "daf051a30c11f8df",
-        "section": "free",
-        "title": "SWORD OF JUSTICE",
-        "url": "https://store.steampowered.com/app/2782500/",
-        "message_id": "1565797387027480576",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-10-30T18:39:48.593708+00:00",
-        "description": "“Sword of Justice” is sparking a rebellion against outdated RPG builds! This groundbreaking Open World MMO defies tradition with stunning visuals and an immersive, lifelike atmosphere that deeply influences the game world. Step into \"The Pulsing Martial World\" and experience its breath-taking allure"
-      },
-      {
-        "item_key": "0a3131c82bf3b292",
-        "section": "paid",
-        "title": "Catch Meow If You Can",
-        "url": "https://store.steampowered.com/app/4306070/",
-        "message_id": "1565797401082593400",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-10-30T18:39:52.013857+00:00",
-        "description": "An online co-op survival game for up to 4 players. Play as a famous, award-winning cat. While the owner is away, different types of burglars invade the mansion. Explore dark rooms, solve puzzles, outsmart intruders, fight back, and escape without getting caught."
-      },
-      {
-        "item_key": "3b5bdd4b5b3f4523",
-        "section": "paid",
-        "title": "Punch Upon a Time",
-        "url": "https://store.steampowered.com/app/4485570/",
-        "message_id": "1565797408796057690",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-10-30T18:39:53.955926+00:00",
-        "description": "Punch Upon a Time is a team-based party fighter inspired by Smash Bros where you take on rounds of modes, mini-games, and combat alongside your friends. Assemble a squad of the biggest fairy tale names to punch, dunk, fly, score, and sumo your way to victory as the LAST TEAM STANDING."
-      },
-      {
-        "item_key": "631233dcdbffe64c",
-        "section": "paid",
-        "title": "MIMESIS",
-        "url": "https://store.steampowered.com/app/2827200/",
-        "message_id": "1565797416987533415",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-10-30T18:39:55.922231+00:00",
-        "description": "A 4-player online co-op survival horror game. Avoid the contaminated rain, gather scrap and get back to the tram. Monsters that copy your friends' voices and behavior, and many other threats, stand in your way. Gear up and stick together to survive."
-      },
-      {
-        "item_key": "b67184607615fae4",
-        "section": "paid",
-        "title": "Benny's Backrooms",
-        "url": "https://store.steampowered.com/app/2562390/",
-        "message_id": "1565797425547841756",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-10-30T18:39:58.327151+00:00",
-        "description": "A co-op horror where you and your friends (if applicable) explore a seemingly infinite expanse of eerie creature-infested liminal spaces, armed only with a glorified vacuum and specialized equipment to help you locate and extract a rare substance in the name of science."
-      },
-      {
-        "item_key": "eb3bc8b84efbea79",
-        "section": "paid",
-        "title": "Burglin' Gnomes",
-        "url": "https://store.steampowered.com/app/3844970/",
-        "message_id": "1565797435178098839",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-10-30T18:40:00.158992+00:00",
-        "description": "An online Co-op game about breaking into houses and causing havoc as a tiny gnome. Avoid danger, repurpose stolen household items, and complete tasks to meet the High-Gnome’s demands. Craft equipment and upgrade your home to make your missions easier and more successful."
-      }
-    ]
-  },
   "2026-10-31": {
     "run_state": {
       "section_headers": {
@@ -4207,6 +4066,147 @@
         "source_type": "paid_under_20",
         "posted_at": "2026-11-29T21:22:40.165819+00:00",
         "description": "An online and local party game of teamwork and betrayal for 4-15 players...in space!"
+      }
+    ]
+  },
+  "2026-12-01": {
+    "run_state": {
+      "section_headers": {
+        "free": {
+          "message_id": "1577168662303871037",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-01T03:45:11.838504+00:00"
+        },
+        "paid": {
+          "message_id": "1577168715835772979",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-01T03:45:24.567348+00:00"
+        }
+      },
+      "last_attempt_at_utc": "2026-12-01T03:45:06.644033+00:00",
+      "intro": {
+        "message_id": "1577168643052277904",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-01T03:45:10.109750+00:00"
+      },
+      "footer": {
+        "message_id": "1577168765609713816",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-01T03:45:36.537658+00:00"
+      },
+      "completed": true,
+      "completed_at_utc": "2026-12-01T03:45:37.741118+00:00"
+    },
+    "items": [
+      {
+        "item_key": "15d94962f28fe1b6",
+        "section": "free",
+        "title": "[2.0.3] MEH 🖥️",
+        "url": "https://store.steampowered.com/app/3065090/",
+        "message_id": "1577168669400629442",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-01T03:45:14.006448+00:00",
+        "description": "Meh is a game where you click on a computer to earn random computers from time to time. Collect them all!"
+      },
+      {
+        "item_key": "4c250c8ac610233e",
+        "section": "free",
+        "title": "Hot Meals Fast Wheels - Prologue",
+        "url": "https://store.steampowered.com/app/5167810/",
+        "message_id": "1577168678682763314",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-01T03:45:16.062608+00:00",
+        "description": "A co-op cooking game where small mistakes quickly turn into chaos. Go shopping, cook in your food truck, and drive through the city to deliver orders on time."
+      },
+      {
+        "item_key": "6a20104c09d6f033",
+        "section": "free",
+        "title": "Habbo Hotel: Origins",
+        "url": "https://store.steampowered.com/app/3809900/",
+        "message_id": "1577168686970568777",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-01T03:45:18.357803+00:00",
+        "description": "Habbo, as you remember it, now with everything it never had. Build rooms with free furniture in Creative, light them your way and hear the lamps click on. Catch fish, earn furniture and grow your own garden in the pixel hotel. Free to play."
+      },
+      {
+        "item_key": "a07d33379c8da5d8",
+        "section": "free",
+        "title": "Pixel Puzzles Ultimate Jigsaw Puzzles",
+        "url": "https://store.steampowered.com/app/351030/",
+        "message_id": "1577168696848293909",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-01T03:45:20.533355+00:00",
+        "description": "The Number 1 Jigsaw Puzzle Game."
+      },
+      {
+        "item_key": "aff21777cabefb9a",
+        "section": "free",
+        "title": "Nova: Space Armada",
+        "url": "https://store.steampowered.com/app/1108270/",
+        "message_id": "1577168706151252049",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-01T03:45:22.857289+00:00",
+        "description": "An exceptional sci-fi strategy game based on space adventure as its core."
+      },
+      {
+        "item_key": "200d78a98da95e85",
+        "section": "paid",
+        "title": "Finals Week ✍🏻",
+        "url": "https://store.steampowered.com/app/4715160/",
+        "message_id": "1577168722785865750",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-01T03:45:26.706681+00:00",
+        "description": "A 1-4 player co-op cheating simulator where you and your friends try to survive the final week of exams. Steal answers, elude the teacher, and use every tool in your cheating arsenal to graduate from school without studying a single page."
+      },
+      {
+        "item_key": "34759c5b9757946c",
+        "section": "paid",
+        "title": "Gunfire Reborn",
+        "url": "https://store.steampowered.com/app/1217060/",
+        "message_id": "1577168731686043759",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-01T03:45:28.806521+00:00",
+        "description": "Gunfire Reborn is a level-based adventure game featuring FPS, Roguelite and RPG. Players can control heroes with various abilities to experience diverse Build gameplay, use various weapons to explore procedurally-generated levels. You can play the game alone, or join 4-player coop."
+      },
+      {
+        "item_key": "eb3bc8b84efbea79",
+        "section": "paid",
+        "title": "Burglin' Gnomes",
+        "url": "https://store.steampowered.com/app/3844970/",
+        "message_id": "1577168740603142237",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-01T03:45:30.621996+00:00",
+        "description": "An online Co-op game about breaking into houses and causing havoc as a tiny gnome. Avoid danger, repurpose stolen household items, and complete tasks to meet the High-Gnome’s demands. Craft equipment and upgrade your home to make your missions easier and more successful."
+      },
+      {
+        "item_key": "3dfbd7d7c138a06e",
+        "section": "paid",
+        "title": "Funnel Runners",
+        "url": "https://store.steampowered.com/app/3712080/",
+        "message_id": "1577168748341895239",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-01T03:45:32.589907+00:00",
+        "description": "Trapped in a doomed city, you and up to 7 friends must scavenge parts, fix your van, and escape the brutal tornado that approaches. A first-person co-op survival game with escalating disasters and total environmental destruction."
+      },
+      {
+        "item_key": "32ee86ed44818c2c",
+        "section": "paid",
+        "title": "Injustice™ 2",
+        "url": "https://store.steampowered.com/app/627270/",
+        "message_id": "1577168756558401576",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-01T03:45:34.568043+00:00",
+        "description": "Build and power up the ultimate version of your favourite DC legends in INJUSTICE 2. This is your Legend. Your Journey. Your Injustice."
       }
     ]
   }
