@@ -4213,6 +4213,11 @@
         "posted_at": "2026-12-02T11:44:43.431294+00:00",
         "description": "Avengers Assemble! The best-selling LEGO® MARVEL videogame franchise returns with a new action-packed, Super Hero adventure."
       }
-    ]
+    ],
+    "winners_state": {
+      "status": "skipped",
+      "skipped_reason": "no_eligible_winners",
+      "updated_at_utc": "2026-12-02T17:59:23.457987+00:00"
+    }
   }
 }
