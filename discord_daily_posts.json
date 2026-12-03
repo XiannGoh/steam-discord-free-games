@@ -4262,6 +4262,11 @@
         "posted_at": "2026-12-03T15:44:34.938262+00:00",
         "description": "You're a robot that was left behind to clean up all of humanity's trash. Break down trash piece by piece and recycle them into tools, upgrades and a whole crew of helper bots. Stack up all the trash and restore the planet in this physics-driven incremental game. Play solo or invite up to 2 friends."
       }
-    ]
+    ],
+    "winners_state": {
+      "status": "skipped",
+      "skipped_reason": "no_eligible_winners",
+      "updated_at_utc": "2026-12-03T21:58:05.449923+00:00"
+    }
   }
 }
