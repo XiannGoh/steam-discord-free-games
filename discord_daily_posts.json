@@ -1,145 +1,4 @@
 {
-  "2026-10-31": {
-    "run_state": {
-      "section_headers": {
-        "free": {
-          "message_id": "1566146084366057505",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-10-31T17:45:24.458354+00:00"
-        },
-        "paid": {
-          "message_id": "1566146136023113909",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-10-31T17:45:37.468095+00:00"
-        }
-      },
-      "last_attempt_at_utc": "2026-10-31T17:45:20.059175+00:00",
-      "intro": {
-        "message_id": "1566146068092297298",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-10-31T17:45:22.735830+00:00"
-      },
-      "footer": {
-        "message_id": "1566146194231525487",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-10-31T17:45:50.942022+00:00"
-      },
-      "completed": true,
-      "completed_at_utc": "2026-10-31T17:45:52.146745+00:00"
-    },
-    "items": [
-      {
-        "item_key": "0f825384f112e585",
-        "section": "free",
-        "title": "Stellar Odyssey",
-        "url": "https://store.steampowered.com/app/4629900/",
-        "message_id": "1566146091261501632",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-10-31T17:45:26.856256+00:00",
-        "description": "An Idle Space MMORPG where you progress at your own pace, but the universe is built together. Explore a procedural galaxy of nearly 50 million star systems alone — or join a Squadron to pool resources, raise space stations, upgrade shared buildings, and expand across the stars as one."
-      },
-      {
-        "item_key": "8b1e7c45a2c5866c",
-        "section": "free",
-        "title": "Romans: Age of Caesar",
-        "url": "https://store.steampowered.com/app/872570/",
-        "message_id": "1566146102791639051",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-10-31T17:45:28.951484+00:00",
-        "description": "Build Rome Together! A co-operative grand strategy MMO from a team of veteran city builders, Romans: Age of Caesar is the latest historical strategy game from Firefly Studios."
-      },
-      {
-        "item_key": "5a9891a252b8d794",
-        "section": "free",
-        "title": "Dungeon Crusher: Soul Hunters",
-        "url": "https://store.steampowered.com/app/842980/",
-        "message_id": "1566146110391848960",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-10-31T17:45:30.766530+00:00",
-        "description": "A social multiplayer incremental idle rpg with clans, PvP arenas, a wonderful 3d fantasy world with a story/missions and much more."
-      },
-      {
-        "item_key": "6a20104c09d6f033",
-        "section": "free",
-        "title": "Habbo Hotel: Origins",
-        "url": "https://store.steampowered.com/app/3809900/",
-        "message_id": "1566146118255902771",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-10-31T17:45:32.956677+00:00",
-        "description": "Habbo, as you remember it, now with everything it never had. Build rooms with free furniture in Creative, light them your way and hear the lamps click on. Catch fish, earn furniture and grow your own garden in the pixel hotel. Free to play."
-      },
-      {
-        "item_key": "255b54dad4abc785",
-        "section": "free",
-        "title": "Mimic2 - Idle MMORPG",
-        "url": "https://store.steampowered.com/app/5191970/",
-        "message_id": "1566146127428985043",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-10-31T17:45:34.945964+00:00",
-        "description": "An idle incremental MMORPG that keeps auto battling while you are AFK or offline. Clear mimic maps, hunt bosses, and pour the loot into 7,522 item levels to reach the top. A free incremental idle MMO with RPG depth: no ads, no pay-to-win. Cross-platform: desktop, browser and mobile, one character."
-      },
-      {
-        "item_key": "4f8ecd505e129d5a",
-        "section": "paid",
-        "title": "The Other Side",
-        "url": "https://store.steampowered.com/app/2764750/",
-        "message_id": "1566146146655797338",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-10-31T17:45:39.930205+00:00",
-        "description": "The Other Side is a co-op psychological thriller for up to 6 players. Your goal is to investigate haunted locations using modern ghost hunting equipment, gather evidence, identify entities, and cleanse them from the location. Customize your character, headquarters, and more."
-      },
-      {
-        "item_key": "573e35c7c73d6556",
-        "section": "paid",
-        "title": "Zombie Army 4: Dead War",
-        "url": "https://store.steampowered.com/app/694280/",
-        "message_id": "1566146156554100846",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-10-31T17:45:41.743871+00:00",
-        "description": "Hitler’s hordes are back for more in this spine-chilling shooter from the makers of Sniper Elite 4! Abominable occult enemies, epic weapons and a harrowing new campaign for 1-4 players await in 1940s Europe, as you fight to save humankind from undead Armageddon!"
-      },
-      {
-        "item_key": "545400eb24826213",
-        "section": "paid",
-        "title": "From the Depths",
-        "url": "https://store.steampowered.com/app/268650/",
-        "message_id": "1566146164192051303",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-10-31T17:45:44.117443+00:00",
-        "description": "Over 1000 unique components allow you to build and command voxel vehicles from the deep ocean to outer space! Forge strategies, allegiances and fleets strong enough to destroy eight deadly factions of the planet and reign supreme. A genre-defying mashup of simulation, building, RTS and RPG."
-      },
-      {
-        "item_key": "404ccb3a120170bc",
-        "section": "paid",
-        "title": "PlateUp!",
-        "url": "https://store.steampowered.com/app/1599600/",
-        "message_id": "1566146173511798929",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-10-31T17:45:45.975433+00:00",
-        "description": "Cook and serve your dishes, design and decorate your restaurants, and expand your culinary kingdom with new unlocks, abilities and dishes in procedurally-generated locations. Classic cooking action with permanent roguelite progression. Hire your friends - or do it all yourself!"
-      },
-      {
-        "item_key": "3c5bf2dcc05240d7",
-        "section": "paid",
-        "title": "ONE PIECE: PIRATE WARRIORS 4",
-        "url": "https://store.steampowered.com/app/1089090/",
-        "message_id": "1566146181631844364",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-10-31T17:45:48.670828+00:00",
-        "description": "Step into the world of One Piece like never before in Pirate Warriors 4! Unleash devastating attacks against massive enemy armies and relive iconic anime arcs in an action-packed adventure. With stunning visuals, fast-paced combat, and fan-favorite characters, experience a One Piece power fantasy."
-      }
-    ]
-  },
   "2026-11-01": {
     "run_state": {
       "section_headers": {
@@ -4213,6 +4072,152 @@
       "status": "skipped",
       "skipped_reason": "no_eligible_winners",
       "updated_at_utc": "2026-12-01T11:26:56.970732+00:00"
+    }
+  },
+  "2026-12-02": {
+    "run_state": {
+      "section_headers": {
+        "free": {
+          "message_id": "1577651633851072513",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-02T11:44:21.158604+00:00"
+        },
+        "paid": {
+          "message_id": "1577651682362269790",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-02T11:44:33.473598+00:00"
+        }
+      },
+      "last_attempt_at_utc": "2026-12-02T11:44:18.346306+00:00",
+      "intro": {
+        "message_id": "1577651623851728998",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-02T11:44:19.498829+00:00"
+      },
+      "footer": {
+        "message_id": "1577651735151775765",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-02T11:44:45.842428+00:00"
+      },
+      "completed": true,
+      "completed_at_utc": "2026-12-02T11:44:47.047179+00:00"
+    },
+    "items": [
+      {
+        "item_key": "71ba5815333f79aa",
+        "section": "free",
+        "title": "Angels Online Global",
+        "url": "https://store.steampowered.com/app/4018020/",
+        "message_id": "1577651640687927336",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-02T11:44:23.015736+00:00",
+        "description": "Angels Online Global is a charming 2D fantasy MMORPG featuring flexible builds, faction warfare, and deep customization. Enjoy 4× leveling, expanded inventory, real-time chat translation, and dungeon-earned outfits with fusion upgrades!"
+      },
+      {
+        "item_key": "904d097ee2b3ff33",
+        "section": "free",
+        "title": "King of Crabs",
+        "url": "https://store.steampowered.com/app/1273710/",
+        "message_id": "1577651648703107083",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-02T11:44:25.069361+00:00",
+        "description": "Battle Royale with crabs! Intense multiplayer action, with up to 100 players! Scrap, scavenge and slaughter your way to becoming the King of Crabs!"
+      },
+      {
+        "item_key": "8bfb81ce57272e6d",
+        "section": "free",
+        "title": "Anomaly Zone Renovation",
+        "url": "https://store.steampowered.com/app/4045370/",
+        "message_id": "1577651656743719014",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-02T11:44:27.364445+00:00",
+        "description": "A free-to-play, old-school survival MMORPG set in a vast exclusion zone. Find artifacts, hunt mutants, complete quests and trade. Level up your stalker, build ties with factions, join a clan or go solo. Everyone follows their own path, but you all share the same Zone."
+      },
+      {
+        "item_key": "0f825384f112e585",
+        "section": "free",
+        "title": "Stellar Odyssey",
+        "url": "https://store.steampowered.com/app/4629900/",
+        "message_id": "1577651666340159591",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-02T11:44:29.148100+00:00",
+        "description": "An Idle Space MMORPG where you progress at your own pace, but the universe is built together. Explore a procedural galaxy of nearly 50 million star systems alone — or join a Squadron to pool resources, raise space stations, upgrade shared buildings, and expand across the stars as one."
+      },
+      {
+        "item_key": "2cf0bdc43af3972f",
+        "section": "free",
+        "title": "Goddess Cultivation: Idle RPG",
+        "url": "https://store.steampowered.com/app/5179280/",
+        "message_id": "1577651674259136522",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-02T11:44:31.084182+00:00",
+        "description": "Goddess Cultivation: Idle RPG is a fantasy idle JRPG. Summon goddesses, forge bonds, fight goblins & minotaurs, and uncover a conspiracy. It blends turn-based combat, collection & customization, balancing tactics with relaxed offline growth."
+      },
+      {
+        "item_key": "40dbcffc230eb516",
+        "section": "paid",
+        "title": "ShipShaper",
+        "url": "https://store.steampowered.com/app/4339280/",
+        "message_id": "1577651692395176048",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-02T11:44:35.453474+00:00",
+        "description": "Build your dream ship! From a racing yacht to a massive battleship, test if it actually floats. Sail it, watch it sink, or accidentally invent a submarine. Share your creations on Steam Workshop, then put them to the test when multiplayer battles and racing arrives November 19!"
+      },
+      {
+        "item_key": "d9adb5af7bae8960",
+        "section": "paid",
+        "title": "Unravel Two",
+        "url": "https://store.steampowered.com/app/1225570/",
+        "message_id": "1577651700662009988",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-02T11:44:37.296735+00:00",
+        "description": "When you cut ties to the past, new bonds form. Build relationships with other Yarnys in local co-op or as a single player, fostering friendship and support as you journey together."
+      },
+      {
+        "item_key": "f1e9fe655e805b8a",
+        "section": "paid",
+        "title": "Vacation Cafe Simulator",
+        "url": "https://store.steampowered.com/app/3196440/",
+        "message_id": "1577651708371279936",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-02T11:44:39.229576+00:00",
+        "description": "Cozy Italian Vacation Cafe 🏖️ No timers, No stress 😌 cook traditional dishes 🍝 upgrade and customize 🏠 just drink Prosecco 🥂 relax and grow your dream cafe ✨"
+      },
+      {
+        "item_key": "12d85ecd43500c2a",
+        "section": "paid",
+        "title": "Project P.I.T.T.",
+        "url": "https://store.steampowered.com/app/4026250/",
+        "message_id": "1577651717439488010",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-02T11:44:41.424923+00:00",
+        "description": "Feed rubber ducks to a corporate void in this 1–4 player game. Build physics contraptions. Chain combos for profit as the Maw grows hungrier... and larger. Brutalist PSX satire meets first-person sandbox chaos."
+      },
+      {
+        "item_key": "92557af546b8a19f",
+        "section": "paid",
+        "title": "LEGO® MARVEL's Avengers",
+        "url": "https://store.steampowered.com/app/405310/",
+        "message_id": "1577651725639352411",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-02T11:44:43.431294+00:00",
+        "description": "Avengers Assemble! The best-selling LEGO® MARVEL videogame franchise returns with a new action-packed, Super Hero adventure."
+      }
+    ],
+    "winners_state": {
+      "status": "skipped",
+      "skipped_reason": "no_eligible_winners",
+      "updated_at_utc": "2026-12-02T17:59:23.457987+00:00"
     }
   }
 }
