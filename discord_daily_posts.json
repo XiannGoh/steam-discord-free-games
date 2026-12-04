@@ -1,145 +1,4 @@
 {
-  "2026-11-02": {
-    "run_state": {
-      "section_headers": {
-        "free": {
-          "message_id": "1566940287899672658",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-02T22:21:17.741803+00:00"
-        },
-        "paid": {
-          "message_id": "1566940338902532239",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-02T22:21:29.575809+00:00"
-        }
-      },
-      "last_attempt_at_utc": "2026-11-02T22:21:11.493696+00:00",
-      "intro": {
-        "message_id": "1566940265644556371",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-02T22:21:15.601455+00:00"
-      },
-      "footer": {
-        "message_id": "1566940390806921217",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-02T22:21:41.778247+00:00"
-      },
-      "completed": true,
-      "completed_at_utc": "2026-11-02T22:21:42.984796+00:00"
-    },
-    "items": [
-      {
-        "item_key": "c4efb8b6ef2537ef",
-        "section": "free",
-        "title": "Star Trek Online",
-        "url": "https://store.steampowered.com/app/9900/",
-        "message_id": "1566940296695259207",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-02T22:21:20.061696+00:00",
-        "description": "In Star Trek Online, the Star Trek universe appears for the first time on a truly massive scale. Players take the captain's chair as they command their own starship and crew. Explore strange new worlds, seek out new life and new civilizations, and boldly go where no one has gone before."
-      },
-      {
-        "item_key": "b41cc9c75cf9e972",
-        "section": "free",
-        "title": "Fishing Planet",
-        "url": "https://store.steampowered.com/app/380600/",
-        "message_id": "1566940306589352007",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-02T22:21:21.862980+00:00",
-        "description": "Fishing Planet® is a highly realistic first-person online multiplayer fishing simulator. Developed by avid fishing enthusiasts to bring you the full thrill of actual angling on your PC. Free-to-Play and just a download away!"
-      },
-      {
-        "item_key": "641caeaae7bc0892",
-        "section": "free",
-        "title": "Paladins®",
-        "url": "https://store.steampowered.com/app/444090/",
-        "message_id": "1566940314084712458",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-02T22:21:23.587519+00:00",
-        "description": "Paladins is the ultimate fantasy team-based shooter experience, with over 50 customizable Champions fighting in 5v5 action across a diverse Realm of modes and maps!"
-      },
-      {
-        "item_key": "a96f5baf72930166",
-        "section": "free",
-        "title": "Dragonheir: Silent Gods",
-        "url": "https://store.steampowered.com/app/2203070/",
-        "message_id": "1566940321554636820",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-02T22:21:25.671036+00:00",
-        "description": "Ultimate Rewards Await! Enter the Chaos Carnival! Brand-new SP Hero \"Child of Chaos\" arrives, full-server Faction War erupts, 100 free summons up for grabs, and the limited-edition Dark Lady figure makes its debut. This year's biggest update is here—now is the perfect time to join."
-      },
-      {
-        "item_key": "b936ee5ca6338fca",
-        "section": "free",
-        "title": "World of Warships: Legends",
-        "url": "https://store.steampowered.com/app/2964090/",
-        "message_id": "1566940330425712730",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-02T22:21:27.717592+00:00",
-        "description": "Join this free-to-play PvP online naval shooter with fast-paced combat, easy-to-learn gameplay, intuitive controls, and cross-platform play on Steam, console, and mobile. Choose from 600+ warships and 150+ Commanders, and master tactics on diverse maps. Play now and become a legend!"
-      },
-      {
-        "item_key": "e9888422d860ba95",
-        "section": "paid",
-        "title": "GRAVHOUNDS",
-        "url": "https://store.steampowered.com/app/2440760/",
-        "message_id": "1566940346506805399",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-02T22:21:31.465836+00:00",
-        "description": "GRAVHOUNDS is a 1–4 player co-op action builder. Drop into hostile planets as a pack, build and defend your base in physics-driven mayhem, and extract with everything you can carry before you become alien chow! The longer you stay, the greater the danger... and the rewards."
-      },
-      {
-        "item_key": "d6427250986fa08f",
-        "section": "paid",
-        "title": "S.O.N.A.R. - Submarine Operators Not Actually Ready",
-        "url": "https://store.steampowered.com/app/4096830/",
-        "message_id": "1566940354345697451",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-02T22:21:33.283485+00:00",
-        "description": "S.O.N.A.R. (Submarine Operators Not Actually Ready) is a 1–6 player co-op submarine sim where teamwork is essential, panic is inevitable, and sinking is always one wrong button away. Use sonar, pilot, fight, repair, and pray your friends know what to do."
-      },
-      {
-        "item_key": "88c4bdf410d9f4c5",
-        "section": "paid",
-        "title": "Teardown",
-        "url": "https://store.steampowered.com/app/1167630/",
-        "message_id": "1566940362314883203",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-02T22:21:35.684081+00:00",
-        "description": "Prepare the perfect heist in a fully destructible, simulated voxel world. Tear down walls with vehicles or use explosives to create your own shortcuts. Shape the environment to your advantage in the most creative ways you can imagine. Play solo or with up to 12 players in multiplayer."
-      },
-      {
-        "item_key": "fec5ed044eac73d0",
-        "section": "paid",
-        "title": "Rat Game",
-        "url": "https://store.steampowered.com/app/3347910/",
-        "message_id": "1566940372041465878",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-02T22:21:38.121671+00:00",
-        "description": "Asymmetrical horror comedy co-op for up to 8 players. Play either a pack of Rats trying to sabotage a restaurant, or the Chef determined to stop them."
-      },
-      {
-        "item_key": "e3d79f929dc6cce7",
-        "section": "paid",
-        "title": "How to Fish",
-        "url": "https://store.steampowered.com/app/4001890/",
-        "message_id": "1566940382254862368",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-02T22:21:40.009065+00:00",
-        "description": "A 1-4 player physics based fishing simulator. While drinking and boating you suddenly crash into a small island. To work your way back home you have to learn How to Fish."
-      }
-    ]
-  },
   "2026-11-03": {
     "run_state": {
       "section_headers": {
@@ -4268,5 +4127,146 @@
       "skipped_reason": "no_eligible_winners",
       "updated_at_utc": "2026-12-03T21:58:05.449923+00:00"
     }
+  },
+  "2026-12-04": {
+    "run_state": {
+      "section_headers": {
+        "free": {
+          "message_id": "1578525493588795494",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-04T21:36:45.464252+00:00"
+        },
+        "paid": {
+          "message_id": "1578525538765512869",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-04T21:36:56.423451+00:00"
+        }
+      },
+      "last_attempt_at_utc": "2026-12-04T21:36:38.486705+00:00",
+      "intro": {
+        "message_id": "1578525465457729630",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-04T21:36:43.936806+00:00"
+      },
+      "footer": {
+        "message_id": "1578525587025305632",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-04T21:37:07.906021+00:00"
+      },
+      "completed": true,
+      "completed_at_utc": "2026-12-04T21:37:09.111883+00:00"
+    },
+    "items": [
+      {
+        "item_key": "e132db62a13c2fea",
+        "section": "free",
+        "title": "Toram Online",
+        "url": "https://store.steampowered.com/app/1827180/",
+        "message_id": "1578525499905413362",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-04T21:36:47.366001+00:00",
+        "description": "The MMORPG of a massive and magnificent fantasy! Let's explore the MMO world!"
+      },
+      {
+        "item_key": "9cd1024022ab1f62",
+        "section": "free",
+        "title": "Battle Teams 2",
+        "url": "https://store.steampowered.com/app/1969870/",
+        "message_id": "1578525507505360959",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-04T21:36:49.167302+00:00",
+        "description": "Battle Teams 2 is a fast-paced multiplayer tactical shooter with Asian aesthetics. PvP offers action-packed game modes set in a rigorously balanced competitive gameplay environment. Cooperative PvE gameplay throws you and your friends into wave after wave of merciless adversaries."
+      },
+      {
+        "item_key": "825f4b77af82a00e",
+        "section": "free",
+        "title": "Auto Chess",
+        "url": "https://store.steampowered.com/app/1530300/",
+        "message_id": "1578525515461951508",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-04T21:36:51.338561+00:00",
+        "description": "Original Auto Chess"
+      },
+      {
+        "item_key": "a96f5baf72930166",
+        "section": "free",
+        "title": "Dragonheir: Silent Gods",
+        "url": "https://store.steampowered.com/app/2203070/",
+        "message_id": "1578525524215734517",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-04T21:36:53.080872+00:00",
+        "description": "Ultimate Rewards Await! Enter the Chaos Carnival! Brand-new SP Hero \"Child of Chaos\" arrives, full-server Faction War erupts, 100 free summons up for grabs, and the limited-edition Dark Lady figure makes its debut. This year's biggest update is here—now is the perfect time to join."
+      },
+      {
+        "item_key": "5c5f3c28ab405ede",
+        "section": "free",
+        "title": "Kings Call",
+        "url": "https://store.steampowered.com/app/2674290/",
+        "message_id": "1578525531887116328",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-04T21:36:54.737379+00:00",
+        "description": "Collect an array of creature and skill cards through quests, upgrades and trading, and craft your ultimate deck by choosing your favorite cards and prepare for epic battles. Dive into the exhilaration of strategic gameplay and let your inner tactician shine to outsmart your opponents!"
+      },
+      {
+        "item_key": "dff0550fb547114f",
+        "section": "paid",
+        "title": "Tears of Metal",
+        "url": "https://store.steampowered.com/app/1913120/",
+        "message_id": "1578525545866469509",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-04T21:36:58.187063+00:00",
+        "description": "Fight solo or up to 4-player co-op to reclaim your island alongside your Scottish battalion. On each campaign, gain new powerful upgrades, rally your forces, and stop the invader as they carve into the Mother Stone to harvest its power."
+      },
+      {
+        "item_key": "46879bf183b508ad",
+        "section": "paid",
+        "title": "LEGO® Harry Potter™ Collection",
+        "url": "https://store.steampowered.com/app/2950340/",
+        "message_id": "1578525553269407826",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-04T21:36:59.895136+00:00",
+        "description": "The LEGO® Harry Potter™: Collection brings LEGO® Harry Potter™: Years 1-4 and LEGO® Harry Potter™: Years 5-7 together in one game, now remastered with enhanced graphics."
+      },
+      {
+        "item_key": "8db85819a88a959b",
+        "section": "paid",
+        "title": "Warhammer: Vermintide 2",
+        "url": "https://store.steampowered.com/app/552500/",
+        "message_id": "1578525560567632034",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-04T21:37:01.763894+00:00",
+        "description": "The critically acclaimed Vermintide 2 is a visually stunning and groundbreaking melee action game pushing the boundaries of the first person co-op genre. Join the fight now!"
+      },
+      {
+        "item_key": "a82679ee098dc399",
+        "section": "paid",
+        "title": "Groundwork Simulator",
+        "url": "https://store.steampowered.com/app/5306540/",
+        "message_id": "1578525569027674242",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-04T21:37:04.099612+00:00",
+        "description": "Dig, haul and wash for gold in an open-world heavy machinery simulator. Operate excavators, wheel loaders and bulldozers, reshape the terrain and build your washing setup. Work solo or team up in online co-op to turn untouched ground into a working site."
+      },
+      {
+        "item_key": "bb99a4e40aed45c1",
+        "section": "paid",
+        "title": "Kingdom Two Crowns",
+        "url": "https://store.steampowered.com/app/701160/",
+        "message_id": "1578525579278287102",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-04T21:37:06.085227+00:00",
+        "description": "Gather coins, build defenses and reclaim your fallen Kingdom. Explore and uncover secrets, unlock new technologies and protect your crown versus waves of Greed monsters that come at night. Kingdom is a solo or co-op micro-strategy and tower defense game set in an atmospheric pixel world."
+      }
+    ]
   }
 }
