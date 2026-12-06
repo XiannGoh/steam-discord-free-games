@@ -1,145 +1,4 @@
 {
-  "2026-11-03": {
-    "run_state": {
-      "section_headers": {
-        "free": {
-          "message_id": "1567270823721570396",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-03T20:14:43.101837+00:00"
-        },
-        "paid": {
-          "message_id": "1567270872132362331",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-03T20:14:54.618794+00:00"
-        }
-      },
-      "last_attempt_at_utc": "2026-11-03T20:14:36.646098+00:00",
-      "intro": {
-        "message_id": "1567270798392033421",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-03T20:14:41.431776+00:00"
-      },
-      "footer": {
-        "message_id": "1567270928209944660",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-03T20:15:08.453916+00:00"
-      },
-      "completed": true,
-      "completed_at_utc": "2026-11-03T20:15:09.660341+00:00"
-    },
-    "items": [
-      {
-        "item_key": "c0e12bedbc77090b",
-        "section": "free",
-        "title": "Nin Online",
-        "url": "https://store.steampowered.com/app/1674010/",
-        "message_id": "1567270830117752835",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-03T20:14:45.283365+00:00",
-        "description": "Fight and train with powerful Jutsu to rise through the ranks of your village in a ninja open-world MMORPG. Join over a hundred thousand players worldwide. Play now for free!"
-      },
-      {
-        "item_key": "9cd1024022ab1f62",
-        "section": "free",
-        "title": "Battle Teams 2",
-        "url": "https://store.steampowered.com/app/1969870/",
-        "message_id": "1567270839525707828",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-03T20:14:47.298564+00:00",
-        "description": "Battle Teams 2 is a fast-paced multiplayer tactical shooter with Asian aesthetics. PvP offers action-packed game modes set in a rigorously balanced competitive gameplay environment. Cooperative PvE gameplay throws you and your friends into wave after wave of merciless adversaries."
-      },
-      {
-        "item_key": "126ac95bb547d9d8",
-        "section": "free",
-        "title": "Cheese Rolling",
-        "url": "https://store.steampowered.com/app/3809440/",
-        "message_id": "1567270848027430933",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-03T20:14:49.115723+00:00",
-        "description": "Chase a cheese wheel down a steep hill! Tumble with friends in this ragdoll recreation of an English tradition."
-      },
-      {
-        "item_key": "518dc0cccca04c22",
-        "section": "free",
-        "title": "MapleStory M",
-        "url": "https://store.steampowered.com/app/3969080/",
-        "message_id": "1567270855627772046",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-03T20:14:51.066896+00:00",
-        "description": "The MapleStory you missed is calling you. MapleStory M is an MMORPG full of MapleStory's signature charm and worldview. Enjoy jobs bursting with personality, lighthearted battles, an easy leveling-up system, and even co-op gameplay. Begin your own adventure in this adorable 2D side-scrolling world."
-      },
-      {
-        "item_key": "5c5f3c28ab405ede",
-        "section": "free",
-        "title": "Kings Call",
-        "url": "https://store.steampowered.com/app/2674290/",
-        "message_id": "1567270863974178976",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-03T20:14:52.964945+00:00",
-        "description": "Collect an array of creature and skill cards through quests, upgrades and trading, and craft your ultimate deck by choosing your favorite cards and prepare for epic battles. Dive into the exhilaration of strategic gameplay and let your inner tactician shine to outsmart your opponents!"
-      },
-      {
-        "item_key": "16445d4fa1f45493",
-        "section": "paid",
-        "title": "Survival: Fountain of Youth",
-        "url": "https://store.steampowered.com/app/1967630/",
-        "message_id": "1567270878994235515",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-03T20:14:56.614584+00:00",
-        "description": "Survival: Fountain of Youth is a challenging 1-4 players open-world adventure game set on the Caribbean islands. Survive as a shipwrecked 16th-century solo explorer or team up in co-op; craft tools and shelter, and uncover the secrets of both an ancient civilization and your own fate."
-      },
-      {
-        "item_key": "84a9570b70d1cca5",
-        "section": "paid",
-        "title": "Deadly Days: Roadtrip",
-        "url": "https://store.steampowered.com/app/3026450/",
-        "message_id": "1567270887244431535",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-03T20:14:58.493878+00:00",
-        "description": "Loot, shoot, and mow down zombie hordes in this bullet heaven fever dream. Hit the road, decide when to extract, organize your backpack into game-breaking builds – and get that sweet inventory management kick when new loot fits just right."
-      },
-      {
-        "item_key": "2fbf60d98780e529",
-        "section": "paid",
-        "title": "Supermarket Simulator",
-        "url": "https://store.steampowered.com/app/2670630/",
-        "message_id": "1567270894982668530",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-03T20:15:00.693110+00:00",
-        "description": "Run your own supermarket! Stock shelves, set your prices, take payments, hire staff, expand your store, handle shoplifters, and design your layout. Purchase goods from online or local markets around town, and personally deliver online orders to your customers."
-      },
-      {
-        "item_key": "e5d8d6a427e39480",
-        "section": "paid",
-        "title": "Trailmakers",
-        "url": "https://store.steampowered.com/app/585420/",
-        "message_id": "1567270904910708786",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-03T20:15:03.168493+00:00",
-        "description": "Build the ultimate vehicle and explore a vast open world filled with challenges and adventure. Play solo or team up with friends in multiplayer to conquer the toughest obstacles. With a thrilling campaign mode and endless creative possibilities, Trailmakers is the ultimate sandbox for adventurers."
-      },
-      {
-        "item_key": "0ccf33f37c73ef49",
-        "section": "paid",
-        "title": "Message From Aliens",
-        "url": "https://store.steampowered.com/app/1858720/",
-        "message_id": "1567270914922389534",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-03T20:15:06.159480+00:00",
-        "description": "Explore an alien logographic writing system with over 1,000 glyphs, from their number system to their culture and thought."
-      }
-    ]
-  },
   "2026-11-04": {
     "run_state": {
       "section_headers": {
@@ -4266,6 +4125,147 @@
         "source_type": "paid_under_20",
         "posted_at": "2026-12-04T21:37:06.085227+00:00",
         "description": "Gather coins, build defenses and reclaim your fallen Kingdom. Explore and uncover secrets, unlock new technologies and protect your crown versus waves of Greed monsters that come at night. Kingdom is a solo or co-op micro-strategy and tower defense game set in an atmospheric pixel world."
+      }
+    ]
+  },
+  "2026-12-05": {
+    "run_state": {
+      "section_headers": {
+        "free": {
+          "message_id": "1578884376278859970",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-05T21:22:50.067188+00:00"
+        },
+        "paid": {
+          "message_id": "1578884425121538130",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-05T21:23:01.517477+00:00"
+        }
+      },
+      "last_attempt_at_utc": "2026-12-05T21:22:46.101398+00:00",
+      "intro": {
+        "message_id": "1578884362643177704",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-05T21:22:48.235513+00:00"
+      },
+      "footer": {
+        "message_id": "1578884472512716941",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-05T21:23:12.912656+00:00"
+      },
+      "completed": true,
+      "completed_at_utc": "2026-12-05T21:23:14.118802+00:00"
+    },
+    "items": [
+      {
+        "item_key": "b728be1248f080a8",
+        "section": "free",
+        "title": "Days After",
+        "url": "https://store.steampowered.com/app/5252540/",
+        "message_id": "1578884383979602022",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-05T21:22:52.117209+00:00",
+        "description": "Scavenge a dying city, build your shelter, and craft weapons to survive the zombie apocalypse. Level up your hero, tame a loyal companion, and fight off raiders, wild beasts, and hordes of the infected in this open-world survival RPG."
+      },
+      {
+        "item_key": "71cf07230e4431f1",
+        "section": "free",
+        "title": "Lootale Slash",
+        "url": "https://store.steampowered.com/app/5253350/",
+        "message_id": "1578884394540736613",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-05T21:22:54.524503+00:00",
+        "description": "Lootale Slash is a pixel-art action MMORPG. Explore a shared world, choose from six classes, conquer dungeons and world bosses, hunt rare gear, and create a playstyle that is truly your own."
+      },
+      {
+        "item_key": "e9a15403d2a56e3c",
+        "section": "free",
+        "title": "Drakensang Online",
+        "url": "https://store.steampowered.com/app/2067850/",
+        "message_id": "1578884402534944910",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-05T21:22:56.254470+00:00",
+        "description": "Explore a world of magic and intrigue, filled with terrifying monsters and ferocious enemies! Discover the mysteries of Dracania, battle against the forces of evil and become a hero in Drakensang Online, the award-winning action RPG."
+      },
+      {
+        "item_key": "df8ba87011407b3a",
+        "section": "free",
+        "title": "Soulworker",
+        "url": "https://store.steampowered.com/app/1377580/",
+        "message_id": "1578884410059661464",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-05T21:22:58.181382+00:00",
+        "description": "Fierce emotions help fuel SoulWorkers to save the world from the devastated scene of a post-apocalyptic world. In a world where only dark devastation reigns – you are the only SoulWorker to come to the rescue."
+      },
+      {
+        "item_key": "bc465f58df2d3bb8",
+        "section": "free",
+        "title": "Off The Grid",
+        "url": "https://store.steampowered.com/app/3659280/",
+        "message_id": "1578884417907069039",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-05T21:22:59.967059+00:00",
+        "description": "Welcome to Off The Grid, the next-gen free to play Battle Royale from visionary director Neill Blomkamp. Set in a near-future world where contestants are cybernetically augmented and dropped into televised bloodsport. Death is temporary, but fame is forever."
+      },
+      {
+        "item_key": "9f9b5f6c225c8272",
+        "section": "paid",
+        "title": "Tinkerlands",
+        "url": "https://store.steampowered.com/app/2617700/",
+        "message_id": "1578884431928623114",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-05T21:23:03.428374+00:00",
+        "description": "Explore, craft, and fight your way through uncharted islands — solo or with up to 4 players in co-op! Tinkerlands is an exciting survival adventure where you will build your settlement, craft useful tools to survive, and even use magic!"
+      },
+      {
+        "item_key": "7fa42888bfad86e6",
+        "section": "paid",
+        "title": "Roll for Order: Sort Every Set!",
+        "url": "https://store.steampowered.com/app/5061290/",
+        "message_id": "1578884440032153701",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-05T21:23:05.353101+00:00",
+        "description": "A cozy first-person sorting game set in a cluttered 1980s basement. Find thousands of scattered dice, identify their sets and return each one to the correct display. Play solo or in co-op, choose a fantasy class and unlock magical powers that make sorting easier."
+      },
+      {
+        "item_key": "3cc326090564e109",
+        "section": "paid",
+        "title": "Machine Party",
+        "url": "https://store.steampowered.com/app/4108000/",
+        "message_id": "1578884447988621462",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-05T21:23:07.071905+00:00",
+        "description": "Machine Party is a collection of violent party games where failure is lethal. Gather your friends and endure high stakes situations to prove your life is worth more than theirs. Survival is unlikely."
+      },
+      {
+        "item_key": "a505d3175d582e5e",
+        "section": "paid",
+        "title": "REMATCH",
+        "url": "https://store.steampowered.com/app/2138720/",
+        "message_id": "1578884455500873818",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-05T21:23:09.136949+00:00",
+        "description": "Control one player in fast-paced online football matches from an immersive third-person perspective. Team up with friends in teams of 3, 4 or 5, show off your skills, and make every move count."
+      },
+      {
+        "item_key": "819f45c7a9d812ab",
+        "section": "paid",
+        "title": "Castle Crashers®",
+        "url": "https://store.steampowered.com/app/204360/",
+        "message_id": "1578884464053063680",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-05T21:23:10.935206+00:00",
+        "description": "Hack, slash, and smash your way to victory in this award winning 2D arcade adventure from The Behemoth!"
       }
     ]
   }
