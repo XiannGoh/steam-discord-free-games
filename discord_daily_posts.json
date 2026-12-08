@@ -1,145 +1,4 @@
 {
-  "2026-11-05": {
-    "run_state": {
-      "section_headers": {
-        "free": {
-          "message_id": "1568002983726288947",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-05T20:44:03.718582+00:00"
-        },
-        "paid": {
-          "message_id": "1568003039887892673",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-05T20:44:17.071372+00:00"
-        }
-      },
-      "last_attempt_at_utc": "2026-11-05T20:44:01.266398+00:00",
-      "intro": {
-        "message_id": "1568002975434023023",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-05T20:44:02.079651+00:00"
-      },
-      "footer": {
-        "message_id": "1568003095533846713",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-05T20:44:30.291608+00:00"
-      },
-      "completed": true,
-      "completed_at_utc": "2026-11-05T20:44:31.497870+00:00"
-    },
-    "items": [
-      {
-        "item_key": "cc37ba1d6fa83e79",
-        "section": "free",
-        "title": "Entropia Universe",
-        "url": "https://store.steampowered.com/app/3642750/",
-        "message_id": "1568002991053611039",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-05T20:44:05.944496+00:00",
-        "description": "Entropia Universe is a unique massively multiplayer online game (MMO) where virtual assets hold real-world value and players can participate in a thriving virtual sandbox economy."
-      },
-      {
-        "item_key": "258b8b0c0b54348a",
-        "section": "free",
-        "title": "Sniper Fury",
-        "url": "https://store.steampowered.com/app/591740/",
-        "message_id": "1568002999622566040",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-05T20:44:07.752302+00:00",
-        "description": "Sniper Fury is an action-sharpshooting game set in a world threatened by violence. Neutralize threats using an ever-growing arsenal of modern firepower. Customize everything: weapons, gear sets, bullets! Join other snipers in Clan Wars, challenge them in PvP mode, & try events for extra surprises."
-      },
-      {
-        "item_key": "c35ea6a9dae18954",
-        "section": "free",
-        "title": "GraalOnline Era",
-        "url": "https://store.steampowered.com/app/2358050/",
-        "message_id": "1568003007436689526",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-05T20:44:10.755880+00:00",
-        "description": "Era is a modern 2D action MMO RPG. Purchase weapons and work with a gang to compete in activities such as special events, base capturing and PvP battles in the Spar Complex, or start your own gang and chart your own path!"
-      },
-      {
-        "item_key": "6a4fd304e459d77d",
-        "section": "free",
-        "title": "Speedway Challenge 2026",
-        "url": "https://store.steampowered.com/app/4321720/",
-        "message_id": "1568003020170469396",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-05T20:44:12.398644+00:00",
-        "description": "A dynamic speedway game offering a realistic driving model, exciting competition, and multiple game modes. Develop your rider career, race on authentic tracks, and fight for victory in single-player and multiplayer modes. Experience the true thrill of speedway and prove your dominance on the track."
-      },
-      {
-        "item_key": "19d29711af410717",
-        "section": "free",
-        "title": "Frontline 1942: Battles of the World War 2",
-        "url": "https://store.steampowered.com/app/2564660/",
-        "message_id": "1568003028789887016",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-05T20:44:15.477450+00:00",
-        "description": "Immerse yourself in the times of the Second World War II and become a real hero! Shoot, capture, win – the path to glory is paved with shells!"
-      },
-      {
-        "item_key": "de7594f1ad87f365",
-        "section": "paid",
-        "title": "PIT OF GOBLIN",
-        "url": "https://store.steampowered.com/app/3253530/",
-        "message_id": "1568003046540320890",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-05T20:44:18.904783+00:00",
-        "description": "In this online horror co-op, you play as a scrappy goblin, scavenging dungeons, dodging traps, and fleeing monsters to feed the Goblin King-Queen. Team up with goblin pals, or go rogue, as you dive deep and cause chaos! Fail to feed them, and you might be the next meal!"
-      },
-      {
-        "item_key": "e9b250a4ec02238f",
-        "section": "paid",
-        "title": "Wobbly Life",
-        "url": "https://store.steampowered.com/app/1211020/",
-        "message_id": "1568003054391926956",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-05T20:44:21.033486+00:00",
-        "description": "Wobbly Life is a vibrant open-world physics sandbox. Play with your friends online or in local co-op, with exciting jobs, mini games and wacky story missions. Earn cash to spend in the world on clothes, vehicles and houses. There is a whole Wobbly World out there to explore!"
-      },
-      {
-        "item_key": "7e48bf7d40ceab6d",
-        "section": "paid",
-        "title": "9 Kings",
-        "url": "https://store.steampowered.com/app/2784470/",
-        "message_id": "1568003063233380372",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-05T20:44:22.749966+00:00",
-        "description": "A fast-paced roguelike kingdom builder. Grow your empire and fight massive battles against powerful rival kings. Break the game with thousands of insane builds to become the King of Kings."
-      },
-      {
-        "item_key": "63abcab8bbe397d4",
-        "section": "paid",
-        "title": "For The King",
-        "url": "https://store.steampowered.com/app/527230/",
-        "message_id": "1568003070040870974",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-05T20:44:24.373671+00:00",
-        "description": "For The King is a strategic RPG that blends tabletop and roguelike elements in a challenging adventure that spans the realms. Set off on a single player experience or play cooperatively both online and locally."
-      },
-      {
-        "item_key": "57a5cd5e49e401af",
-        "section": "paid",
-        "title": "Avorion",
-        "url": "https://store.steampowered.com/app/445220/",
-        "message_id": "1568003077011935273",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-05T20:44:26.183308+00:00",
-        "description": "A procedural co-op space sandbox where players can build their own space ships out of dynamically scalable blocks. Fight epic space battles, explore, mine, trade, wage wars and build your own empire to save your galaxy from being torn apart by an unknown enemy."
-      }
-    ]
-  },
   "2026-11-06": {
     "run_state": {
       "section_headers": {
@@ -4268,5 +4127,151 @@
         "description": "Experiment 15 is a two-player online co-op psychological horror puzzle game where you share control of a single body. One controls the body, the other the mind. Communicate, combine what each of you can perceive, and survive a series of disturbing experiments."
       }
     ]
+  },
+  "2026-12-08": {
+    "run_state": {
+      "section_headers": {
+        "free": {
+          "message_id": "1579694960352165971",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-08T03:03:48.102208+00:00"
+        },
+        "paid": {
+          "message_id": "1579695008754442352",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-08T03:03:59.633576+00:00"
+        }
+      },
+      "last_attempt_at_utc": "2026-12-08T03:03:45.743095+00:00",
+      "intro": {
+        "message_id": "1579694951875477716",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-08T03:03:46.553535+00:00"
+      },
+      "footer": {
+        "message_id": "1579695058859593880",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-08T03:04:11.592473+00:00"
+      },
+      "completed": true,
+      "completed_at_utc": "2026-12-08T03:04:12.798509+00:00"
+    },
+    "items": [
+      {
+        "item_key": "992218c63c675154",
+        "section": "free",
+        "title": "Born Again",
+        "url": "https://store.steampowered.com/app/2332210/",
+        "message_id": "1579694966727516273",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-08T03:03:50.945683+00:00",
+        "description": "Hack-n-slash your way through the evil brewing in the Outer Realm! Stop the ominous Overlords in their tracks, but tread lightly, for every corner hosts a monster in waiting!"
+      },
+      {
+        "item_key": "19dfe233c1f0b1b6",
+        "section": "free",
+        "title": "Darza's Dominion",
+        "url": "https://store.steampowered.com/app/1895130/",
+        "message_id": "1579694978425295003",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-08T03:03:52.735323+00:00",
+        "description": "The Dominion takes no prisoners! Fight for your survival in the unforgiving terrains that surround you, strengthen your hero through slaying dangerous creatures, gather a group of allies and bring the battle to Darza in this fast-paced roguelike cooperative bullet-hell MMO!"
+      },
+      {
+        "item_key": "e166c700b5b8e572",
+        "section": "free",
+        "title": "Rakion Chaos Force",
+        "url": "https://store.steampowered.com/app/1218740/",
+        "message_id": "1579694985975173193",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-08T03:03:54.470064+00:00",
+        "description": "Enter the arena in Rakion, an online free-to-play action RPG built for fast-paced, skill-based combat. Customize powerful warriors, unleash summoned creatures, and dominate dynamic PvP battles solo or with your team."
+      },
+      {
+        "item_key": "27aa756894abc3cb",
+        "section": "free",
+        "title": "Military Tanks",
+        "url": "https://store.steampowered.com/app/2342030/",
+        "message_id": "1579694993566605342",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-08T03:03:56.231892+00:00",
+        "description": "Do you like tanks game? Are you ready to feel the full power of a tank games?"
+      },
+      {
+        "item_key": "8b1e7c45a2c5866c",
+        "section": "free",
+        "title": "Romans: Age of Caesar",
+        "url": "https://store.steampowered.com/app/872570/",
+        "message_id": "1579695000927600650",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-08T03:03:58.083818+00:00",
+        "description": "Build Rome Together! A co-operative grand strategy MMO from a team of veteran city builders, Romans: Age of Caesar is the latest historical strategy game from Firefly Studios."
+      },
+      {
+        "item_key": "a83200a43fe2fb31",
+        "section": "paid",
+        "title": "Zombie Apocalypse Together",
+        "url": "https://store.steampowered.com/app/5239830/",
+        "message_id": "1579695015276445696",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-08T03:04:01.628356+00:00",
+        "description": "Fight zombies, scavenge cities, explore the wild, hunt, craft and build a base in a world that is new every game. Start with nothing and survive with up to 7 friends. Every seventh night, the Blood Moon brings the horde to your walls."
+      },
+      {
+        "item_key": "76119421024549cd",
+        "section": "paid",
+        "title": "Cloudheim",
+        "url": "https://store.steampowered.com/app/2070270/",
+        "message_id": "1579695023581167756",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-08T03:04:03.449617+00:00",
+        "description": "Master chaotic physics-based combat inspired by Zelda and Devil May Cry. Explore islands and dungeons, smash monsters, loot and craft powerful gear, and grow your home in the sky. Play solo or online co-op with up to 4 players."
+      },
+      {
+        "item_key": "757e8b9776d401ee",
+        "section": "paid",
+        "title": "Escape from Playtime",
+        "url": "https://store.steampowered.com/app/2087540/",
+        "message_id": "1579695031172866178",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-08T03:04:05.231545+00:00",
+        "description": "An online 2-8 player co-op horror experience where you and your friends are trapped in an abandoned toy factory. A mysterious voice commands you for an unknown purpose as you explore shifting halls, scavenge for tools, and fight for survival against creatures that lurk in the dark."
+      },
+      {
+        "item_key": "6cad5962a99084c4",
+        "section": "paid",
+        "title": "Apocalypse Party",
+        "url": "https://store.steampowered.com/app/2351560/",
+        "message_id": "1579695038466883586",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-08T03:04:07.373569+00:00",
+        "description": "Apocalypse Party is a 3D top-down action Roguelike game. In this game, you will embark on a new mission to traverse through the Middle Ages and gradually master abilities, and arm yourself to become the strongest survivor through numerous choices."
+      },
+      {
+        "item_key": "21af273f33606265",
+        "section": "paid",
+        "title": "Jeffrey Eggstein",
+        "url": "https://store.steampowered.com/app/4775410/",
+        "message_id": "1579695048067645620",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-08T03:04:09.685150+00:00",
+        "description": "Big E’s back in action! Working the farm over Summer is never easy - but everyone knows you’re the best. Do your utmost to keep the product moving, the customers happy and the law at bay, and everything’ll turn out great!"
+      }
+    ],
+    "winners_state": {
+      "status": "skipped",
+      "skipped_reason": "no_eligible_winners",
+      "updated_at_utc": "2026-12-08T08:00:43.529210+00:00"
+    }
   }
 }
