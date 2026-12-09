@@ -1,145 +1,4 @@
 {
-  "2026-11-06": {
-    "run_state": {
-      "section_headers": {
-        "free": {
-          "message_id": "1568355938426032293",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-06T20:06:34.880924+00:00"
-        },
-        "paid": {
-          "message_id": "1568355986769453187",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-06T20:06:46.194124+00:00"
-        }
-      },
-      "last_attempt_at_utc": "2026-11-06T20:06:30.848593+00:00",
-      "intro": {
-        "message_id": "1568355923972333703",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-06T20:06:33.035068+00:00"
-      },
-      "footer": {
-        "message_id": "1568356036593586257",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-06T20:06:58.202066+00:00"
-      },
-      "completed": true,
-      "completed_at_utc": "2026-11-06T20:06:59.406499+00:00"
-    },
-    "items": [
-      {
-        "item_key": "68d8c46af4117d9b",
-        "section": "free",
-        "title": "Villagers and Heroes",
-        "url": "https://store.steampowered.com/app/263540/",
-        "message_id": "1568355946042757205",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-06T20:06:36.969843+00:00",
-        "description": "The Cozy MMO where adventure and home share the same world. Explore a vast fantasy realm, battle monsters, master crafting and gathering, build a home, and grow a village with friends old and new—free to play."
-      },
-      {
-        "item_key": "d5a7c40177d58cd1",
-        "section": "free",
-        "title": "Mesozoic Dawn",
-        "url": "https://store.steampowered.com/app/4334840/",
-        "message_id": "1568355955085803651",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-06T20:06:38.886174+00:00",
-        "description": "Mesozoic Dawn is a multiplayer online dinosaur survival game. Starting as a vulnerable juvenile dinosaur, you must navigate the perils of the prehistoric wilderness, utilizing the core \"Growth + Nesting = Evolution\" system to achieve leapfrog species iteration and evolution."
-      },
-      {
-        "item_key": "c88ae3286bbaaff2",
-        "section": "free",
-        "title": "The Expendabros",
-        "url": "https://store.steampowered.com/app/312990/",
-        "message_id": "1568355963017232540",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-06T20:06:40.756804+00:00",
-        "description": "The Expendabros have assembled and set their sights on the forces of ruthless arms dealer Conrad Stonebanks in the forests of Eastern Europe."
-      },
-      {
-        "item_key": "929e1ea46294e25f",
-        "section": "free",
-        "title": "Urban Rivals",
-        "url": "https://store.steampowered.com/app/715310/",
-        "message_id": "1568355970298679480",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-06T20:06:42.498907+00:00",
-        "description": "Build your gang from thousands of characters and challenge players from around the world. Collect and trade cards, manage your Pillz and master the art of bluffing in fast-paced battles where every decision can turn the tide."
-      },
-      {
-        "item_key": "0e60c97c732e51d5",
-        "section": "free",
-        "title": "Holyday City: Reloaded",
-        "url": "https://store.steampowered.com/app/728730/",
-        "message_id": "1568355978376777788",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-06T20:06:44.449316+00:00",
-        "description": "Build, manage & grow your city in Holyday City: Reloaded! An idle clicker game where you're the business tycoon, expanding your metropolis. Master resource & time management to upgrade businesses and thrive. Experience the ultimate town builder adventure with Holyday City."
-      },
-      {
-        "item_key": "c1dc83b83fe0e544",
-        "section": "paid",
-        "title": "SCROLLS: Tidy up the Library of Olympus!",
-        "url": "https://store.steampowered.com/app/5329940/",
-        "message_id": "1568355993971200131",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-06T20:06:48.474956+00:00",
-        "description": "Restore order to a divine library by sorting 3,048 scattered scrolls, reuniting ancient collections, and unlocking powers worthy of Olympus. Read the markings, gather the volumes, and give the wisdom of the gods its rightful place in solo or with up to 8 players!"
-      },
-      {
-        "item_key": "cf5422159d10568e",
-        "section": "paid",
-        "title": "Just Dying",
-        "url": "https://store.steampowered.com/app/4646190/",
-        "message_id": "1568356003223838720",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-06T20:06:50.258914+00:00",
-        "description": "A Roguelite survivor starring streamers. Rescue your followers to stay off the unemployment line, unlock unique characters, stack powerful runes, and become a wrecking ball of total chaos. Learn. Die. Repeat."
-      },
-      {
-        "item_key": "dd2dc846a0a82c8c",
-        "section": "paid",
-        "title": "Sunkenland",
-        "url": "https://store.steampowered.com/app/2080690/",
-        "message_id": "1568356011050409984",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-06T20:06:52.277711+00:00",
-        "description": "Get ready for a Waterworld-themed survival game with modular base building, sunken city scavenging, crafting, base defense, and invasions of NPC clans for resources and territory. Ready for the water apocalypse?"
-      },
-      {
-        "item_key": "23fec529028c8323",
-        "section": "paid",
-        "title": "BloomKeeper",
-        "url": "https://store.steampowered.com/app/3034650/",
-        "message_id": "1568356019191681105",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-06T20:06:54.336508+00:00",
-        "description": "Bring life back to a world in ashes by guiding the Pouics, solo or in co-op, through a real-time tactical adventure where every region you save must be protected from falling back into the embers."
-      },
-      {
-        "item_key": "4b5ed7e772aaaf0c",
-        "section": "paid",
-        "title": "Flashing Lights - Police, Firefighting, Emergency Services (EMS) Simulator",
-        "url": "https://store.steampowered.com/app/605740/",
-        "message_id": "1568356027508990024",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-06T20:06:56.212973+00:00",
-        "description": "Play solo or in up to 10-player multiplayer co-op! Flashing Lights is an open world police, firefighting and EMS simulator game with plenty of opportunity for role-play or more relaxed fun with friends. Become the law or save lives! Discover leagues of player-created mods!"
-      }
-    ]
-  },
   "2026-11-07": {
     "run_state": {
       "section_headers": {
@@ -4272,6 +4131,152 @@
       "status": "skipped",
       "skipped_reason": "no_eligible_winners",
       "updated_at_utc": "2026-12-08T08:00:43.529210+00:00"
+    }
+  },
+  "2026-12-09": {
+    "run_state": {
+      "section_headers": {
+        "free": {
+          "message_id": "1580013683679961220",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-09T00:10:17.668906+00:00"
+        },
+        "paid": {
+          "message_id": "1580013729498533933",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-09T00:10:28.768743+00:00"
+        }
+      },
+      "last_attempt_at_utc": "2026-12-09T00:10:13.672234+00:00",
+      "intro": {
+        "message_id": "1580013668555427972",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-09T00:10:16.097592+00:00"
+      },
+      "footer": {
+        "message_id": "1580013781369753733",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-09T00:10:41.697111+00:00"
+      },
+      "completed": true,
+      "completed_at_utc": "2026-12-09T00:10:42.903380+00:00"
+    },
+    "items": [
+      {
+        "item_key": "e8d225b8edac067d",
+        "section": "free",
+        "title": "ROB RUN",
+        "url": "https://store.steampowered.com/app/4262460/",
+        "message_id": "1580013690206298203",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-09T00:10:19.433984+00:00",
+        "description": "ROB RUN is a brutal crime sandbox featuring thousands of players. Rise above everyone through the grit, the grime, and the struggle. Break free and take yourself from squalor by any means."
+      },
+      {
+        "item_key": "7c74f858efb0f6cb",
+        "section": "free",
+        "title": "DC Universe™ Online",
+        "url": "https://store.steampowered.com/app/24200/",
+        "message_id": "1580013697647120504",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-09T00:10:21.559464+00:00",
+        "description": "DC Universe Online is a Free-to-Play, massive multiplayer online action game set in the popular DC Universe. Become one of a new breed of Heroes or Villains and wield incredible powers as you go to war with legendary characters such as Batman, Superman, Lex Luthor and The Joker."
+      },
+      {
+        "item_key": "74b22685f40e2724",
+        "section": "free",
+        "title": "AION 2",
+        "url": "https://store.steampowered.com/app/3393110/",
+        "message_id": "1580013706052374781",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-09T00:10:23.216526+00:00",
+        "description": "AION 2 is the only MMORPG built around a world where the sky is the battlefield. Choose your faction, ascend as a Daeva, and fight a faction war across a world 36 times larger than the original. PC only, on Unreal Engine 5."
+      },
+      {
+        "item_key": "641caeaae7bc0892",
+        "section": "free",
+        "title": "Paladins®",
+        "url": "https://store.steampowered.com/app/444090/",
+        "message_id": "1580013713841201212",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-09T00:10:25.130818+00:00",
+        "description": "Paladins is the ultimate fantasy team-based shooter experience, with over 50 customizable Champions fighting in 5v5 action across a diverse Realm of modes and maps!"
+      },
+      {
+        "item_key": "4eb3252916a60ad0",
+        "section": "free",
+        "title": "Porthole - Local Port Sharing",
+        "url": "https://store.steampowered.com/app/4963920/",
+        "message_id": "1580013721500000306",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-09T00:10:27.131295+00:00",
+        "description": "Play LAN and self-hosted games with faraway friends. Porthole is a proxy that forwards a port you pick to your Steam friends, so they connect as if on your LAN. No port forwarding, no public IP, no router setup. A Steam-based take on Hamachi and Radmin."
+      },
+      {
+        "item_key": "7dae94c4083f157f",
+        "section": "paid",
+        "title": "TROLLHEIM: GNOMES",
+        "url": "https://store.steampowered.com/app/4139890/",
+        "message_id": "1580013736779845712",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-09T00:10:30.494470+00:00",
+        "description": "Explore an ancient, living forest as a tiny gnome in this co-op PVE survival crafting adventure inspired by Nordic folklore. Gather, craft and build a home for your gnome family amongst the treetops, and encounter the Väsen, mythical beings both friendly and dangerous. Play solo or up to 8 players"
+      },
+      {
+        "item_key": "369f3ba0708a4c08",
+        "section": "paid",
+        "title": "Dumpster Gang",
+        "url": "https://store.steampowered.com/app/2870790/",
+        "message_id": "1580013744048570558",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-09T00:10:32.376342+00:00",
+        "description": "Play as a gang of mischievous raccoons in this chaotic co-op sandbox for 1-4 players. Complete ridiculous missions, steal everything you can carry, and outsmart a relentless Exterminator determined to throw your gang behind bars."
+      },
+      {
+        "item_key": "25a3a6444a5eaa82",
+        "section": "paid",
+        "title": "Lost Bitcoin",
+        "url": "https://store.steampowered.com/app/5427110/",
+        "message_id": "1580013752311488532",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-09T00:10:34.169478+00:00",
+        "description": "Lost Bitcoin is a digging and automation game set in a gigantic junkyard. Collect scrap, burn it for coins, buy upgrades and build a factory that works for you. Crack crates and safes, and check every USB stick to find your lost Bitcoin wallet."
+      },
+      {
+        "item_key": "4c0d94fdf173e08f",
+        "section": "paid",
+        "title": "Debauchery & Magic",
+        "url": "https://store.steampowered.com/app/4189120/",
+        "message_id": "1580013759601184888",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-09T00:10:36.967108+00:00",
+        "description": "In Haven, magic thrives and debauchery is strictly forbidden. Defy a ruthless new ruler as you and your friends quest, loot, party, and battle your way across the kingdom to bring freedom back to its people."
+      },
+      {
+        "item_key": "056ae22a242246e7",
+        "section": "paid",
+        "title": "Project Zomboid",
+        "url": "https://store.steampowered.com/app/108600/",
+        "message_id": "1580013771374469361",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-09T00:10:39.201228+00:00",
+        "description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
+      }
+    ],
+    "winners_state": {
+      "status": "skipped",
+      "skipped_reason": "no_eligible_winners",
+      "updated_at_utc": "2026-12-09T07:26:35.319541+00:00"
     }
   }
 }
