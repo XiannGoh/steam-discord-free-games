@@ -1,145 +1,4 @@
 {
-  "2026-11-07": {
-    "run_state": {
-      "section_headers": {
-        "free": {
-          "message_id": "1568689631443288329",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-07T18:12:33.567604+00:00"
-        },
-        "paid": {
-          "message_id": "1568689681166500005",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-07T18:12:45.475427+00:00"
-        }
-      },
-      "last_attempt_at_utc": "2026-11-07T18:12:29.585169+00:00",
-      "intro": {
-        "message_id": "1568689618025447565",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-07T18:12:31.656748+00:00"
-      },
-      "footer": {
-        "message_id": "1568689746233008218",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-07T18:13:00.783338+00:00"
-      },
-      "completed": true,
-      "completed_at_utc": "2026-11-07T18:13:01.988490+00:00"
-    },
-    "items": [
-      {
-        "item_key": "74b22685f40e2724",
-        "section": "free",
-        "title": "AION 2",
-        "url": "https://store.steampowered.com/app/3393110/",
-        "message_id": "1568689639873585352",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-07T18:12:35.602309+00:00",
-        "description": "AION 2 is the only MMORPG built around a world where the sky is the battlefield. Choose your faction, ascend as a Daeva, and fight a faction war across a world 36 times larger than the original. PC only, on Unreal Engine 5."
-      },
-      {
-        "item_key": "04ef4f2a0de234bb",
-        "section": "free",
-        "title": "PUBG: BATTLEGROUNDS",
-        "url": "https://store.steampowered.com/app/578080/",
-        "message_id": "1568689648119849113",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-07T18:12:37.473261+00:00",
-        "description": "PUBG: BATTLEGROUNDS, the high-stakes winner-take-all shooter that started the Battle Royale craze, is free-to-play! Drop into diverse maps, loot unique weapons and supplies, and survive in an ever-shrinking zone where every turn could be your last."
-      },
-      {
-        "item_key": "b24b9c3bcb992985",
-        "section": "free",
-        "title": "Russian Fishing 4",
-        "url": "https://store.steampowered.com/app/766570/",
-        "message_id": "1568689656533356704",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-07T18:12:39.635222+00:00",
-        "description": "Russian Fishing 4 is a fishing simulator with RPG elements. There is no story line and the whole process is based on the concept of an open, free to roam and free to play game."
-      },
-      {
-        "item_key": "42ae2f0804bce9f8",
-        "section": "free",
-        "title": "Shakes and Fidget",
-        "url": "https://store.steampowered.com/app/438040/",
-        "message_id": "1568689665043599360",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-07T18:12:41.416883+00:00",
-        "description": "Shakes & Fidget is a hilarious fantasy role-playing satire and at the same time, an award-winning RPG! Sounds crazy? With over 50 million enthusiastic players, it ranks among the most celebrated online role-playing games worldwide!"
-      },
-      {
-        "item_key": "48f1ef87cf1a63b2",
-        "section": "free",
-        "title": "Pixel Gun 3D: PC Edition",
-        "url": "https://store.steampowered.com/app/2524890/",
-        "message_id": "1568689672610250762",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-07T18:12:43.455558+00:00",
-        "description": "The legendary mobile multiplayer FPS Pixel Gun 3D comes to PC! Experience an enhanced world of colorful, blocky action. Featuring dozens of game modes and maps, 1500+ guns plus cross-platform multiplayer and progression."
-      },
-      {
-        "item_key": "63544cf7fcd883be",
-        "section": "paid",
-        "title": "ZED ZONE",
-        "url": "https://store.steampowered.com/app/1211600/",
-        "message_id": "1568689689555374100",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-07T18:12:47.405727+00:00",
-        "description": "A great catastrophe has struck. While on a mission, your aircraft crashes and you are trapped in the Zed Zone. Zombies and monsters are everywhere. To escape, gather materials, upgrade your skills, build shelters, and defeat zombie hordes and mysterious mechs as you chase a glimmer of hope."
-      },
-      {
-        "item_key": "78f9262f6d135447",
-        "section": "paid",
-        "title": "Age of Wonders 4",
-        "url": "https://store.steampowered.com/app/1669000/",
-        "message_id": "1568689697742528562",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-07T18:12:49.342350+00:00",
-        "description": "Rule a fantasy realm of your own design! Explore new magical realms in Age of Wonders’ signature blend of 4X strategy and turn-based tactical combat. Control a faction that grows and changes as you expand your empire with each turn!"
-      },
-      {
-        "item_key": "d90f06d6fd71e362",
-        "section": "paid",
-        "title": "FINAL FANTASY XIV Online",
-        "url": "https://store.steampowered.com/app/39210/",
-        "message_id": "1568689705825083494",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-07T18:12:51.651082+00:00",
-        "description": "Join over 30 million adventurers worldwide and take part in an epic and ever-changing FINAL FANTASY. Experience an unforgettable story, exhilarating battles, and a myriad of captivating environments to explore."
-      },
-      {
-        "item_key": "fc0fcef30cd200d4",
-        "section": "paid",
-        "title": "American Truck Simulator",
-        "url": "https://store.steampowered.com/app/270880/",
-        "message_id": "1568689715647873057",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-07T18:12:54.893688+00:00",
-        "description": "Experience legendary American trucks and deliver various cargoes across sunny California, sandy Nevada, and the Grand Canyon State of Arizona. American Truck Simulator takes you on a journey through the breathtaking landscapes and widely recognized landmarks around the States."
-      },
-      {
-        "item_key": "37dfdfcbe9b896b2",
-        "section": "paid",
-        "title": "Approximately Up",
-        "url": "https://store.steampowered.com/app/3904850/",
-        "message_id": "1568689729162059858",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-07T18:12:56.796853+00:00",
-        "description": "Design, build, and pilot fully modular spaceships in first person, solo or with up to 4 players. Explore 15 unique planets, complete challenging missions, face the dangers of space, and unlock new components to improve or completely rethink your ship."
-      }
-    ]
-  },
   "2026-11-08": {
     "run_state": {
       "section_headers": {
@@ -4277,6 +4136,152 @@
       "status": "skipped",
       "skipped_reason": "no_eligible_winners",
       "updated_at_utc": "2026-12-09T07:26:35.319541+00:00"
+    }
+  },
+  "2026-12-10": {
+    "run_state": {
+      "section_headers": {
+        "free": {
+          "message_id": "1580436713262813365",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-10T04:11:15.812913+00:00"
+        },
+        "paid": {
+          "message_id": "1580436760993861673",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-10T04:11:27.142683+00:00"
+        }
+      },
+      "last_attempt_at_utc": "2026-12-10T04:11:13.063014+00:00",
+      "intro": {
+        "message_id": "1580436703485755413",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-10T04:11:14.186984+00:00"
+      },
+      "footer": {
+        "message_id": "1580436806867091568",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-10T04:11:38.097137+00:00"
+      },
+      "completed": true,
+      "completed_at_utc": "2026-12-10T04:11:39.302228+00:00"
+    },
+    "items": [
+      {
+        "item_key": "c0e12bedbc77090b",
+        "section": "free",
+        "title": "Nin Online",
+        "url": "https://store.steampowered.com/app/1674010/",
+        "message_id": "1580436720015642715",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-10T04:11:17.646086+00:00",
+        "description": "Fight and train with powerful Jutsu to rise through the ranks of your village in a ninja open-world MMORPG. Join over a hundred thousand players worldwide. Play now for free!"
+      },
+      {
+        "item_key": "3f3e235c86055f1b",
+        "section": "free",
+        "title": "Foundation: Galactic Frontier",
+        "url": "https://store.steampowered.com/app/4223760/",
+        "message_id": "1580436727737229492",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-10T04:11:20.173571+00:00",
+        "description": "Command Asimov's OFFICIAL Foundation universe! Live the life as an interstellar trader to exploit your trade routes! Build your starship home, crush enemies in explosive shootouts & outsmart rivals with fleet strategies in epic space wars - with new content expanding your saga!"
+      },
+      {
+        "item_key": "669d70b9ebda3512",
+        "section": "free",
+        "title": "Avakin Life",
+        "url": "https://store.steampowered.com/app/3165680/",
+        "message_id": "1580436738357334116",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-10T04:11:22.005811+00:00",
+        "description": "Avakin Life is an endless social world waiting for you. Live your dream life, from unique and customizable avatars to stylish fashion outfits and personalized dream homes. Hang out with friends, join parties, and embark on adventures in a world where you are in control of everything."
+      },
+      {
+        "item_key": "126ac95bb547d9d8",
+        "section": "free",
+        "title": "Cheese Rolling",
+        "url": "https://store.steampowered.com/app/3809440/",
+        "message_id": "1580436746129121290",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-10T04:11:23.776675+00:00",
+        "description": "Chase a cheese wheel down a steep hill! Tumble with friends in this ragdoll recreation of an English tradition."
+      },
+      {
+        "item_key": "15d0e1ced46d8127",
+        "section": "free",
+        "title": "Doomsday: LS x Dune: Part 3",
+        "url": "https://store.steampowered.com/app/2439510/",
+        "message_id": "1580436753204903999",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-10T04:11:25.587343+00:00",
+        "description": "DOOMSDAY IS COMING"
+      },
+      {
+        "item_key": "f722d51d35874575",
+        "section": "paid",
+        "title": "Fart Together",
+        "url": "https://store.steampowered.com/app/5117550/",
+        "message_id": "1580436767432118314",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-10T04:11:28.799739+00:00",
+        "description": "Fart Together is a physics-based co-op obstacle course game where you steer a shared raft using fart power. Tackle obstacles with 2–4 players in Classic Mode or race rival teams with up to 16 players in Team Race."
+      },
+      {
+        "item_key": "347cc4d21236c756",
+        "section": "paid",
+        "title": "Chained Beasts",
+        "url": "https://store.steampowered.com/app/3569420/",
+        "message_id": "1580436774432415774",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-10T04:11:30.637232+00:00",
+        "description": "Chained Beasts is a 1-4 player co-op gladiator roguelike. Fight chaotic battles chained to your friends. Use your chains or the arena to beat up foes in creative ways and win over the bloodthirsty crowd. Endure physical and mental injuries to defeat fearsome bosses and survive the day."
+      },
+      {
+        "item_key": "b6739bcd79905e98",
+        "section": "paid",
+        "title": "Starship Troopers: Extermination",
+        "url": "https://store.steampowered.com/app/1268750/",
+        "message_id": "1580436781948477573",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-10T04:11:32.373142+00:00",
+        "description": "Starship Troopers: Extermination is an up to 16-player co-op FPS that puts you on the far-off frontlines of an all-out battle against the Bugs! Squad up, grab your rifle, and do your part as an elite Deep Space Vanguard Trooper to take back planets from the Arachnid threat!"
+      },
+      {
+        "item_key": "2c25d103f74ec41d",
+        "section": "paid",
+        "title": "GONE Fishing",
+        "url": "https://store.steampowered.com/app/3645890/",
+        "message_id": "1580436789456539718",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-10T04:11:34.094786+00:00",
+        "description": "GONE Fishing is a 1-8 player survival horror game where you and your friends must work together to stay alive, by fishing. The only way to survive is to keep feeding the lake’s insatiable hunger before it feeds on you. Can you satisfy the hunger... or will you become the next offering?"
+      },
+      {
+        "item_key": "9e3299a8a6a46a24",
+        "section": "paid",
+        "title": "Barnburners",
+        "url": "https://store.steampowered.com/app/4842990/",
+        "message_id": "1580436796838256712",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-10T04:11:36.393165+00:00",
+        "description": "Old school 5 on 5 Arcade hockey! Lay big hits and score top shelf! Pick from 24 teams, build your Franchise, create your own Pro, or play against your friends locally or online!"
+      }
+    ],
+    "winners_state": {
+      "status": "skipped",
+      "skipped_reason": "no_eligible_winners",
+      "updated_at_utc": "2026-12-10T11:01:12.915855+00:00"
     }
   }
 }
