@@ -4277,6 +4277,11 @@
         "posted_at": "2026-12-10T04:11:36.393165+00:00",
         "description": "Old school 5 on 5 Arcade hockey! Lay big hits and score top shelf! Pick from 24 teams, build your Franchise, create your own Pro, or play against your friends locally or online!"
       }
-    ]
+    ],
+    "winners_state": {
+      "status": "skipped",
+      "skipped_reason": "no_eligible_winners",
+      "updated_at_utc": "2026-12-10T11:01:12.915855+00:00"
+    }
   }
 }
