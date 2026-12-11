@@ -4298,6 +4298,11 @@
         "posted_at": "2026-12-11T06:37:36.912504+00:00",
         "description": "Travel across Europe as king of the road, a trucker who delivers important cargo across impressive distances! With dozens of cities to explore, your endurance, skill and speed will all be pushed to their limits."
       }
-    ]
+    ],
+    "winners_state": {
+      "status": "skipped",
+      "skipped_reason": "no_eligible_winners",
+      "updated_at_utc": "2026-12-11T11:54:52.068942+00:00"
+    }
   }
 }
