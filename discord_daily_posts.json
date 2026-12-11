@@ -1,145 +1,4 @@
 {
-  "2026-11-08": {
-    "run_state": {
-      "section_headers": {
-        "free": {
-          "message_id": "1569056230197035029",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-08T18:29:17.385333+00:00"
-        },
-        "paid": {
-          "message_id": "1569056278163103787",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-08T18:29:28.687583+00:00"
-        }
-      },
-      "last_attempt_at_utc": "2026-11-08T18:29:13.024583+00:00",
-      "intro": {
-        "message_id": "1569056214308884652",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-08T18:29:15.543380+00:00"
-      },
-      "footer": {
-        "message_id": "1569056324333867173",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-08T18:29:39.696352+00:00"
-      },
-      "completed": true,
-      "completed_at_utc": "2026-11-08T18:29:40.901390+00:00"
-    },
-    "items": [
-      {
-        "item_key": "3f3e235c86055f1b",
-        "section": "free",
-        "title": "Foundation: Galactic Frontier",
-        "url": "https://store.steampowered.com/app/4223760/",
-        "message_id": "1569056237679812628",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-08T18:29:19.330846+00:00",
-        "description": "Command Asimov's OFFICIAL Foundation universe! Live the life as an interstellar trader to exploit your trade routes! Build your starship home, crush enemies in explosive shootouts & outsmart rivals with fleet strategies in epic space wars - with new content expanding your saga!"
-      },
-      {
-        "item_key": "7b020dbec34cb3b9",
-        "section": "free",
-        "title": "Global Strike",
-        "url": "https://store.steampowered.com/app/2322660/",
-        "message_id": "1569056245900517556",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-08T18:29:21.294402+00:00",
-        "description": "Global Strike is a free FPS game which has more than 300 million faithful players in China. Now the battle is on, there are various modes and weapons for you to explore! Call your friends and join us,get into the battle field now!"
-      },
-      {
-        "item_key": "15d0e1ced46d8127",
-        "section": "free",
-        "title": "Doomsday: Last Survivors",
-        "url": "https://store.steampowered.com/app/2439510/",
-        "message_id": "1569056254121484388",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-08T18:29:23.063674+00:00",
-        "description": "Z-Virus Adventure upgrade! Defend the survivors' last shelter from the zombies!"
-      },
-      {
-        "item_key": "dc8ee5414a02bb9d",
-        "section": "free",
-        "title": "Brighter Shores",
-        "url": "https://store.steampowered.com/app/2791440/",
-        "message_id": "1569056261545140375",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-08T18:29:25.127690+00:00",
-        "description": "Brighter Shores is an all new adventure from award winning MMORPG designer Andrew Gower. It is an enchanting point-and-click style RPG with hundreds of hours of gameplay, set in a land of magic and mysteries, with a huge number of professions to try, and something new to find around every corner."
-      },
-      {
-        "item_key": "33987a2ac0bb9d12",
-        "section": "free",
-        "title": "Warspear Online",
-        "url": "https://store.steampowered.com/app/326360/",
-        "message_id": "1569056270231670994",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-08T18:29:27.027287+00:00",
-        "description": "Create your hero and dive into an epic 2D MMORPG! Explore a vast open world, conquer castles, battle in free-for-all PvP, team up in guilds, join Alliance wars, explore dungeons, and celebrate with fun in-game events!"
-      },
-      {
-        "item_key": "122d5cd5f545d6d0",
-        "section": "paid",
-        "title": "Overcooked! 2",
-        "url": "https://store.steampowered.com/app/728880/",
-        "message_id": "1569056284916064381",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-08T18:29:30.627211+00:00",
-        "description": "Overcooked returns with a brand-new helping of chaotic cooking action! Journey back to the Onion Kingdom and assemble your team of chefs in classic couch co-op or online play for up to four players. Hold onto your aprons… it’s time to save the world again!"
-      },
-      {
-        "item_key": "39a73d874ec7688b",
-        "section": "paid",
-        "title": "Trash Day",
-        "url": "https://store.steampowered.com/app/3314580/",
-        "message_id": "1569056293262594169",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-08T18:29:32.470655+00:00",
-        "description": "Team up with your raccoon squad in this physics-based co-op adventure for up to 6 players. Scavenge trash, fill your stolen wagon, and haul it to Raccoon Paradise. Live your best raccoon life."
-      },
-      {
-        "item_key": "77bcd54c506ea476",
-        "section": "paid",
-        "title": "Mycopunk",
-        "url": "https://store.steampowered.com/app/3247750/",
-        "message_id": "1569056300594372729",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-08T18:29:34.242779+00:00",
-        "description": "Cut through fungal aliens in this hyper-customizable, mission based looter shooter. Hundreds of hand-crafted upgrades, 4-player co-op, and a little roach man. What’s not to love?"
-      },
-      {
-        "item_key": "1d618bcc397d669f",
-        "section": "paid",
-        "title": "Absolum",
-        "url": "https://store.steampowered.com/app/1904480/",
-        "message_id": "1569056308445970603",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-08T18:29:36.143301+00:00",
-        "description": "Fight as the outcast heroes of Talamh in a fierce battle to retake magic from Sun King Azra’s grasp in Absolum, an original roguelite beat ‘em up by Dotemu."
-      },
-      {
-        "item_key": "5251ea1e076b8b10",
-        "section": "paid",
-        "title": "DRAGON BALL FighterZ",
-        "url": "https://store.steampowered.com/app/678950/",
-        "message_id": "1569056316394045591",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-08T18:29:37.987189+00:00",
-        "description": "DRAGON BALL FighterZ is born from what makes the DRAGON BALL series so loved and famous: endless spectacular fights with its all-powerful fighters."
-      }
-    ]
-  },
   "2026-11-09": {
     "run_state": {
       "section_headers": {
@@ -4282,6 +4141,168 @@
       "status": "skipped",
       "skipped_reason": "no_eligible_winners",
       "updated_at_utc": "2026-12-10T11:01:12.915855+00:00"
+    }
+  },
+  "2026-12-11": {
+    "run_state": {
+      "section_headers": {
+        "demo_playtest": {
+          "message_id": "1580835821328539730",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-11T06:37:10.469565+00:00"
+        },
+        "free": {
+          "message_id": "1580835837028081665",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-11T06:37:14.408076+00:00"
+        },
+        "paid": {
+          "message_id": "1580835881894289479",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-11T06:37:24.926715+00:00"
+        }
+      },
+      "last_attempt_at_utc": "2026-12-11T06:37:06.461240+00:00",
+      "intro": {
+        "message_id": "1580835805742764053",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-11T06:37:08.900458+00:00"
+      },
+      "footer": {
+        "message_id": "1580835939184283762",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-11T06:37:38.930581+00:00"
+      },
+      "completed": true,
+      "completed_at_utc": "2026-12-11T06:37:40.134777+00:00"
+    },
+    "items": [
+      {
+        "item_key": "25492fc327891032",
+        "section": "demo_playtest",
+        "title": "SUPERPANEL",
+        "url": "https://store.steampowered.com/app/3867450/",
+        "message_id": "1580835827704012910",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_demo_playtest",
+        "posted_at": "2026-12-11T06:37:12.729311+00:00",
+        "description": "SUPERPANEL is a hardcore tactical shooter with high lethality for solo players or groups of friends. Customize your gear and squads, take on dangerous missions through urban labyrinths, and fight your way to the heart of Megaslavia. Enemies are both humans and monsters."
+      },
+      {
+        "item_key": "b1c75f80b3ff8c43",
+        "section": "free",
+        "title": "Clip Out: Backrooms",
+        "url": "https://store.steampowered.com/app/5520650/",
+        "message_id": "1580835844175175731",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-11T06:37:16.113149+00:00",
+        "description": "Play solo or in online co-op for up to 4 players in this PSX style extraction roguelite based on the Backrooms. Explore procedural levels, scavenge for loot, and extract alive to upgrade your gear."
+      },
+      {
+        "item_key": "33987a2ac0bb9d12",
+        "section": "free",
+        "title": "Warspear Online",
+        "url": "https://store.steampowered.com/app/326360/",
+        "message_id": "1580835851397501031",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-11T06:37:18.210115+00:00",
+        "description": "Create your hero and dive into an epic 2D MMORPG! Explore a vast open world, conquer castles, battle in free-for-all PvP, team up in guilds, join Alliance wars, explore dungeons, and celebrate with fun in-game events!"
+      },
+      {
+        "item_key": "af1ad76bff5b73bf",
+        "section": "free",
+        "title": "Wurm Online",
+        "url": "https://store.steampowered.com/app/1179680/",
+        "message_id": "1580835860134371338",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-11T06:37:20.063365+00:00",
+        "description": "A sandbox MMORPG that has pushed the boundaries on what it means to be open world and stood the test of time. Dig, mine, shape the world around you and make your lasting mark!"
+      },
+      {
+        "item_key": "b8ce4902847aeb2e",
+        "section": "free",
+        "title": "Atlantica Global",
+        "url": "https://store.steampowered.com/app/1232420/",
+        "message_id": "1580835867579387957",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-11T06:37:21.805106+00:00",
+        "description": "Atlantica Global is a free-to-play (F2P) massive multiplayer online role-playing game (MMORPG), with a tactical combat system. Venture out in to the world of Atlantis where you'll find otherworldly monsters, amazing gear, and even more battle-hardened adventurers like yourself."
+      },
+      {
+        "item_key": "bd3602edb09f77a2",
+        "section": "free",
+        "title": "EverQuest",
+        "url": "https://store.steampowered.com/app/205710/",
+        "message_id": "1580835874986401906",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-11T06:37:23.387444+00:00",
+        "description": "Welcome to EverQuest® - the original fantasy MMORPG. Explore huge worlds, fight challenging foes, and grow your character with friends. Discover why players have quested, grouped, and raided in Norrath for more than two decades."
+      },
+      {
+        "item_key": "e615cc7082e28133",
+        "section": "paid",
+        "title": "Everwind",
+        "url": "https://store.steampowered.com/app/2253100/",
+        "message_id": "1580835888114573312",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-11T06:37:26.897925+00:00",
+        "description": "Everwind is a novel take on RPG and Sandbox Survival genre in First-Person-Perspective. Embark on the adventure with your friends - Build a base on a flying island-ship, gather resources, craft, loot, and fight while you rise above the clouds to uncover the mysteries of this world!"
+      },
+      {
+        "item_key": "c1cf4e1e28911638",
+        "section": "paid",
+        "title": "Permafrost",
+        "url": "https://store.steampowered.com/app/2254990/",
+        "message_id": "1580835896658362473",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-11T06:37:29.390390+00:00",
+        "description": "Permafrost is a story-driven survival sandbox set in a frozen, post-apocalyptic world. Discover a vast lore-rich open world, alone or in co-op with up to 4 players. Explore, scavenge, craft, and build a network of shelters to outlast the cold."
+      },
+      {
+        "item_key": "d0379c8698b0a997",
+        "section": "paid",
+        "title": "Hell Let Loose",
+        "url": "https://store.steampowered.com/app/686810/",
+        "message_id": "1580835906909110306",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-11T06:37:32.210240+00:00",
+        "description": "Join the ever expanding experience of Hell Let Loose - a hardcore World War Two first person shooter with epic battles of 100 players with infantry, tanks, artillery, a dynamically shifting front line and a unique resource based RTS-inspired meta-game."
+      },
+      {
+        "item_key": "d7b9752508f80d7c",
+        "section": "paid",
+        "title": "Abyssus",
+        "url": "https://store.steampowered.com/app/1721110/",
+        "message_id": "1580835918682521611",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-11T06:37:34.139744+00:00",
+        "description": "Choose your loadout, blast through the corrupted denizens of a sunken civilization, and wield godly powers in Abyssus – a fast-paced 1-to-4 players FPS and roguelite brinepunk adventure."
+      },
+      {
+        "item_key": "ee9a7cc71c72903d",
+        "section": "paid",
+        "title": "Euro Truck Simulator 2",
+        "url": "https://store.steampowered.com/app/227300/",
+        "message_id": "1580835927050158204",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-11T06:37:36.912504+00:00",
+        "description": "Travel across Europe as king of the road, a trucker who delivers important cargo across impressive distances! With dozens of cities to explore, your endurance, skill and speed will all be pushed to their limits."
+      }
+    ],
+    "winners_state": {
+      "status": "skipped",
+      "skipped_reason": "no_eligible_winners",
+      "updated_at_utc": "2026-12-11T11:54:52.068942+00:00"
     }
   }
 }
