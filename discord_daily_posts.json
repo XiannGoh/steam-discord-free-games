@@ -1,145 +1,4 @@
 {
-  "2026-11-09": {
-    "run_state": {
-      "section_headers": {
-        "free": {
-          "message_id": "1569489083200442419",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-09T23:09:17.572940+00:00"
-        },
-        "paid": {
-          "message_id": "1569489129610281062",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-09T23:09:29.353316+00:00"
-        }
-      },
-      "last_attempt_at_utc": "2026-11-09T23:09:12.642002+00:00",
-      "intro": {
-        "message_id": "1569489065676513362",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-09T23:09:15.802306+00:00"
-      },
-      "footer": {
-        "message_id": "1569489179610714145",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-09T23:09:40.563165+00:00"
-      },
-      "completed": true,
-      "completed_at_utc": "2026-11-09T23:09:41.769791+00:00"
-    },
-    "items": [
-      {
-        "item_key": "bd3602edb09f77a2",
-        "section": "free",
-        "title": "EverQuest",
-        "url": "https://store.steampowered.com/app/205710/",
-        "message_id": "1569489090267717734",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-09T23:09:19.240482+00:00",
-        "description": "Welcome to EverQuest® - the original fantasy MMORPG. Explore huge worlds, fight challenging foes, and grow your character with friends. Discover why players have quested, grouped, and raided in Norrath for more than two decades."
-      },
-      {
-        "item_key": "e440a8dcd5fc8af3",
-        "section": "free",
-        "title": "Armored Warfare",
-        "url": "https://store.steampowered.com/app/443110/",
-        "message_id": "1569489100069675058",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-09T23:09:21.552683+00:00",
-        "description": "Wage war against players from around the world with an unstoppable arsenal of 300+ powerful armored combat vehicles. Compete in PvP tank combat, complete co-op missions, and crush your enemies on breathtaking maps, from scorching deserts to neon-drenched urban jungles."
-      },
-      {
-        "item_key": "cbda4b7c95cb42af",
-        "section": "free",
-        "title": "Burger Shift: Team Rush: Prologue",
-        "url": "https://store.steampowered.com/app/3821150/",
-        "message_id": "1569489106784747634",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-09T23:09:23.223497+00:00",
-        "description": "Run the world's most chaotic fast food joint! Play solo or with up to 8 friends as you take orders, make burgers, and hustle to keep customers happy. Grow your business with every shift."
-      },
-      {
-        "item_key": "17e496574361fc3c",
-        "section": "free",
-        "title": "Z1 Battle Royale",
-        "url": "https://store.steampowered.com/app/433850/",
-        "message_id": "1569489114250612762",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-09T23:09:25.106789+00:00",
-        "description": "Z1 Battle Royale is a Free to Play, fast-paced, action arcade, competitive Battle Royale. Staying true to its \"King of the Kill\" roots, the game has been revamped and restored to the classic feel, look, and gameplay everyone fell in love with. Play solo, duos, or fives and be the last ones standing."
-      },
-      {
-        "item_key": "4c27f8040f09e32e",
-        "section": "free",
-        "title": "EverQuest II",
-        "url": "https://store.steampowered.com/app/201230/",
-        "message_id": "1569489122106671215",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-09T23:09:26.795482+00:00",
-        "description": "EverQuest® II is a deep fantasy MMORPG with over two decades of content, a thriving world, and ongoing expansions that keep Norrath growing. Create your hero and adventure through a massively rich, ever-evolving universe."
-      },
-      {
-        "item_key": "e4923aabd691124d",
-        "section": "paid",
-        "title": "Brick Buddies",
-        "url": "https://store.steampowered.com/app/4901540/",
-        "message_id": "1569489139986997268",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-09T23:09:31.116275+00:00",
-        "description": "Pick up a brick and build a little world. Follow the instructions, add stickers, and collect new models in this cozy brick-building game. Unwind on your own or grow your collection with friends."
-      },
-      {
-        "item_key": "0ac968edde489a9d",
-        "section": "paid",
-        "title": "Lucid Cats",
-        "url": "https://store.steampowered.com/app/4778540/",
-        "message_id": "1569489147343671423",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-09T23:09:32.839563+00:00",
-        "description": "An online co-op horror extraction game. Fall asleep, loot a shared nightmare, and find the escape to keep your valuables."
-      },
-      {
-        "item_key": "43e7ecf536ba2160",
-        "section": "paid",
-        "title": "DIG",
-        "url": "https://store.steampowered.com/app/3548510/",
-        "message_id": "1569489154616860742",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-09T23:09:34.645380+00:00",
-        "description": "A cozy online co-op digging game for 1-8 friends. Dig a hole in your sunny backyard, find ore and lost blueprints, craft lovely things in your workshop and ship them to customers around the world, who write back with letters and photos. No timers. Just dig."
-      },
-      {
-        "item_key": "32dbd27b7fbcfba8",
-        "section": "paid",
-        "title": "BOOST VECTOR EX",
-        "url": "https://store.steampowered.com/app/3832030/",
-        "message_id": "1569489162191634564",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-09T23:09:36.905712+00:00",
-        "description": "RUN FAST. Faster than any other. Take control of a Vector Master and sprint in uncompromising pure parkour racing. Hone your style with responsive, flowing controls and break limits in the Premier Vector World Cup. The race, your friends, and victory beckon your arrival... Did I mention it was fast?"
-      },
-      {
-        "item_key": "414f693c8f118ca1",
-        "section": "paid",
-        "title": "Crab Champions",
-        "url": "https://store.steampowered.com/app/774801/",
-        "message_id": "1569489171381493791",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-09T23:09:38.716849+00:00",
-        "description": "Claw your way across exotic islands combining fluid movement with fast paced combat to become a Crab Champion in this third person roguelike shooter."
-      }
-    ]
-  },
   "2026-11-10": {
     "run_state": {
       "section_headers": {
@@ -4304,5 +4163,162 @@
       "skipped_reason": "no_eligible_winners",
       "updated_at_utc": "2026-12-11T11:54:52.068942+00:00"
     }
+  },
+  "2026-12-12": {
+    "run_state": {
+      "section_headers": {
+        "demo_playtest": {
+          "message_id": "1581197503431446569",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-12T06:34:22.557662+00:00"
+        },
+        "free": {
+          "message_id": "1581197519705342006",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-12T06:34:26.335586+00:00"
+        },
+        "paid": {
+          "message_id": "1581197564718616588",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-12T06:34:36.837131+00:00"
+        }
+      },
+      "last_attempt_at_utc": "2026-12-12T06:34:18.447677+00:00",
+      "intro": {
+        "message_id": "1581197490999525428",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-12T06:34:20.463032+00:00"
+      },
+      "footer": {
+        "message_id": "1581197612189745224",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-12T06:34:48.293036+00:00"
+      },
+      "completed": true,
+      "completed_at_utc": "2026-12-12T06:34:49.497774+00:00"
+    },
+    "items": [
+      {
+        "item_key": "e69a9ba1de3dafcc",
+        "section": "demo_playtest",
+        "title": "TROLLHEIM: GNOMES",
+        "url": "https://store.steampowered.com/app/4139890/",
+        "message_id": "1581197511408877718",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_demo_playtest",
+        "posted_at": "2026-12-12T06:34:24.729350+00:00",
+        "description": "Explore an ancient, living forest as a tiny gnome in this co-op PVE survival crafting adventure inspired by Nordic folklore. Gather, craft and build a home for your gnome family amongst the treetops, and encounter the Väsen, mythical beings both friendly and dangerous. Play solo or up to 8 players"
+      },
+      {
+        "item_key": "110910710d59b3ef",
+        "section": "free",
+        "title": "Eterspire",
+        "url": "https://store.steampowered.com/app/2144600/",
+        "message_id": "1581197526671958037",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-12T06:34:28.144440+00:00",
+        "description": "Eterspire is a cozy old-school MMORPG where skill and dedication define your progression. Grind for gear, explore the vibrant world of Aetera, discover new content every two weeks, and join a growing, welcoming community in a free-to-play MMO with PC and mobile crossplay."
+      },
+      {
+        "item_key": "1a32bec1d0e4c322",
+        "section": "free",
+        "title": "KUBOOM",
+        "url": "https://store.steampowered.com/app/513000/",
+        "message_id": "1581197534498394184",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-12T06:34:29.823082+00:00",
+        "description": "Cross-platform hurricane online 3D Shooter"
+      },
+      {
+        "item_key": "cc37ba1d6fa83e79",
+        "section": "free",
+        "title": "Entropia Universe",
+        "url": "https://store.steampowered.com/app/3642750/",
+        "message_id": "1581197541481910422",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-12T06:34:31.561229+00:00",
+        "description": "Entropia Universe is a unique massively multiplayer online game (MMO) where virtual assets hold real-world value and players can participate in a thriving virtual sandbox economy."
+      },
+      {
+        "item_key": "19d29711af410717",
+        "section": "free",
+        "title": "Frontline 1942: Battles of the World War 2",
+        "url": "https://store.steampowered.com/app/2564660/",
+        "message_id": "1581197548498976941",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-12T06:34:33.282978+00:00",
+        "description": "Immerse yourself in the times of the Second World War II and become a real hero! Shoot, capture, win – the path to glory is paved with shells!"
+      },
+      {
+        "item_key": "cab22b7a437091bb",
+        "section": "free",
+        "title": "MONSTER CARDS",
+        "url": "https://store.steampowered.com/app/2010530/",
+        "message_id": "1581197556208369757",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-12T06:34:35.357414+00:00",
+        "description": "Bring your original deck of cards and play against everyone!"
+      },
+      {
+        "item_key": "3b5bdd4b5b3f4523",
+        "section": "paid",
+        "title": "Punch Upon a Time",
+        "url": "https://store.steampowered.com/app/4485570/",
+        "message_id": "1581197571035111574",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-12T06:34:38.824317+00:00",
+        "description": "Punch Upon a Time is a team-based party fighter inspired by Smash Bros where you take on rounds of modes, mini-games, and combat alongside your friends. Assemble a squad of the biggest fairy tale names to punch, dunk, fly, score, and sumo your way to victory as the LAST TEAM STANDING."
+      },
+      {
+        "item_key": "7206bef128e5e4da",
+        "section": "paid",
+        "title": "Line Up and Wait",
+        "url": "https://store.steampowered.com/app/5598620/",
+        "message_id": "1581197579901997106",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-12T06:34:41.224463+00:00",
+        "description": "You're the tower and approach controller at 36 real airports in the US, Europe, Canada and Australia. Clear the traffic to push back, taxi, take off and land, vector it round the storms on radar, train up through a career, work it with friends, and build airports of your own for the Workshop."
+      },
+      {
+        "item_key": "7b0446fa50ff8bd3",
+        "section": "paid",
+        "title": "Generation Zero®",
+        "url": "https://store.steampowered.com/app/704270/",
+        "message_id": "1581197589284397166",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-12T06:34:43.010518+00:00",
+        "description": "Generation Zero is a stealth-action shooter where you wage guerilla warfare against lethal mechanical enemies. Explore a vast open world map inspired by the Swedish Cold War era, take part in the resistance alone or with up to three friends in seamless co-op."
+      },
+      {
+        "item_key": "7e48bf7d40ceab6d",
+        "section": "paid",
+        "title": "9 Kings",
+        "url": "https://store.steampowered.com/app/2784470/",
+        "message_id": "1581197596817367060",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-12T06:34:44.943643+00:00",
+        "description": "A fast-paced roguelike kingdom builder. Grow your empire and fight massive battles against powerful rival kings. Break the game with thousands of insane builds to become the King of Kings."
+      },
+      {
+        "item_key": "317f349a1729fab2",
+        "section": "paid",
+        "title": "The Riftbreaker",
+        "url": "https://store.steampowered.com/app/780310/",
+        "message_id": "1581197605004644432",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-12T06:34:46.599375+00:00",
+        "description": "The Riftbreaker is a solo or Co-op base-building, survival game with Action-RPG elements for up to 4 players. Hack & slash countless hordes of enemies. Build up your base, craft powerful weapons and research new inventions to survive."
+      }
+    ]
   }
 }
