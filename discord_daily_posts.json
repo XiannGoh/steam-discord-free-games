@@ -4319,6 +4319,11 @@
         "posted_at": "2026-12-12T06:34:46.599375+00:00",
         "description": "The Riftbreaker is a solo or Co-op base-building, survival game with Action-RPG elements for up to 4 players. Hack & slash countless hordes of enemies. Build up your base, craft powerful weapons and research new inventions to survive."
       }
-    ]
+    ],
+    "winners_state": {
+      "status": "skipped",
+      "skipped_reason": "no_eligible_winners",
+      "updated_at_utc": "2026-12-12T12:05:46.571276+00:00"
+    }
   }
 }
