@@ -4357,6 +4357,11 @@
         "posted_at": "2026-12-13T05:17:20.153448+00:00",
         "description": "A multiplayer AC-130 gunship roguelite. Hunt convoys in thermal, bring entire streets down with 105mm shells, and stack upgrades mid-fight until the whole arsenal is yours. Squad up with three friends or hold the wall against the zombie horde. They can't see you. You see everything."
       }
-    ]
+    ],
+    "winners_state": {
+      "status": "skipped",
+      "skipped_reason": "no_eligible_winners",
+      "updated_at_utc": "2026-12-13T09:54:14.175551+00:00"
+    }
   }
 }
