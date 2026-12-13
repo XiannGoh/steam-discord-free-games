@@ -1,112 +1,4 @@
 {
-  "2026-11-10": {
-    "run_state": {
-      "section_headers": {
-        "free": {
-          "message_id": "1569810165031637023",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-10T20:25:09.231922+00:00"
-        },
-        "paid": {
-          "message_id": "1569810186141573243",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-10T20:25:14.522823+00:00"
-        }
-      },
-      "last_attempt_at_utc": "2026-11-10T20:25:04.966690+00:00",
-      "intro": {
-        "message_id": "1569810148497825813",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-10T20:25:07.696956+00:00"
-      },
-      "footer": {
-        "message_id": "1569810236095860837",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-10T20:25:26.355470+00:00"
-      },
-      "completed": true,
-      "completed_at_utc": "2026-11-10T20:25:27.560613+00:00"
-    },
-    "items": [
-      {
-        "item_key": "cab22b7a437091bb",
-        "section": "free",
-        "title": "MONSTER CARDS",
-        "url": "https://store.steampowered.com/app/2010530/",
-        "message_id": "1569810171398721689",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-10T20:25:11.130167+00:00",
-        "description": "Bring your original deck of cards and play against everyone!"
-      },
-      {
-        "item_key": "43d98e264df42a63",
-        "section": "free",
-        "title": "Nexus Legacy",
-        "url": "https://store.steampowered.com/app/4661910/",
-        "message_id": "1569810179443138601",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-10T20:25:12.802157+00:00",
-        "description": "Rebuild civilization from a single planet in Nexus Legacy, a persistent sci-fi 4X MMO. Colonize worlds, manage resources, research technologies, command fleets, forge alliances, and fight for control of a living galaxy."
-      },
-      {
-        "item_key": "777e8fd167510e18",
-        "section": "paid",
-        "title": "Allumeria",
-        "url": "https://store.steampowered.com/app/3516590/",
-        "message_id": "1569810194006020288",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-10T20:25:16.746121+00:00",
-        "description": "A classic voxel sandbox combined with in-depth progression through exploration, dungeon crawling and boss battles. Spend every minute discovering new weapons, abilities, resources, enemies, structures, mechanics and tools. With a strong focus on discovery, variety and creativity, the world is yours."
-      },
-      {
-        "item_key": "c37ca1e760ed792b",
-        "section": "paid",
-        "title": "WARRIORS: Abyss",
-        "url": "https://store.steampowered.com/app/3178350/",
-        "message_id": "1569810202994151514",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-10T20:25:18.424359+00:00",
-        "description": "Through victory and defeat, traverse the merciless trials of hell."
-      },
-      {
-        "item_key": "d3b044efbe2af874",
-        "section": "paid",
-        "title": "Gladio Mori",
-        "url": "https://store.steampowered.com/app/2689120/",
-        "message_id": "1569810210350964796",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-10T20:25:20.208482+00:00",
-        "description": "Gladio Mori is a physics-driven gladiator fighting game with no health bars. Stab on arteries, pierce vital organs and cut off limbs. Build your own movesets, paint your fighter and battle friends online with cross-play."
-      },
-      {
-        "item_key": "d4d767af035b2878",
-        "section": "paid",
-        "title": "Happy's Humble Burger Cult",
-        "url": "https://store.steampowered.com/app/3453910/",
-        "message_id": "1569810217250721833",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-10T20:25:21.984261+00:00",
-        "description": "The original cooking horror returns in an unhinged co-op experience for 1-4 players. Grill burgers, serve customers, and hit your quota before the kitchen turns into a nightmare. When Asset Joy begins her hunt, try to escape alive and extract your hard-earned cash to survive another shift."
-      },
-      {
-        "item_key": "61264f42c4e89907",
-        "section": "paid",
-        "title": "Human Fall Flat",
-        "url": "https://store.steampowered.com/app/477160/",
-        "message_id": "1569810224771109019",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-10T20:25:24.457953+00:00",
-        "description": "Human Fall Flat is a hilarious, light-hearted platformer set in floating dreamscapes that can be played solo or with up to 8 players online. Free new levels keep its vibrant community rewarded."
-      }
-    ]
-  },
   "2026-11-11": {
     "run_state": {
       "section_headers": {
@@ -4324,6 +4216,152 @@
       "status": "skipped",
       "skipped_reason": "no_eligible_winners",
       "updated_at_utc": "2026-12-12T12:05:46.571276+00:00"
+    }
+  },
+  "2026-12-13": {
+    "run_state": {
+      "section_headers": {
+        "free": {
+          "message_id": "1581540417420398637",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-13T05:16:59.269561+00:00"
+        },
+        "paid": {
+          "message_id": "1581540462727274517",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-13T05:17:10.102713+00:00"
+        }
+      },
+      "last_attempt_at_utc": "2026-12-13T05:16:54.701162+00:00",
+      "intro": {
+        "message_id": "1581540400559161527",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-13T05:16:57.808257+00:00"
+      },
+      "footer": {
+        "message_id": "1581540514002636802",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-13T05:17:22.459831+00:00"
+      },
+      "completed": true,
+      "completed_at_utc": "2026-12-13T05:17:23.665037+00:00"
+    },
+    "items": [
+      {
+        "item_key": "571664ded03b4870",
+        "section": "free",
+        "title": "Gunship Battle Total Warfare",
+        "url": "https://store.steampowered.com/app/3029540/",
+        "message_id": "1581540423682359507",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-13T05:17:01.046092+00:00",
+        "description": "In a post-apocalyptic world submerged by the sea, the wake of the enemy is apparent at every turn. From turning the tides of naval warfare to dominating the skies in break-neck aerial combat, every decision you make will change the outcome of the battle."
+      },
+      {
+        "item_key": "17e496574361fc3c",
+        "section": "free",
+        "title": "Z1 Battle Royale",
+        "url": "https://store.steampowered.com/app/433850/",
+        "message_id": "1581540430539919453",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-13T05:17:02.698960+00:00",
+        "description": "Z1 Battle Royale is a Free to Play, fast-paced, action arcade, competitive Battle Royale. Staying true to its \"King of the Kill\" roots, the game has been revamped and restored to the classic feel, look, and gameplay everyone fell in love with. Play solo, duos, or fives and be the last ones standing."
+      },
+      {
+        "item_key": "ea3b57ec9e6660eb",
+        "section": "free",
+        "title": "Different Strokes",
+        "url": "https://store.steampowered.com/app/2102020/",
+        "message_id": "1581540438324682925",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-13T05:17:04.490008+00:00",
+        "description": "A collaborative online painting game where players can create, edit, and rate each other's art!"
+      },
+      {
+        "item_key": "c07070bcbbfbc179",
+        "section": "free",
+        "title": "Tribal Wars",
+        "url": "https://store.steampowered.com/app/675690/",
+        "message_id": "1581540445660520528",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-13T05:17:06.182721+00:00",
+        "description": "Compete in hardcore PvP strategy in persistent game worlds where real time resource and troop management in coordination with other players is required to expand your kingdom from one village to hundreds as you conquer the map in this winner takes all medieval contest."
+      },
+      {
+        "item_key": "c88ae3286bbaaff2",
+        "section": "free",
+        "title": "The Expendabros",
+        "url": "https://store.steampowered.com/app/312990/",
+        "message_id": "1581540452601954304",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-13T05:17:08.607690+00:00",
+        "description": "The Expendabros have assembled and set their sights on the forces of ruthless arms dealer Conrad Stonebanks in the forests of Eastern Europe."
+      },
+      {
+        "item_key": "1edd7298b1274d9d",
+        "section": "paid",
+        "title": "SCP: 5K",
+        "url": "https://store.steampowered.com/app/872670/",
+        "message_id": "1581540468976779304",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-13T05:17:11.748308+00:00",
+        "description": "SCP: 5K is a co-op or singleplayer tactical horror FPS project that puts players in the midst of a conspiracy where the SCP Foundation has turned on humanity. Enjoy Early Access as we continue to work towards a completed full release of the project!"
+      },
+      {
+        "item_key": "aa8e2b8b4dfe71ab",
+        "section": "paid",
+        "title": "Story Bored",
+        "url": "https://store.steampowered.com/app/5063700/",
+        "message_id": "1581540475871953000",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-13T05:17:13.421155+00:00",
+        "description": "DIRECT, CAST, AND DRAW... THEN PRAY YOUR FRIENDS KNOW HOW TO VOICE IT OVER..."
+      },
+      {
+        "item_key": "a16e49cbc785853c",
+        "section": "paid",
+        "title": "Dumb Ways to Build",
+        "url": "https://store.steampowered.com/app/4412320/",
+        "message_id": "1581540483098878134",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-13T05:17:15.736083+00:00",
+        "description": "Dumb Ways to Build is a chaotic, physics-based co-op game. Team up with friends to assemble your crew and take-on dangerous construction jobs. With all the gear and no idea, work together to build your path forward, or die trying!"
+      },
+      {
+        "item_key": "c4826bd48cb5b7ba",
+        "section": "paid",
+        "title": "MISERY",
+        "url": "https://store.steampowered.com/app/2119830/",
+        "message_id": "1581540492816945213",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-13T05:17:17.721670+00:00",
+        "description": "MISERY is a 1–10 player co-op survival game set in a nuclear disaster zone. Here, every day is a struggle: search radioactive ruins for resources, build your bunker, craft weapons, and explore a weird, procedurally-generated world with your friends. Beware of anomalies, monsters, and armed bandits."
+      },
+      {
+        "item_key": "f9988906f29f0d73",
+        "section": "paid",
+        "title": "Metal Thunder",
+        "url": "https://store.steampowered.com/app/3091340/",
+        "message_id": "1581540500933054627",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-13T05:17:20.153448+00:00",
+        "description": "A multiplayer AC-130 gunship roguelite. Hunt convoys in thermal, bring entire streets down with 105mm shells, and stack upgrades mid-fight until the whole arsenal is yours. Squad up with three friends or hold the wall against the zombie horde. They can't see you. You see everything."
+      }
+    ],
+    "winners_state": {
+      "status": "skipped",
+      "skipped_reason": "no_eligible_winners",
+      "updated_at_utc": "2026-12-13T09:54:14.175551+00:00"
     }
   }
 }
