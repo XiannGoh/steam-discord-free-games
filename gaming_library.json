@@ -15,12 +15,12 @@
       "assignments": {
         "195462430535581708": {
           "status": "dropped",
-          "updated_at_utc": "2026-12-14T00:32:55.093963+00:00"
+          "updated_at_utc": "2026-12-14T18:34:23.990386+00:00"
         }
       },
       "archived": true,
       "created_at_utc": "2026-04-10T09:39:19.389733+00:00",
-      "updated_at_utc": "2026-12-14T00:32:55.093991+00:00",
+      "updated_at_utc": "2026-12-14T18:34:23.990410+00:00",
       "conflicting_users": [],
       "last_activity_date": "2026-12-14"
     },
@@ -38,12 +38,12 @@
       "assignments": {
         "195462430535581708": {
           "status": "dropped",
-          "updated_at_utc": "2026-12-14T00:33:01.114373+00:00"
+          "updated_at_utc": "2026-12-14T18:34:29.185052+00:00"
         }
       },
       "archived": true,
       "created_at_utc": "2026-04-10T09:39:31.041650+00:00",
-      "updated_at_utc": "2026-12-14T00:33:01.114399+00:00",
+      "updated_at_utc": "2026-12-14T18:34:29.185075+00:00",
       "conflicting_users": [],
       "last_activity_date": "2026-12-14"
     },
@@ -61,12 +61,12 @@
       "assignments": {
         "195462430535581708": {
           "status": "dropped",
-          "updated_at_utc": "2026-12-14T00:33:00.088902+00:00"
+          "updated_at_utc": "2026-12-14T18:34:28.581779+00:00"
         }
       },
       "archived": true,
       "created_at_utc": "2026-04-13T09:19:36.758638+00:00",
-      "updated_at_utc": "2026-12-14T00:33:00.088928+00:00",
+      "updated_at_utc": "2026-12-14T18:34:28.581801+00:00",
       "conflicting_users": [],
       "last_activity_date": "2026-12-14"
     },
@@ -84,12 +84,12 @@
       "assignments": {
         "195462430535581708": {
           "status": "dropped",
-          "updated_at_utc": "2026-12-14T00:32:49.513181+00:00"
+          "updated_at_utc": "2026-12-14T18:34:18.168523+00:00"
         }
       },
       "archived": true,
       "created_at_utc": "2026-04-13T09:19:36.851684+00:00",
-      "updated_at_utc": "2026-12-14T00:32:49.513208+00:00",
+      "updated_at_utc": "2026-12-14T18:34:18.168547+00:00",
       "conflicting_users": [],
       "last_activity_date": "2026-12-14"
     },
@@ -107,12 +107,12 @@
       "assignments": {
         "195462430535581708": {
           "status": "dropped",
-          "updated_at_utc": "2026-12-14T00:33:06.415834+00:00"
+          "updated_at_utc": "2026-12-14T18:34:34.529250+00:00"
         }
       },
       "archived": true,
       "created_at_utc": "2026-04-13T09:19:41.011252+00:00",
-      "updated_at_utc": "2026-12-14T00:33:06.415857+00:00",
+      "updated_at_utc": "2026-12-14T18:34:34.529274+00:00",
       "conflicting_users": [],
       "last_activity_date": "2026-12-14"
     },
@@ -130,12 +130,12 @@
       "assignments": {
         "195462430535581708": {
           "status": "dropped",
-          "updated_at_utc": "2026-12-14T00:33:05.838800+00:00"
+          "updated_at_utc": "2026-12-14T18:34:33.999127+00:00"
         }
       },
       "archived": true,
       "created_at_utc": "2026-04-13T09:19:41.234758+00:00",
-      "updated_at_utc": "2026-12-14T00:33:05.838826+00:00",
+      "updated_at_utc": "2026-12-14T18:34:33.999151+00:00",
       "conflicting_users": [],
       "last_activity_date": "2026-12-14"
     },
@@ -149,12 +149,12 @@
       "assignments": {
         "195462430535581708": {
           "status": "dropped",
-          "updated_at_utc": "2026-12-14T00:46:38.036514+00:00"
+          "updated_at_utc": "2026-12-14T18:48:06.161855+00:00"
         }
       },
       "archived": true,
       "created_at_utc": "2026-05-11T08:58:07.272764+00:00",
-      "updated_at_utc": "2026-12-14T00:46:38.036539+00:00",
+      "updated_at_utc": "2026-12-14T18:48:06.161880+00:00",
       "last_activity_date": "2026-12-14",
       "conflicting_users": []
     },
@@ -172,12 +172,12 @@
       "assignments": {
         "195462430535581708": {
           "status": "dropped",
-          "updated_at_utc": "2026-12-14T00:46:27.084798+00:00"
+          "updated_at_utc": "2026-12-14T18:47:55.140455+00:00"
         }
       },
       "archived": true,
       "created_at_utc": "2026-05-12T02:54:35.624275+00:00",
-      "updated_at_utc": "2026-12-14T00:46:27.084822+00:00",
+      "updated_at_utc": "2026-12-14T18:47:55.140478+00:00",
       "last_activity_date": "2026-12-14",
       "conflicting_users": []
     },
@@ -195,16 +195,16 @@
       "assignments": {
         "195462430535581708": {
           "status": "dropped",
-          "updated_at_utc": "2026-12-14T00:46:26.411458+00:00"
+          "updated_at_utc": "2026-12-14T18:47:54.615476+00:00"
         },
         "137123568952672257": {
           "status": "dropped",
-          "updated_at_utc": "2026-12-14T00:46:50.087311+00:00"
+          "updated_at_utc": "2026-12-14T18:48:16.715619+00:00"
         }
       },
       "archived": true,
       "created_at_utc": "2026-05-12T02:54:41.069604+00:00",
-      "updated_at_utc": "2026-12-14T00:46:50.087338+00:00",
+      "updated_at_utc": "2026-12-14T18:48:16.715642+00:00",
       "last_activity_date": "2026-12-14",
       "conflicting_users": []
     },
@@ -222,12 +222,12 @@
       "assignments": {
         "195462430535581708": {
           "status": "dropped",
-          "updated_at_utc": "2026-12-14T00:33:27.904418+00:00"
+          "updated_at_utc": "2026-12-14T18:34:57.556006+00:00"
         }
       },
       "archived": true,
       "created_at_utc": "2026-05-13T01:59:55.906699+00:00",
-      "updated_at_utc": "2026-12-14T00:33:27.904446+00:00",
+      "updated_at_utc": "2026-12-14T18:34:57.556029+00:00",
       "last_activity_date": "2026-12-14",
       "conflicting_users": []
     },
@@ -245,12 +245,12 @@
       "assignments": {
         "195462430535581708": {
           "status": "dropped",
-          "updated_at_utc": "2026-12-14T00:33:33.684345+00:00"
+          "updated_at_utc": "2026-12-14T18:35:03.241608+00:00"
         }
       },
       "archived": true,
       "created_at_utc": "2026-05-13T01:59:56.299096+00:00",
-      "updated_at_utc": "2026-12-14T00:33:33.684372+00:00",
+      "updated_at_utc": "2026-12-14T18:35:03.241630+00:00",
       "last_activity_date": "2026-12-14",
       "conflicting_users": []
     },
@@ -264,11 +264,11 @@
       "assignments": {
         "195462430535581708": {
           "status": "dropped",
-          "updated_at_utc": "2026-12-14T00:46:37.404500+00:00"
+          "updated_at_utc": "2026-12-14T18:48:05.649781+00:00"
         },
         "137123568952672257": {
           "status": "dropped",
-          "updated_at_utc": "2026-12-14T00:46:54.898709+00:00"
+          "updated_at_utc": "2026-12-14T18:48:21.665923+00:00"
         },
         "164270274928181248": {
           "status": "active",
@@ -277,7 +277,7 @@
       },
       "archived": false,
       "created_at_utc": "2026-05-13T02:00:36.917438+00:00",
-      "updated_at_utc": "2026-12-14T00:56:01.735869+00:00",
+      "updated_at_utc": "2026-12-14T18:57:40.630531+00:00",
       "last_activity_date": "2026-12-14",
       "conflicting_users": []
     },
@@ -295,12 +295,12 @@
       "assignments": {
         "195462430535581708": {
           "status": "dropped",
-          "updated_at_utc": "2026-12-14T00:46:31.773938+00:00"
+          "updated_at_utc": "2026-12-14T18:48:00.875334+00:00"
         }
       },
       "archived": true,
       "created_at_utc": "2026-05-19T09:41:20.701657+00:00",
-      "updated_at_utc": "2026-12-14T00:46:31.773963+00:00",
+      "updated_at_utc": "2026-12-14T18:48:00.875358+00:00",
       "last_activity_date": "2026-12-14",
       "conflicting_users": []
     }
