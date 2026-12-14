@@ -1,134 +1,4 @@
 {
-  "2026-11-11": {
-    "run_state": {
-      "section_headers": {
-        "free": {
-          "message_id": "1570170081391149256",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-11T20:15:20.137846+00:00"
-        },
-        "paid": {
-          "message_id": "1570170123552170144",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-11T20:15:30.275890+00:00"
-        }
-      },
-      "last_attempt_at_utc": "2026-11-11T20:15:14.047785+00:00",
-      "intro": {
-        "message_id": "1570170058263629917",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-11T20:15:18.391680+00:00"
-      },
-      "footer": {
-        "message_id": "1570170177063223480",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-11T20:15:42.949863+00:00"
-      },
-      "completed": true,
-      "completed_at_utc": "2026-11-11T20:15:44.155020+00:00"
-    },
-    "items": [
-      {
-        "item_key": "996dd1fff34588e1",
-        "section": "free",
-        "title": "Freestyle 2: Street Basketball",
-        "url": "https://store.steampowered.com/app/339610/",
-        "message_id": "1570170088806416526",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-11T20:15:22.079942+00:00",
-        "description": "Freestyle 2: Street Basketball is a fast paced online arcade basketball game. Create your own unique player and compete in the online street league! Use variety of b-ball moves and customize your player! Team up with the best street ballers online and rise to the top!"
-      },
-      {
-        "item_key": "571664ded03b4870",
-        "section": "free",
-        "title": "Gunship Battle Total Warfare",
-        "url": "https://store.steampowered.com/app/3029540/",
-        "message_id": "1570170096524071054",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-11T20:15:24.372532+00:00",
-        "description": "In a post-apocalyptic world submerged by the sea, the wake of the enemy is apparent at every turn. From turning the tides of naval warfare to dominating the skies in break-neck aerial combat, every decision you make will change the outcome of the battle."
-      },
-      {
-        "item_key": "54f4f3b502e550a1",
-        "section": "free",
-        "title": "Mobile Dungeon",
-        "url": "https://store.steampowered.com/app/707710/",
-        "message_id": "1570170106519232532",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-11T20:15:26.219975+00:00",
-        "description": "From the universe of Shakes & Fidget, the NEW Team Battle RPG dungeon crawler!"
-      },
-      {
-        "item_key": "d9c363b33ee5acfc",
-        "section": "free",
-        "title": "Untamed Kingdom",
-        "url": "https://store.steampowered.com/app/2481980/",
-        "message_id": "1570170114152726599",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-11T20:15:28.411550+00:00",
-        "description": "Shadow Stalk Studios is an indie company creating Untamed Kingdom. We want to create a space for everyone to enjoy and explore with friends. Come join us as we adventure through the wilderness!"
-      },
-      {
-        "item_key": "2bd6a5b32b0afb82",
-        "section": "paid",
-        "title": "System Arrival",
-        "url": "https://store.steampowered.com/app/5019800/",
-        "message_id": "1570170131169153054",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-11T20:15:32.141139+00:00",
-        "description": "Top-down co-op survival action RPG for 1–4 players in a world the System turned into a game. Earn levels, quests and psychic powers, scavenge the ruins, fight zombies and build an underground bunker for survivors — then find out what the System really wants."
-      },
-      {
-        "item_key": "35f02635ea9bf463",
-        "section": "paid",
-        "title": "Salt 2: Shores of Gold",
-        "url": "https://store.steampowered.com/app/1574900/",
-        "message_id": "1570170138962034811",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-11T20:15:34.221586+00:00",
-        "description": "Salt 2 is a pirate-themed open world adventure focused on exploration, crafting, and survival. Play solo or with up to 5 friends, sailing the sea with your ship as a mobile base. Discover islands full of quests, towns, caves, and secrets. Level up, craft gear, hunt, fish, and customize your ship."
-      },
-      {
-        "item_key": "2f16d15f4a62144e",
-        "section": "paid",
-        "title": "Megastore: Tidy Up Together",
-        "url": "https://store.steampowered.com/app/5027520/",
-        "message_id": "1570170147875061771",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-11T20:15:36.833887+00:00",
-        "description": "Megastore: Tidy Up Together is a cozy sorting game for solo or online co-op play. Organize four stores of increasing scale: a Toy Store, an Electronics Store, a bustling Supermarket, and a massive two-story Megastore. Pick up, sort, and shelve thousands of items, and get ready to open!"
-      },
-      {
-        "item_key": "34ce8602a3f1a782",
-        "section": "paid",
-        "title": "Alchemy Factory",
-        "url": "https://store.steampowered.com/app/3669570/",
-        "message_id": "1570170159132315688",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-11T20:15:38.891282+00:00",
-        "description": "Start small, team up with friends, and automate production with conveyor belts, pipes, and magical devices. Stock your shop with potions, jewelry, and relics, complete commissions, and build an alchemy empire! Alchemy Factory 1.0 is out now with the Wagon Logistics System and revamped shopkeeping."
-      },
-      {
-        "item_key": "63c96828ed2fdb77",
-        "section": "paid",
-        "title": "Chained Together",
-        "url": "https://store.steampowered.com/app/2567870/",
-        "message_id": "1570170167374381301",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-11T20:15:41.002252+00:00",
-        "description": "Climb up from the depths of Hell. Scale various worlds solo or chained together with your friends in the 1-4 player platforming sensation."
-      }
-    ]
-  },
   "2026-11-12": {
     "run_state": {
       "section_headers": {
@@ -4362,6 +4232,168 @@
       "status": "skipped",
       "skipped_reason": "no_eligible_winners",
       "updated_at_utc": "2026-12-13T09:54:14.175551+00:00"
+    }
+  },
+  "2026-12-14": {
+    "run_state": {
+      "section_headers": {
+        "demo_playtest": {
+          "message_id": "1581888951088844863",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-14T04:21:56.178571+00:00"
+        },
+        "free": {
+          "message_id": "1581888968021250192",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-14T04:22:00.289709+00:00"
+        },
+        "paid": {
+          "message_id": "1581889020647047180",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-14T04:22:13.415487+00:00"
+        }
+      },
+      "last_attempt_at_utc": "2026-12-14T04:21:52.578874+00:00",
+      "intro": {
+        "message_id": "1581888937457356863",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-14T04:21:54.664490+00:00"
+      },
+      "footer": {
+        "message_id": "1581889067061350422",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-14T04:22:23.948672+00:00"
+      },
+      "completed": true,
+      "completed_at_utc": "2026-12-14T04:22:25.154794+00:00"
+    },
+    "items": [
+      {
+        "item_key": "a51c9d84fc05b6a1",
+        "section": "demo_playtest",
+        "title": "Chained Beasts",
+        "url": "https://store.steampowered.com/app/3569420/",
+        "message_id": "1581888957401010216",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_demo_playtest",
+        "posted_at": "2026-12-14T04:21:58.716770+00:00",
+        "description": "Chained Beasts is a 1-4 player co-op gladiator roguelike. Fight chaotic battles chained to your friends. Use your chains or the arena to beat up foes in creative ways and win over the bloodthirsty crowd. Endure physical and mental injuries to defeat fearsome bosses and survive the day."
+      },
+      {
+        "item_key": "432602b0c566f837",
+        "section": "free",
+        "title": "Where Winds Meet",
+        "url": "https://store.steampowered.com/app/3564740/",
+        "message_id": "1581888974828474378",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-14T04:22:02.549757+00:00",
+        "description": "Step into an open-world action-adventure RPG set in ancient China. Uncover the secrets of your own identity as you rise from a humble village wanderer to the sword master of the imperial capital. Learn martial arts and build your reputation as a hero or a bringer of chaos in this free wuxia world."
+      },
+      {
+        "item_key": "25c6235f62039473",
+        "section": "free",
+        "title": "Stay Out",
+        "url": "https://store.steampowered.com/app/1180380/",
+        "message_id": "1581888983976124547",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-14T04:22:04.314720+00:00",
+        "description": "Stay Out - is a MMORPG with shooter elements, based on spirit of “stalking” - an urban exploration, searching and exploring mysterious, abandoned and forgotten by humanity pieces of our planet."
+      },
+      {
+        "item_key": "cd9971e021325cde",
+        "section": "free",
+        "title": "Realm of the Mad God Exalt",
+        "url": "https://store.steampowered.com/app/200210/",
+        "message_id": "1581888992151076934",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-14T04:22:07.733486+00:00",
+        "description": "Embark on an exhilarating journey into the pixelated Realm of the Mad God! Join, an action-packed, free-to-play MMO bullet hell game. Discover a world with danger, challenges, and hidden treasures as you battle through waves of enemies. Team up with players and conquer dungeons to become a legend!"
+      },
+      {
+        "item_key": "916b73b07eb4cf03",
+        "section": "free",
+        "title": "PlanetSide 2",
+        "url": "https://store.steampowered.com/app/218230/",
+        "message_id": "1581889005702746162",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-14T04:22:09.361197+00:00",
+        "description": "PlanetSide 2 is an all-out planetary war, where thousands of players battle as one across enormous continents. Utilize infantry, ground and air vehicles, and teamwork to destroy your enemies in this revolutionary first-person shooter on a massive scale."
+      },
+      {
+        "item_key": "5b6ca1c954dd7047",
+        "section": "free",
+        "title": "CPM 2",
+        "url": "https://store.steampowered.com/app/4252340/",
+        "message_id": "1581889012665421956",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-14T04:22:11.277387+00:00",
+        "description": "Open-world racing sandbox with cross-platform multiplayer. Complete parking challenges, drift, and participate in races: drag, rally, circuit, and Drift. Tune cars and organize car meets with friends."
+      },
+      {
+        "item_key": "e02d05fd8ff778a5",
+        "section": "paid",
+        "title": "Invokyr",
+        "url": "https://store.steampowered.com/app/3883570/",
+        "message_id": "1581889029534646314",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-14T04:22:15.053831+00:00",
+        "description": "A co-op survival horror game about a cursed board game. Play in a group of 6 players. Roll the dice, survive the horrors that are summoned, and beat the Gamemaster to win your freedom."
+      },
+      {
+        "item_key": "3810dfeb3d965196",
+        "section": "paid",
+        "title": "R.E.P.O.",
+        "url": "https://store.steampowered.com/app/3241660/",
+        "message_id": "1581889036442931251",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-14T04:22:16.657413+00:00",
+        "description": "An online co-op horror game with up to 6 players. Locate valuable, fully physics-based objects and handle them with care as you retrieve and extract to satisfy your creator's desires."
+      },
+      {
+        "item_key": "7dae94c4083f157f",
+        "section": "paid",
+        "title": "TROLLHEIM: GNOMES",
+        "url": "https://store.steampowered.com/app/4139890/",
+        "message_id": "1581889043321327666",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-14T04:22:18.561923+00:00",
+        "description": "Explore an ancient, living forest as a tiny gnome in this co-op PVE survival crafting adventure inspired by Nordic folklore. Gather, craft and build a home for your gnome family amongst the treetops, and encounter the Väsen, mythical beings both friendly and dangerous. Play solo or up to 8 players"
+      },
+      {
+        "item_key": "fd33d2587a51d871",
+        "section": "paid",
+        "title": "Meltdown Crew",
+        "url": "https://store.steampowered.com/app/4824220/",
+        "message_id": "1581889051122729122",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-14T04:22:20.439348+00:00",
+        "description": "Run a barely-stable nuclear reactor with your friends in this online co-op physics chaos game. Fix broken systems, manage radiation, survive power outages, and prevent a total meltdown before everything goes horribly wrong."
+      },
+      {
+        "item_key": "08c4ca79bac06635",
+        "section": "paid",
+        "title": "Black Desert",
+        "url": "https://store.steampowered.com/app/582660/",
+        "message_id": "1581889058819416229",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-14T04:22:22.180172+00:00",
+        "description": "Played by over 20 million Adventurers - Black Desert Online is an open-world, action MMORPG. Experience intense, action-packed combat, battle massive world bosses, fight alongside friends to siege and conquer castles, and train in professions such as fishing, trading, crafting, cooking, and more!"
+      }
+    ],
+    "winners_state": {
+      "status": "skipped",
+      "skipped_reason": "no_eligible_winners",
+      "updated_at_utc": "2026-12-14T10:25:17.125858+00:00"
     }
   }
 }
