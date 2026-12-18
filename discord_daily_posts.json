@@ -1,145 +1,4 @@
 {
-  "2026-11-15": {
-    "run_state": {
-      "section_headers": {
-        "free": {
-          "message_id": "1571608210916384811",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-15T19:29:56.872720+00:00"
-        },
-        "paid": {
-          "message_id": "1571608259469639801",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-15T19:30:08.453210+00:00"
-        }
-      },
-      "last_attempt_at_utc": "2026-11-15T19:29:51.924963+00:00",
-      "intro": {
-        "message_id": "1571608192138477680",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-15T19:29:55.260434+00:00"
-      },
-      "footer": {
-        "message_id": "1571608313810919557",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-15T19:30:21.498385+00:00"
-      },
-      "completed": true,
-      "completed_at_utc": "2026-11-15T19:30:22.702936+00:00"
-    },
-    "items": [
-      {
-        "item_key": "365fb7fbba472536",
-        "section": "free",
-        "title": "Project Entropy",
-        "url": "https://store.steampowered.com/app/2806410/",
-        "message_id": "1571608217891377252",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-15T19:29:58.703524+00:00",
-        "description": "Welcome, commander, to Project Entropy- an ultimate Sci-Fi and role-playing game with battles in space. In this immersive MMO experience, you will command alien civilizations, conquer uncharted planets, and build Hero fleets."
-      },
-      {
-        "item_key": "f0db4ec3d1cfa079",
-        "section": "free",
-        "title": "Runes of Magic",
-        "url": "https://store.steampowered.com/app/808290/",
-        "message_id": "1571608225688584212",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-15T19:30:00.978276+00:00",
-        "description": "Start your heroic saga today in a world full of magic and excitement: Choose your race, build a home and discover the fantastic world of Taborea in the classic free-to-play MMO!"
-      },
-      {
-        "item_key": "b9d5d7beb36faa1d",
-        "section": "free",
-        "title": "Escape Room - Der kranke Kollege",
-        "url": "https://store.steampowered.com/app/1301720/",
-        "message_id": "1571608235205599262",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-15T19:30:02.783141+00:00",
-        "description": "You only wanted to make a visit to your sick colleague, but what you encounter is beyond your imagination. Discover the secrets of your colleague and find a way to escape the trap."
-      },
-      {
-        "item_key": "cc2814e7729cbb86",
-        "section": "free",
-        "title": "Goodgame Empire",
-        "url": "https://store.steampowered.com/app/3590360/",
-        "message_id": "1571608242407342161",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-15T19:30:04.752884+00:00",
-        "description": "Build your empire, wage wars, forge alliances, and claim glory in a vibrant medieval world. Over 200 million players have already joined the battle for power and influence — are you ready to make history?"
-      },
-      {
-        "item_key": "b947967295835992",
-        "section": "free",
-        "title": "Immortal Zenith: Idle to Ascension",
-        "url": "https://store.steampowered.com/app/4989520/",
-        "message_id": "1571608250770653438",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-15T19:30:06.778934+00:00",
-        "description": "An MMO idle cultivation RPG grounded in unique systems and intentional randomness. Your characters meditate, break through cultivation realms, explore, master powerful techniques, collect legendary treasures, and ascend from mortal to immortal."
-      },
-      {
-        "item_key": "46563912fe80d926",
-        "section": "paid",
-        "title": "Plains of Pain",
-        "url": "https://store.steampowered.com/app/2218970/",
-        "message_id": "1571608267002486895",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-15T19:30:10.653940+00:00",
-        "description": "Enter a living post-apocalyptic sandbox where the world doesn't wait for you. Build, craft, trade, earn the trust of factions, and forge your own path through a brutal procedural wasteland."
-      },
-      {
-        "item_key": "759aa5871a6f3bb9",
-        "section": "paid",
-        "title": "GRAIN ROT",
-        "url": "https://store.steampowered.com/app/4450620/",
-        "message_id": "1571608275789815828",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-15T19:30:12.576533+00:00",
-        "description": "A horror co-op extraction builder set in a scorched wasteland where everything burns. Descend with your friends into shifting ruins, rip out furniture, and scavenge for loot before the Corrupted close in. Make it back alive, then rebuild the Outpost to better your chances for the next run."
-      },
-      {
-        "item_key": "4c47ee9c5be26ebd",
-        "section": "paid",
-        "title": "Piano Glow",
-        "url": "https://store.steampowered.com/app/3499520/",
-        "message_id": "1571608283930689698",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-15T19:30:15.350544+00:00",
-        "description": "Piano in online multiplayer lobbies, with leaderboards, gamified training modes (ear, sheet, rhythm, 4K/7K and falling notes). Play any song using either a QWERTY computer/laptop keyboard or a piano. Convert any piano video or sheet music into falling notes tutorial/MIDI."
-      },
-      {
-        "item_key": "dd22e83f369d18ac",
-        "section": "paid",
-        "title": "Anime Shop Simulator ✨",
-        "url": "https://store.steampowered.com/app/3393280/",
-        "message_id": "1571608295809224786",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-15T19:30:17.723837+00:00",
-        "description": "Manage your own anime shop 🎌. Play solo or team up with friends 🤝 in 4-player co-op mode to grow your business 📈 Stock shelves with manga, figures, and collectible cards in this immersive first-person game 🕹️."
-      },
-      {
-        "item_key": "fdee25423e8b47fd",
-        "section": "paid",
-        "title": "The Classrooms",
-        "url": "https://store.steampowered.com/app/2099110/",
-        "message_id": "1571608305326100570",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-15T19:30:19.556856+00:00",
-        "description": "The Classrooms is a procedural, liminal-space, found-footage, survival horror game. Explore The Classrooms and discover the various anomalies it contains; from malicious entities, to harmless oddities. And remember, it's different every time you play, so your found footage is uniquely yours."
-      }
-    ]
-  },
   "2026-11-16": {
     "run_state": {
       "section_headers": {
@@ -4387,6 +4246,163 @@
         "source_type": "paid_under_20",
         "posted_at": "2026-12-17T18:29:09.479590+00:00",
         "description": "Escape the mansion before it claims you. A 1–6 player co-op horror."
+      }
+    ]
+  },
+  "2026-12-18": {
+    "run_state": {
+      "section_headers": {
+        "demo_playtest": {
+          "message_id": "1583548896444157965",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-18T18:17:58.161124+00:00"
+        },
+        "free": {
+          "message_id": "1583548912730509347",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-18T18:18:03.249490+00:00"
+        },
+        "paid": {
+          "message_id": "1583548982741966909",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-18T18:18:18.731730+00:00"
+        }
+      },
+      "last_attempt_at_utc": "2026-12-18T18:17:54.973310+00:00",
+      "intro": {
+        "message_id": "1583548886562111679",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-18T18:17:56.599323+00:00"
+      },
+      "footer": {
+        "message_id": "1583549048994926775",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-18T18:18:34.804245+00:00"
+      },
+      "completed": true,
+      "completed_at_utc": "2026-12-18T18:18:36.008886+00:00"
+    },
+    "items": [
+      {
+        "item_key": "a51c9d84fc05b6a1",
+        "section": "demo_playtest",
+        "title": "Chained Beasts",
+        "url": "https://store.steampowered.com/app/3569420/",
+        "message_id": "1583548903624810589",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_demo_playtest",
+        "posted_at": "2026-12-18T18:18:00.338406+00:00",
+        "description": "Chained Beasts is a 1-4 player co-op gladiator roguelike. Fight chaotic battles chained to your friends. Use your chains or the arena to beat up foes in creative ways and win over the bloodthirsty crowd. Endure physical and mental injuries to defeat fearsome bosses and survive the day."
+      },
+      {
+        "item_key": "2652c6d6be820ba8",
+        "section": "free",
+        "title": "Stumble Guys",
+        "url": "https://store.steampowered.com/app/1677740/",
+        "message_id": "1583548928115351814",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-18T18:18:06.687464+00:00",
+        "description": "Ready for the chaos? Stumble Guys is a 32-player, fast-paced multiplayer party royale where players dash, jump, and fall across hilarious obstacle courses in a fun race to be the last one standing."
+      },
+      {
+        "item_key": "b94f5ee75e0cfc6b",
+        "section": "free",
+        "title": "Delta Force",
+        "url": "https://store.steampowered.com/app/2507950/",
+        "message_id": "1583548939511275682",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-18T18:18:09.947882+00:00",
+        "description": "Play for free in operator-based extraction and full-scale combined arms warfare. Become elite Operators, customize an ever-expanding arsenal of weapons, and deploy into thrill-packed missions across multiple modes."
+      },
+      {
+        "item_key": "dde6564766a0a301",
+        "section": "free",
+        "title": "GrandChase",
+        "url": "https://store.steampowered.com/app/985810/",
+        "message_id": "1583548952584913073",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-18T18:18:12.084376+00:00",
+        "description": "Grand Chase is a free side-scrolling online action RPG with anime inspired graphics. Enjoy exciting adventures in dungeons and PvP with unique characters."
+      },
+      {
+        "item_key": "55e7a8e6ed2cf074",
+        "section": "free",
+        "title": "Path of Exile 2",
+        "url": "https://store.steampowered.com/app/2694490/",
+        "message_id": "1583548962793586910",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-18T18:18:14.206187+00:00",
+        "description": "Path of Exile 2 is a next generation Action RPG from Grinding Gear Games, featuring co-op for up to six players. Set years after the original Path of Exile, you will return to the dark world of Wraeclast and seek to end the corruption that is spreading."
+      },
+      {
+        "item_key": "a6805e1571a18754",
+        "section": "free",
+        "title": "Transformice",
+        "url": "https://store.steampowered.com/app/335240/",
+        "message_id": "1583548970880475281",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-18T18:18:17.055733+00:00",
+        "description": "Transformice is an MMO platformer about dozens of mice running to bring back the cheese! Will the almighty Shaman help you or just ruin everything? Millions of levels, hectic physics, skill trees, and more importantly... hats!"
+      },
+      {
+        "item_key": "cb693aaf0bdf7560",
+        "section": "paid",
+        "title": "Zombies Aren't Real",
+        "url": "https://store.steampowered.com/app/5185890/",
+        "message_id": "1583548990820192346",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-18T18:18:22.178641+00:00",
+        "description": "Zombies Aren't Real is a horde-defense, strategy game where you deploy military forces in an attempt to quell a quick-spreading zombie infection and save as many civilians as you can!"
+      },
+      {
+        "item_key": "b97fa984657a6764",
+        "section": "paid",
+        "title": "Sonic Racing: CrossWorlds",
+        "url": "https://store.steampowered.com/app/2486820/",
+        "message_id": "1583549008909963344",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-18T18:18:25.714168+00:00",
+        "description": "Race across land, sea, air, space, and time in Sonic Racing: CrossWorlds! Warp through Travel Rings into new dimensions where something new awaits around every twist and turn."
+      },
+      {
+        "item_key": "168ceae0df7be7d9",
+        "section": "paid",
+        "title": "Rust",
+        "url": "https://store.steampowered.com/app/252490/",
+        "message_id": "1583549019420893464",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-18T18:18:28.180361+00:00",
+        "description": "The only aim in Rust is to survive. Everything wants you to die - the island’s wildlife, other inhabitants, the environment, and other survivors. Do whatever it takes to last another night."
+      },
+      {
+        "item_key": "9e0e1e52ebc99a54",
+        "section": "paid",
+        "title": "The Outlast Trials",
+        "url": "https://store.steampowered.com/app/1304930/",
+        "message_id": "1583549029462184049",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-18T18:18:30.489821+00:00",
+        "description": "Red Barrels invites you to experience mind-numbing terror, this time with friends. Whether you go through the trials alone or in teams, if you survive long enough and complete the therapy, Murkoff will happily let you leave… but will you be the same?"
+      },
+      {
+        "item_key": "21ce864dd7e08ff1",
+        "section": "paid",
+        "title": "Marathon",
+        "url": "https://store.steampowered.com/app/3065800/",
+        "message_id": "1583549039205683290",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-18T18:18:32.596701+00:00",
+        "description": "A world beyond life and self. Download your consciousness into a bio-cybernetic shell in Bungie’s multiplayer sci-fi shooter. Fight, explore and face the horrors of Tau Ceti IV, with a crew or solo. Every run is a chance to go further than your last body did."
       }
     ]
   }
