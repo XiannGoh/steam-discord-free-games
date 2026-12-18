@@ -1,145 +1,4 @@
 {
-  "2026-11-14": {
-    "run_state": {
-      "section_headers": {
-        "free": {
-          "message_id": "1571237565850194143",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-14T18:57:08.229647+00:00"
-        },
-        "paid": {
-          "message_id": "1571237619222839317",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-14T18:57:21.766493+00:00"
-        }
-      },
-      "last_attempt_at_utc": "2026-11-14T18:57:04.955164+00:00",
-      "intro": {
-        "message_id": "1571237554500542577",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-14T18:57:06.508636+00:00"
-      },
-      "footer": {
-        "message_id": "1571237681432891533",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-14T18:57:35.737862+00:00"
-      },
-      "completed": true,
-      "completed_at_utc": "2026-11-14T18:57:36.944280+00:00"
-    },
-    "items": [
-      {
-        "item_key": "9c2bde7b16a027c8",
-        "section": "free",
-        "title": "Fistful of Frags",
-        "url": "https://store.steampowered.com/app/265630/",
-        "message_id": "1571237573119180890",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-14T18:57:10.214315+00:00",
-        "description": "Multiplayer based, first person enabled, action packed and skill demanding shooter set in the Wild West times. A unique combination of non stop action and slow but powerful weaponry."
-      },
-      {
-        "item_key": "fd2a03254714400d",
-        "section": "free",
-        "title": "Infestation: The New Z",
-        "url": "https://store.steampowered.com/app/555570/",
-        "message_id": "1571237581667049482",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-14T18:57:12.250288+00:00",
-        "description": "The New Z is a FREE TO PLAY multi-game mode experience. SURVIVE with friends and gather loot, stash and trade. Go into wars against other groups in a massive OPEN WORLD or face them 5 v 5 in COMPETITIVE."
-      },
-      {
-        "item_key": "dc309f6da2906d55",
-        "section": "free",
-        "title": "Pirate101",
-        "url": "https://store.steampowered.com/app/620620/",
-        "message_id": "1571237589816582195",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-14T18:57:14.428204+00:00",
-        "description": "Assemble your ragtag crew and prepare to plunder the skyways in search of the legendary map to El Dorado! Danger lurks around every corner as you outsmart clockwork soldiers, uncover hidden mysteries, and unleash powerful combos in this pirate turn-based tactics MMORPG."
-      },
-      {
-        "item_key": "d368d0ab0443fed7",
-        "section": "free",
-        "title": "Farm RPG",
-        "url": "https://store.steampowered.com/app/2287550/",
-        "message_id": "1571237599350235239",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-14T18:57:16.390314+00:00",
-        "description": "Farm RPG is a menu based farming RPG/MMO. Build your farm, grow crops, fish, craft, and explore. Unlock a variety of exciting daily activities as you progress. Engage with helpful townsfolk and collaborate with fellow players in a vibrant community for trading and teamwork."
-      },
-      {
-        "item_key": "a9f0a3c453ca5faa",
-        "section": "free",
-        "title": "Supremacy: 1914",
-        "url": "https://store.steampowered.com/app/979920/",
-        "message_id": "1571237607403425958",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-14T18:57:18.222635+00:00",
-        "description": "Take over the control of one of the mighty nations during the times of World War 1 in the biggest WW1 strategy game of all time. Conquer provinces, forge alliances and build up your economy in real-time on persistent maps. Build experimental weapons of World War 1 and become the one true superpower!"
-      },
-      {
-        "item_key": "d8b0aa26578a78e3",
-        "section": "paid",
-        "title": "Worst Class Ever",
-        "url": "https://store.steampowered.com/app/5175310/",
-        "message_id": "1571237630023045221",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-14T18:57:23.728072+00:00",
-        "description": "1 Teacher vs 7 Students. Hide. Prank. Survive. Up to 8-player asymmetric party chaos! Mischievous students blend into dozens of NPC classmates, secretly snacking, texting, and causing trouble, while the teacher must spot these wannabe delinquents and restore complete order to the classroom."
-      },
-      {
-        "item_key": "386a83670cc2949d",
-        "section": "paid",
-        "title": "Super Battle Golf",
-        "url": "https://store.steampowered.com/app/4069520/",
-        "message_id": "1571237649602191471",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-14T18:57:28.325321+00:00",
-        "description": "An online 1-8 player golf game where everyone plays at the same time. Swing, shoot, sabotage, and finish first by any means necessary in a free-for-all rush to the hole."
-      },
-      {
-        "item_key": "347cc4d21236c756",
-        "section": "paid",
-        "title": "Chained Beasts",
-        "url": "https://store.steampowered.com/app/3569420/",
-        "message_id": "1571237657554456698",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-14T18:57:30.190576+00:00",
-        "description": "Chained Beasts is a 1-4 player co-op gladiator roguelike. Fight chaotic battles chained to your friends. Use your chains or the arena to beat up foes in creative ways and win over the bloodthirsty crowd. Endure physical and mental injuries to defeat fearsome bosses and survive the day."
-      },
-      {
-        "item_key": "6a0d1ebd072bea72",
-        "section": "paid",
-        "title": "Content Warning",
-        "url": "https://store.steampowered.com/app/2881650/",
-        "message_id": "1571237665355858072",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-14T18:57:32.064781+00:00",
-        "description": "Film your friends doing scary things to become SpöökTube famous! (strongly advised to not go alone)"
-      },
-      {
-        "item_key": "126e4bcd756b1d73",
-        "section": "paid",
-        "title": "Jump Space",
-        "url": "https://store.steampowered.com/app/1757300/",
-        "message_id": "1571237673262252202",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-14T18:57:33.930016+00:00",
-        "description": "Jump Space (formerly Jump Ship) is a mission based co-op PvE for 1-4 players, where you are the crew of a spaceship. Transition seamlessly from crewing the ship to on-foot exploration and space walks. Explore, upgrade, and survive intense encounters in deep space together."
-      }
-    ]
-  },
   "2026-11-15": {
     "run_state": {
       "section_headers": {
@@ -4389,5 +4248,146 @@
       "skipped_reason": "no_eligible_winners",
       "updated_at_utc": "2026-12-16T10:04:10.149505+00:00"
     }
+  },
+  "2026-12-17": {
+    "run_state": {
+      "section_headers": {
+        "free": {
+          "message_id": "1583189222871933079",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-17T18:28:45.232176+00:00"
+        },
+        "paid": {
+          "message_id": "1583189274218725468",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-17T18:28:57.929779+00:00"
+        }
+      },
+      "last_attempt_at_utc": "2026-12-17T18:28:42.656763+00:00",
+      "intro": {
+        "message_id": "1583189213791125807",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-17T18:28:43.610319+00:00"
+      },
+      "footer": {
+        "message_id": "1583189332859297895",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-17T18:29:11.453069+00:00"
+      },
+      "completed": true,
+      "completed_at_utc": "2026-12-17T18:29:12.659096+00:00"
+    },
+    "items": [
+      {
+        "item_key": "b9f899bd03cd9f7f",
+        "section": "free",
+        "title": "BE@RBRICK HEROES",
+        "url": "https://store.steampowered.com/app/5220670/",
+        "message_id": "1583189229591339099",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-17T18:28:46.962587+00:00",
+        "description": "Run, jump, and race your way to the finish together! Create your own missions, collect a variety of BE@RBRICK(BEARBRICK), and explore a growing MMORPG world filled with adventure. Play, create, and connect your way. LET'S PLAY & CONNECT!"
+      },
+      {
+        "item_key": "b13bdbe2bfd52174",
+        "section": "free",
+        "title": "Mini World: CREATA",
+        "url": "https://store.steampowered.com/app/814480/",
+        "message_id": "1583189237174370324",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-17T18:28:50.058244+00:00",
+        "description": "Mini World is a 3D free sandbox game about adventure, exploration, and creating your dream worlds. There is no grinding or leveling up. No IAP gate that locks features from free to play players. Everyone can enjoy the game’s full features with great freedom"
+      },
+      {
+        "item_key": "f63d80ae07b6efe5",
+        "section": "free",
+        "title": "ServerSync: Dedicated Game Server Made Easy",
+        "url": "https://store.steampowered.com/app/4862380/",
+        "message_id": "1583189249807753306",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-17T18:28:51.753903+00:00",
+        "description": "Self-host a dedicated server in minutes with no port forwarding or technical setup. Start a fresh save or convert your existing local save. Seamlessly transfer servers between friends to co-host with the same public address, keeping your progress moving forward."
+      },
+      {
+        "item_key": "68d8c46af4117d9b",
+        "section": "free",
+        "title": "Villagers and Heroes",
+        "url": "https://store.steampowered.com/app/263540/",
+        "message_id": "1583189257047122060",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-17T18:28:54.111949+00:00",
+        "description": "The Cozy MMO where adventure and home share the same world. Explore a vast fantasy realm, battle monsters, master crafting and gathering, build a home, and grow a village with friends old and new—free to play."
+      },
+      {
+        "item_key": "5c0b4831c80506d9",
+        "section": "free",
+        "title": "Dirty Bomb®",
+        "url": "https://store.steampowered.com/app/333930/",
+        "message_id": "1583189266568323115",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-17T18:28:55.847658+00:00",
+        "description": "Work together or die alone! Fight to restore peace to London or tear it down for profit in the most challenging team based shooter around."
+      },
+      {
+        "item_key": "fd753b31cec680ac",
+        "section": "paid",
+        "title": "Stonewards",
+        "url": "https://store.steampowered.com/app/4502710/",
+        "message_id": "1583189283806642329",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-17T18:29:00.071658+00:00",
+        "description": "DWARF COMBAT! Stonewards is a 1-6 player co-op first-person roguelite defense game. Lead a crew of stubborn dwarves from your base camp to aid nearby kingdoms, mine deep for resources, forge powerful upgrades, and hold the line against relentless monster attacks."
+      },
+      {
+        "item_key": "0a22fc3f0beef7af",
+        "section": "paid",
+        "title": "Pummel Party",
+        "url": "https://store.steampowered.com/app/880940/",
+        "message_id": "1583189294443536396",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-17T18:29:02.694801+00:00",
+        "description": "Pummel Party is a 4-8 player online and local-multiplayer party game. Pummel friends or AI using a wide array of absurd items in the board mode and compete to destroy friendships in the unique collection of minigames."
+      },
+      {
+        "item_key": "d2e6f14f981367b3",
+        "section": "paid",
+        "title": "BitCraft Online",
+        "url": "https://store.steampowered.com/app/3454650/",
+        "message_id": "1583189303004237874",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-17T18:29:04.522642+00:00",
+        "description": "Join thousands of players in a true sandbox MMORPG where every action shapes a living, player-driven world. Master long-term professions at your own pace, unlock mounts and boats, and grow your settlement into a cozy homestead or thriving metropolis. Grind solo, build together, or play passively."
+      },
+      {
+        "item_key": "87961c7356af09f8",
+        "section": "paid",
+        "title": "Granvir",
+        "url": "https://store.steampowered.com/app/2743460/",
+        "message_id": "1583189310830673970",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-17T18:29:06.386203+00:00",
+        "description": "Granvir is a 3rd person action roguelite mech-builder with co-op multiplayer. Scavenge the battlefield for parts to replace and upgrade your Granvir and weaponry. PIlot your Granvir and manage your campaign between battles to find the best equipment and stay supplied while fighting a guerilla war."
+      },
+      {
+        "item_key": "78bcd939d9fc30cf",
+        "section": "paid",
+        "title": "Fat Chance",
+        "url": "https://store.steampowered.com/app/4891550/",
+        "message_id": "1583189318799986688",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-17T18:29:09.479590+00:00",
+        "description": "Escape the mansion before it claims you. A 1–6 player co-op horror."
+      }
+    ]
   }
 }
