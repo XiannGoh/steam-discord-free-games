@@ -1,145 +1,4 @@
 {
-  "2026-11-16": {
-    "run_state": {
-      "section_headers": {
-        "free": {
-          "message_id": "1572023069361307731",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-16T22:58:26.984483+00:00"
-        },
-        "paid": {
-          "message_id": "1572023118455644242",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-16T22:58:38.520207+00:00"
-        }
-      },
-      "last_attempt_at_utc": "2026-11-16T22:58:23.256343+00:00",
-      "intro": {
-        "message_id": "1572023056228950089",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-16T22:58:25.214319+00:00"
-      },
-      "footer": {
-        "message_id": "1572023169521422437",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-16T22:58:50.606286+00:00"
-      },
-      "completed": true,
-      "completed_at_utc": "2026-11-16T22:58:51.812490+00:00"
-    },
-    "items": [
-      {
-        "item_key": "35e27df4a18168df",
-        "section": "free",
-        "title": "Blade & Soul NEO",
-        "url": "https://store.steampowered.com/app/3669060/",
-        "message_id": "1572023077016178748",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-16T22:58:28.919562+00:00",
-        "description": "Relive an iconic tale with Blade & Soul NEO. Fully remastered where players reconnect with the original spirit of the free-to-play, open-world MMORPG. Experience a richer visually enhanced experience set in a world of Wuxia mythology where fast-paced combat collides with the stunning visual beauty."
-      },
-      {
-        "item_key": "6b3767ffc0665948",
-        "section": "free",
-        "title": "Elementys",
-        "url": "https://store.steampowered.com/app/5300300/",
-        "message_id": "1572023085056401408",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-16T22:58:30.704912+00:00",
-        "description": "Explore a vast pixel-art MMORPG where adventure, progression, crafting, trading, PvE, and ranked PvP shape your journey. Play alone or with others, master your class, conquer powerful bosses, and build your legacy in the world of Elementys."
-      },
-      {
-        "item_key": "e188714550640a4b",
-        "section": "free",
-        "title": "Alien Swarm",
-        "url": "https://store.steampowered.com/app/630/",
-        "message_id": "1572023092761465063",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-16T22:58:32.943802+00:00",
-        "description": "Co-operative multiplayer game and complete code base available for free."
-      },
-      {
-        "item_key": "5c0b4831c80506d9",
-        "section": "free",
-        "title": "Dirty Bomb®",
-        "url": "https://store.steampowered.com/app/333930/",
-        "message_id": "1572023102261563442",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-16T22:58:35.020691+00:00",
-        "description": "Work together or die alone! Fight to restore peace to London or tear it down for profit in the most challenging team based shooter around."
-      },
-      {
-        "item_key": "33fdce47595ecdad",
-        "section": "free",
-        "title": "Shadowbane: Resurgence",
-        "url": "https://store.steampowered.com/app/4371680/",
-        "message_id": "1572023110767611994",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-16T22:58:36.882762+00:00",
-        "description": "A classic dark fantasy open-world MMORPG with unrestricted global PVP & a player-driven dynamic world. 12 unique races, flexible 22+48 class system. Build fortresses, conquer kingdoms, reshape the continent. Steam version supports multi-systems, no pay-to-win, hardcore fair gameplay."
-      },
-      {
-        "item_key": "c98b8d4b867f00eb",
-        "section": "paid",
-        "title": "Walk of Life",
-        "url": "https://store.steampowered.com/app/1910150/",
-        "message_id": "1572023125539946496",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-16T22:58:40.624332+00:00",
-        "description": "Lead a better life than your friends in this competitive life simulator! Walk of Life offers unique roles and quirky playstyles to come out ahead! Duke it out with up to 6 players, or by yourself, in this hilarious party game!"
-      },
-      {
-        "item_key": "0a22fc3f0beef7af",
-        "section": "paid",
-        "title": "Pummel Party",
-        "url": "https://store.steampowered.com/app/880940/",
-        "message_id": "1572023134259912756",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-16T22:58:42.728643+00:00",
-        "description": "Pummel Party is a 4-8 player online and local-multiplayer party game. Pummel friends or AI using a wide array of absurd items in the board mode and compete to destroy friendships in the unique collection of minigames."
-      },
-      {
-        "item_key": "4887c0147ece771c",
-        "section": "paid",
-        "title": "Roadside Research",
-        "url": "https://store.steampowered.com/app/3643170/",
-        "message_id": "1572023143311089734",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-16T22:58:44.934568+00:00",
-        "description": "Roadside Research is a 1 to 4 player co-op gas station simulator. Except you’re aliens. And undercover. Do very human things like restocking shelves while preparing for the invasion. Just don’t get caught."
-      },
-      {
-        "item_key": "1b6ee581163c44e4",
-        "section": "paid",
-        "title": "Dungeon Defenders",
-        "url": "https://store.steampowered.com/app/65800/",
-        "message_id": "1572023152412721363",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-16T22:58:46.756304+00:00",
-        "description": "Create a hero from one of four classes to save Etheria in this 4-player coop Tower Defense Action-RPG. Includes Steam exclusive Portal gun & TF2 familiars!"
-      },
-      {
-        "item_key": "9bf8c236de6d7a6b",
-        "section": "paid",
-        "title": "Legion TD 2 - Multiplayer Tower Defense",
-        "url": "https://store.steampowered.com/app/469600/",
-        "message_id": "1572023160016998471",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-16T22:58:48.886209+00:00",
-        "description": "An infinitely replayable multiplayer and single-player tower defense. Defend against waves of enemies and destroy the enemy's king before they destroy yours. Legion TD 2 is a one-of-a-kind game of tactics, teamwork, and prediction. Party as 1-8 players."
-      }
-    ]
-  },
   "2026-11-17": {
     "run_state": {
       "section_headers": {
@@ -4403,6 +4262,147 @@
         "source_type": "paid_under_20",
         "posted_at": "2026-12-18T18:18:32.596701+00:00",
         "description": "A world beyond life and self. Download your consciousness into a bio-cybernetic shell in Bungie’s multiplayer sci-fi shooter. Fight, explore and face the horrors of Tau Ceti IV, with a crew or solo. Every run is a chance to go further than your last body did."
+      }
+    ]
+  },
+  "2026-12-19": {
+    "run_state": {
+      "section_headers": {
+        "free": {
+          "message_id": "1583902934050021570",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-19T17:44:47.828781+00:00"
+        },
+        "paid": {
+          "message_id": "1583902980413989059",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-19T17:44:58.258282+00:00"
+        }
+      },
+      "last_attempt_at_utc": "2026-12-19T17:44:44.886934+00:00",
+      "intro": {
+        "message_id": "1583902926001152132",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-19T17:44:45.619986+00:00"
+      },
+      "footer": {
+        "message_id": "1583903032284946474",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-19T17:45:12.647517+00:00"
+      },
+      "completed": true,
+      "completed_at_utc": "2026-12-19T17:45:13.852225+00:00"
+    },
+    "items": [
+      {
+        "item_key": "eddd844cc61dc574",
+        "section": "free",
+        "title": "Galaxy Life",
+        "url": "https://store.steampowered.com/app/1927780/",
+        "message_id": "1583902943084683454",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-19T17:44:49.489315+00:00",
+        "description": "The universe is full of Starlings, tiny orange aliens that want to take over the galaxy. Create your own space colony, fight epic battles and discover new planets. Train your soldiers, develop your technology and create unimaginable gadgets. Enjoy this huge social game with friends!"
+      },
+      {
+        "item_key": "98bf6c19e3b82ff4",
+        "section": "free",
+        "title": "Puzzle Pirates",
+        "url": "https://store.steampowered.com/app/99910/",
+        "message_id": "1583902950118662388",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-19T17:44:51.726656+00:00",
+        "description": "Every activity in Puzzle Pirates is a uniquely fun puzzle: be it sailing, gunning, or hauling treasure, your own puzzling skill determines your success!"
+      },
+      {
+        "item_key": "e35ee2f5e45d992e",
+        "section": "free",
+        "title": "Blue Protocol: Star Resonance",
+        "url": "https://store.steampowered.com/app/3681810/",
+        "message_id": "1583902959463432303",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-19T17:44:53.572120+00:00",
+        "description": "Blue Protocol: Star Resonance expands the Blue Protocol universe with a vibrant MMORPG experience. Create your own hero, team up for strategic raids, or simply relax and have fun with friends fishing, crafting, and endless exploration. Adventure awaits!"
+      },
+      {
+        "item_key": "cf0f2664906f023b",
+        "section": "free",
+        "title": "UNDECEMBER: The Farside",
+        "url": "https://store.steampowered.com/app/1549250/",
+        "message_id": "1583902967197601872",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-19T17:44:55.163438+00:00",
+        "description": "UNDECEMBER is a Hack & Slash Action RPG in which players are able to surpass the conventional limits of skills by endlessly combining variety of Skill and Link Runes. Become a Rune Hunter and experience the joy of farming and growth!"
+      },
+      {
+        "item_key": "1abc235a956fb47a",
+        "section": "free",
+        "title": "Tower of Fantasy",
+        "url": "https://store.steampowered.com/app/2064650/",
+        "message_id": "1583902973875069170",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-19T17:44:56.801791+00:00",
+        "description": "Embark together on your fantasy adventure! Set hundreds of years in the future on the distant planet of Aida, the shared open-world RPG, anime-infused sci-fi adventure Tower of Fantasy now is officially available on Steam."
+      },
+      {
+        "item_key": "64dfb984bd5f15bc",
+        "section": "paid",
+        "title": "The Backrooms : Threshold",
+        "url": "https://store.steampowered.com/app/4935330/",
+        "message_id": "1583902986885931199",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-19T17:44:59.888858+00:00",
+        "description": "A 1–4 player co-op investigation horror game where you enter the Backrooms through an experimental gateway. Explore procedurally generated environments, document anomalies, recover valuable artifacts, and survive the unknown."
+      },
+      {
+        "item_key": "56d5db5fba840f6b",
+        "section": "paid",
+        "title": "MECCHA CHAMELEON",
+        "url": "https://store.steampowered.com/app/4704690/",
+        "message_id": "1583902995785973892",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-19T17:45:02.927761+00:00",
+        "description": "Paint yourself to blend in! \"Meccha Chameleon\" is a new-sensation hide-and-seek game where you paint your white body to mimic the stage. Spot, pose, and \"artistic skill\" are keys to survival. Deceive Seekers with techniques that put chameleons to shame! Supports public matches and streaming."
+      },
+      {
+        "item_key": "e09c638b0d55c9d2",
+        "section": "paid",
+        "title": "Street League Football",
+        "url": "https://store.steampowered.com/app/5610820/",
+        "message_id": "1583903006381051966",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-19T17:45:04.568152+00:00",
+        "description": "Physics street football. Run routes, fight for catches, run up walls and lay people out. Play 1 ON 1 up to 5 ON 5 against the CPU, or online with up to 10 players on PC and phones."
+      },
+      {
+        "item_key": "0516e78938d8fdca",
+        "section": "paid",
+        "title": "Fracture Point",
+        "url": "https://store.steampowered.com/app/3560110/",
+        "message_id": "1583903013716754432",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-19T17:45:07.202702+00:00",
+        "description": "After years in prison, you return to a dark megacity ruled by a ruthless corporation. The only way forward is up - through countless floors of a heavily guarded skyscraper - to reach the corporation's leader and take your revenge."
+      },
+      {
+        "item_key": "33c0814d4a60652c",
+        "section": "paid",
+        "title": "Granblue Fantasy: Relink",
+        "url": "https://store.steampowered.com/app/881020/",
+        "message_id": "1583903024303181844",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-19T17:45:08.893445+00:00",
+        "description": "A grand adventure in the skies awaits! Form a party of four from a diverse roster of skyfarers and slash—or shoot or hex—your way to victory against treacherous foes in this action RPG. Take on quests solo or with the help of others in up to 4-player co-op play!"
       }
     ]
   }
