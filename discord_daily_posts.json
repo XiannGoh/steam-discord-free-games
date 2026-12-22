@@ -1,145 +1,4 @@
 {
-  "2026-11-18": {
-    "run_state": {
-      "section_headers": {
-        "free": {
-          "message_id": "1572723293444640901",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-18T21:20:53.340868+00:00"
-        },
-        "paid": {
-          "message_id": "1572723342933499915",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-18T21:21:05.046904+00:00"
-        }
-      },
-      "last_attempt_at_utc": "2026-11-18T21:20:48.934852+00:00",
-      "intro": {
-        "message_id": "1572723277334581369",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-18T21:20:51.590491+00:00"
-      },
-      "footer": {
-        "message_id": "1572723394426831000",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-18T21:21:17.525224+00:00"
-      },
-      "completed": true,
-      "completed_at_utc": "2026-11-18T21:21:18.730985+00:00"
-    },
-    "items": [
-      {
-        "item_key": "eddd844cc61dc574",
-        "section": "free",
-        "title": "Galaxy Life",
-        "url": "https://store.steampowered.com/app/1927780/",
-        "message_id": "1572723300914958368",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-18T21:20:55.210729+00:00",
-        "description": "The universe is full of Starlings, tiny orange aliens that want to take over the galaxy. Create your own space colony, fight epic battles and discover new planets. Train your soldiers, develop your technology and create unimaginable gadgets. Enjoy this huge social game with friends!"
-      },
-      {
-        "item_key": "5517ddf35b1462d0",
-        "section": "free",
-        "title": "RIFT",
-        "url": "https://store.steampowered.com/app/39120/",
-        "message_id": "1572723308334686221",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-18T21:20:57.257511+00:00",
-        "description": "Dive into a world of epic adventure! Create your perfect hero thanks to a uniquely customizable class system. Collect, craft, and customize your gear. Go it alone or group up to challenge dungeons, raids, dynamic open-world content, and your fellow players."
-      },
-      {
-        "item_key": "e35ee2f5e45d992e",
-        "section": "free",
-        "title": "Blue Protocol: Star Resonance",
-        "url": "https://store.steampowered.com/app/3681810/",
-        "message_id": "1572723317255700621",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-18T21:20:59.346342+00:00",
-        "description": "Blue Protocol: Star Resonance expands the Blue Protocol universe with a vibrant MMORPG experience. Create your own hero, team up for strategic raids, or simply relax and have fun with friends fishing, crafting, and endless exploration. Adventure awaits!"
-      },
-      {
-        "item_key": "cf0f2664906f023b",
-        "section": "free",
-        "title": "UNDECEMBER: The Farside",
-        "url": "https://store.steampowered.com/app/1549250/",
-        "message_id": "1572723325912883332",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-18T21:21:01.364439+00:00",
-        "description": "UNDECEMBER is a Hack & Slash Action RPG in which players are able to surpass the conventional limits of skills by endlessly combining variety of Skill and Link Runes. Become a Rune Hunter and experience the joy of farming and growth!"
-      },
-      {
-        "item_key": "1abc235a956fb47a",
-        "section": "free",
-        "title": "Tower of Fantasy",
-        "url": "https://store.steampowered.com/app/2064650/",
-        "message_id": "1572723334515265677",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-18T21:21:03.392073+00:00",
-        "description": "Embark together on your fantasy adventure! Set hundreds of years in the future on the distant planet of Aida, the shared open-world RPG, anime-infused sci-fi adventure Tower of Fantasy now is officially available on Steam."
-      },
-      {
-        "item_key": "5f8af5a27ebc911b",
-        "section": "paid",
-        "title": "Amazing Frog?",
-        "url": "https://store.steampowered.com/app/332570/",
-        "message_id": "1572723349824610346",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-18T21:21:06.811423+00:00",
-        "description": "Amazing Frog? is an openworld, sandbox, physics game. Grand Frog Auto in Swindon, with farting ragdoll frogs."
-      },
-      {
-        "item_key": "749d344db1a47ff9",
-        "section": "paid",
-        "title": "Left 4 Dead 2",
-        "url": "https://store.steampowered.com/app/550/",
-        "message_id": "1572723357059784875",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-18T21:21:08.662426+00:00",
-        "description": "Set in the zombie apocalypse, Left 4 Dead 2 is a co-operative action horror FPS takes you and your friends through the cities, swamps and cemeteries of the Deep South, from Savannah to New Orleans across five expansive campaigns."
-      },
-      {
-        "item_key": "56d5db5fba840f6b",
-        "section": "paid",
-        "title": "MECCHA CHAMELEON",
-        "url": "https://store.steampowered.com/app/4704690/",
-        "message_id": "1572723365310103624",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-18T21:21:10.997713+00:00",
-        "description": "Paint yourself to blend in! \"Meccha Chameleon\" is a new-sensation hide-and-seek game where you paint your white body to mimic the stage. Spot, pose, and \"artistic skill\" are keys to survival. Deceive Seekers with techniques that put chameleons to shame! Supports public matches and streaming."
-      },
-      {
-        "item_key": "7bbe2c632632a92b",
-        "section": "paid",
-        "title": "SONIC PICO PARK",
-        "url": "https://store.steampowered.com/app/4304060/",
-        "message_id": "1572723375246418062",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-18T21:21:13.628690+00:00",
-        "description": "The co-op action puzzle game series PICO PARK is back... and this time, we're teaming up with SEGA's legendary Sonic the Hedgehog! This collaboration is packed with co-op gameplay that combines the flair of Sonic with the puzzle teamwork fun of PICO PARK! Play locally or online with 2 to 8 players!"
-      },
-      {
-        "item_key": "d943c4b62da4e1ef",
-        "section": "paid",
-        "title": "HARMA",
-        "url": "https://store.steampowered.com/app/2483700/",
-        "message_id": "1572723385828638821",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-18T21:21:15.449429+00:00",
-        "description": "HARMA is a retro dark fantasy roguelike deckbuilding game featuring a story-driven campaign. Uncover the truth behind the fallen knights, the burning kingdom, and your missing father. Harness the power of mighty artifacts to defeat demons and save a world on the brink of destruction."
-      }
-    ]
-  },
   "2026-11-19": {
     "run_state": {
       "section_headers": {
@@ -4387,6 +4246,147 @@
         "source_type": "paid_under_20",
         "posted_at": "2026-12-20T17:53:21.230970+00:00",
         "description": "Main Sequence is a first-person space-sim factory builder where you design spaceships, build space stations, and automate everything. Start with a single ship and grow to become an interstellar industrial empire as you leave your mark on the galaxy."
+      }
+    ]
+  },
+  "2026-12-21": {
+    "run_state": {
+      "section_headers": {
+        "free": {
+          "message_id": "1584688106160922696",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-21T21:44:46.814657+00:00"
+        },
+        "paid": {
+          "message_id": "1584688157591609386",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-21T21:44:59.189256+00:00"
+        }
+      },
+      "last_attempt_at_utc": "2026-12-21T21:44:43.454913+00:00",
+      "intro": {
+        "message_id": "1584688096203509921",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-21T21:44:45.240196+00:00"
+      },
+      "footer": {
+        "message_id": "1584688214449324203",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-21T21:45:12.757469+00:00"
+      },
+      "completed": true,
+      "completed_at_utc": "2026-12-21T21:45:13.962578+00:00"
+    },
+    "items": [
+      {
+        "item_key": "3daf6efde8a71830",
+        "section": "free",
+        "title": "Ragnarok X: Next Generation",
+        "url": "https://store.steampowered.com/app/4007140/",
+        "message_id": "1584688112699965780",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-21T21:44:48.799844+00:00",
+        "description": "ROX is the official next-gen evolution of the classic Ragnarok Online MMORPG. With enhanced visuals, strategic combat, and diverse gameplay, ROX stays true to its roots while offering Fair Loot, Free Trading, and True Adventures. Your legend begins now— Are you ready?"
+      },
+      {
+        "item_key": "276d4e04f23771ce",
+        "section": "free",
+        "title": "Secret World Legends",
+        "url": "https://store.steampowered.com/app/215280/",
+        "message_id": "1584688121172459731",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-21T21:44:51.495190+00:00",
+        "description": "Secret World Legends is a story-driven, shared-world action RPG that plunges players into a shadowy war against the supernatural, where ancient myths and legends cross over into the modern day."
+      },
+      {
+        "item_key": "5e5e784a5002716e",
+        "section": "free",
+        "title": "Hero Zero - Multiplayer RPG",
+        "url": "https://store.steampowered.com/app/482920/",
+        "message_id": "1584688132648079504",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-21T21:44:53.487617+00:00",
+        "description": "Become a hero, build your own Hide-Out and start by saving your neighbourhood. Level up your skills, collect incredibly weird superhero gadgets, and join a superhero team to save the world!"
+      },
+      {
+        "item_key": "86ff3843dd09e347",
+        "section": "free",
+        "title": "Battlesmiths: Blade and Forge",
+        "url": "https://store.steampowered.com/app/2583940/",
+        "message_id": "1584688140915048598",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-21T21:44:55.486137+00:00",
+        "description": "Craft. Battle. Grow. Join thousands of players in the ultimate tactical RPG where every piece of gear is forged by you — and every fight tests your strategy."
+      },
+      {
+        "item_key": "70ece899d34064dd",
+        "section": "free",
+        "title": "Mighty Party",
+        "url": "https://store.steampowered.com/app/575720/",
+        "message_id": "1584688149395800074",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-21T21:44:57.540006+00:00",
+        "description": "Lead your MIGHTY PARTY to victory! Fast 3-MINUTE BATTLES will not let you get bored! Dozens of heroes reveal THOUSANDS of unique tactics to defeat all the opponents! Play Imperial Archer, protect him with Wind Ninja, strengthen them with Magic of Divinity and destroy opponent’s forces!"
+      },
+      {
+        "item_key": "347cc4d21236c756",
+        "section": "paid",
+        "title": "Chained Beasts",
+        "url": "https://store.steampowered.com/app/3569420/",
+        "message_id": "1584688164700688555",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-21T21:45:01.328162+00:00",
+        "description": "Chained Beasts is a 1-4 player co-op gladiator roguelike. Fight chaotic battles chained to your friends. Use your chains or the arena to beat up foes in creative ways and win over the bloodthirsty crowd. Endure physical and mental injuries to defeat fearsome bosses and survive the day."
+      },
+      {
+        "item_key": "c852b130b932ef6c",
+        "section": "paid",
+        "title": "Left 4 Dead",
+        "url": "https://store.steampowered.com/app/500/",
+        "message_id": "1584688173760380988",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-21T21:45:04.375742+00:00",
+        "description": "From Valve (the creators of Counter-Strike, Half-Life and more) comes Left 4 Dead, a co-op action horror game for the PC and Xbox 360 that casts up to four players in an epic struggle for survival against swarming zombie hordes and terrifying mutant monsters."
+      },
+      {
+        "item_key": "9f0eebf9c5d4a700",
+        "section": "paid",
+        "title": "The Lord of the Rings: Return to Moria™",
+        "url": "https://store.steampowered.com/app/2933130/",
+        "message_id": "1584688187052134623",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-21T21:45:06.490436+00:00",
+        "description": "A survival crafting adventure set in the Fourth Age of Middle-earth. Lead the Dwarves to reclaim Moria - mine, build, and battle through procedurally generated depths alone or with up to 8 players in co-op. It is time to return to Moria!"
+      },
+      {
+        "item_key": "0dc0c8719567342f",
+        "section": "paid",
+        "title": "SNOWBALLZ",
+        "url": "https://store.steampowered.com/app/5618230/",
+        "message_id": "1584688195403128852",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-21T21:45:08.368290+00:00",
+        "description": "Snowball fights with your friends — online, loud and completely ridiculous. Pack, throw, dodge, and smack your buddies off rooftops across snowy city streets. Deathmatch, Team Deathmatch and Hold the Fort. No friends online? Warm up against bots."
+      },
+      {
+        "item_key": "e90aadb249870b3c",
+        "section": "paid",
+        "title": "Dune: Spice Wars",
+        "url": "https://store.steampowered.com/app/1605220/",
+        "message_id": "1584688203527356417",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-21T21:45:10.820419+00:00",
+        "description": "A 4X real-time strategy game from the developers of the critically acclaimed Northgard. Set in Frank Herbert’s groundbreaking Dune universe, you must lead your faction and battle for control and dominance over the harsh desert planet of Arrakis."
       }
     ]
   }
