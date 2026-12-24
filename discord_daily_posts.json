@@ -1,145 +1,4 @@
 {
-  "2026-11-21": {
-    "run_state": {
-      "section_headers": {
-        "free": {
-          "message_id": "1573793077598884075",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-21T20:11:49.652796+00:00"
-        },
-        "paid": {
-          "message_id": "1573793128303824897",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-21T20:12:02.571368+00:00"
-        }
-      },
-      "last_attempt_at_utc": "2026-11-21T20:11:46.503039+00:00",
-      "intro": {
-        "message_id": "1573793066140172489",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-21T20:11:48.030497+00:00"
-      },
-      "footer": {
-        "message_id": "1573793184641978399",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-21T20:12:15.216994+00:00"
-      },
-      "completed": true,
-      "completed_at_utc": "2026-11-21T20:12:16.421958+00:00"
-    },
-    "items": [
-      {
-        "item_key": "831e80a80857b652",
-        "section": "free",
-        "title": "Dead Maze",
-        "url": "https://store.steampowered.com/app/667890/",
-        "message_id": "1573793084591046656",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-21T20:11:52.107197+00:00",
-        "description": "Dead Maze is a 2D MMO game set in a destroyed contemporary world, filled with zombies. Explore the world, scavenge and craft as many items as possible, to survive the hostile environment and upgrade your gear and camp as you go."
-      },
-      {
-        "item_key": "fdfd2bc2c0c34130",
-        "section": "free",
-        "title": "Pocket Pilots",
-        "url": "https://store.steampowered.com/app/5532770/",
-        "message_id": "1573793094875484403",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-21T20:11:54.116745+00:00",
-        "description": "The best-looking flight sim the 90s never had. Pick a job at a real airport, watch your plane fly it in real time, and get paid when it lands. A relaxed flight career over the real world, with live weather, thousands of airports and pilots from everywhere sharing one sky."
-      },
-      {
-        "item_key": "b685a0450e71e9ef",
-        "section": "free",
-        "title": "Darwin Project",
-        "url": "https://store.steampowered.com/app/544920/",
-        "message_id": "1573793103289122989",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-21T20:11:56.309738+00:00",
-        "description": "In Darwin Project, ten inmates must survive the elements, track each other, fight, craft tools, and use their social skills to be the last one standing. It's a unique take on battle royale with a Show Director to influence the match and Spectator Interactions to create a one-of-a-kind game show."
-      },
-      {
-        "item_key": "dfaebf39616a3342",
-        "section": "free",
-        "title": "WonderKing",
-        "url": "https://store.steampowered.com/app/3825780/",
-        "message_id": "1573793112365465680",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-21T20:11:58.107036+00:00",
-        "description": "Free-to-play 2D side-scrolling MMORPG on PC. Party up for boss raids, collect costumes and pets, and level through colorful worlds. New players get 10,000 Diamonds automatically at Lv.100. Auto-battle is built in for busy days."
-      },
-      {
-        "item_key": "eeb623a042e4108c",
-        "section": "free",
-        "title": "Deadswitch Combat",
-        "url": "https://store.steampowered.com/app/3408170/",
-        "message_id": "1573793120062152764",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-21T20:12:00.036964+00:00",
-        "description": "DEADSWITCH COMBAT is a fast-paced 2D multiplayer shooter. Experience action-packed combat with hundreds of weapons, vehicle combat, and plenty of team-based game modes."
-      },
-      {
-        "item_key": "1323e36c81f25152",
-        "section": "paid",
-        "title": "The Jackbox Party Pack",
-        "url": "https://store.steampowered.com/app/331670/",
-        "message_id": "1573793138622070945",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-21T20:12:05.065023+00:00",
-        "description": "The team behind YOU DON’T KNOW JACK presents FIVE guffaw-inducing party games in one pack! You’re gonna need more than one party for this. Your phones or tablets are your controllers! For 1-100 players!"
-      },
-      {
-        "item_key": "8f12c68f24631b0a",
-        "section": "paid",
-        "title": "The Lord of the Rings: War in the North™ - Legacy Edition",
-        "url": "https://store.steampowered.com/app/2523770/",
-        "message_id": "1573793149019619349",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-21T20:12:06.844727+00:00",
-        "description": "Step into a darker, grittier Middle-earth. The Lord of the Rings: War in the North™ - Legacy Edition expands Tolkien’s epic legendarium, delving into the brutal, untold story of Agandaûr, a Black Númenórean and servant of Sauron who has rallied an immense force in the ruins of Fornost."
-      },
-      {
-        "item_key": "44d285f9ab35126e",
-        "section": "paid",
-        "title": "HANDS OVER",
-        "url": "https://store.steampowered.com/app/4661070/",
-        "message_id": "1573793156221239448",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-21T20:12:08.760830+00:00",
-        "description": "HANDS OVER is a 5-player co-op horror game where harmless challenges become cruel tests of luck and nerve. Bluff, sabotage your friends, play dirty, and stay at the table longer than anyone else."
-      },
-      {
-        "item_key": "c6c0f302a99e2a82",
-        "section": "paid",
-        "title": "Haunted Heist",
-        "url": "https://store.steampowered.com/app/4024440/",
-        "message_id": "1573793164454793421",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-21T20:12:11.393020+00:00",
-        "description": "Haunted Heist is a 3-8 player round-based PvP horror party game where Heisters find and retrieve gems in a procedurally generated mansion, while Tricksters use chaotic abilities to distress, disrupt, and dispose of them to protect their home."
-      },
-      {
-        "item_key": "47cdde05b70f236a",
-        "section": "paid",
-        "title": "Ray Ray Zombies",
-        "url": "https://store.steampowered.com/app/5244680/",
-        "message_id": "1573793175624093748",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-21T20:12:13.416033+00:00",
-        "description": "Ray Ray Zombies is the new lightweight generation of zombie survival horror. Survive waves of undead and discover the elemental secrets of the Wonderplex Corporation with Ray Ray and his team."
-      }
-    ]
-  },
   "2026-11-22": {
     "run_state": {
       "section_headers": {
@@ -4403,6 +4262,147 @@
         "source_type": "paid_under_20",
         "posted_at": "2026-12-23T19:42:17.514374+00:00",
         "description": "An entire Moon to clean. One toothbrush to start. Team up with up to 16 players, collect and sell lunar dust, upgrade your tools, and unlock cleaning vehicles. Turn a ridiculous job into a thriving operation, if your friends actually help."
+      }
+    ]
+  },
+  "2026-12-24": {
+    "run_state": {
+      "section_headers": {
+        "free": {
+          "message_id": "1585743855830048780",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-24T19:39:57.196326+00:00"
+        },
+        "paid": {
+          "message_id": "1585743910486151259",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-24T19:40:10.582823+00:00"
+        }
+      },
+      "last_attempt_at_utc": "2026-12-24T19:39:53.865290+00:00",
+      "intro": {
+        "message_id": "1585743845058945153",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-24T19:39:55.557844+00:00"
+      },
+      "footer": {
+        "message_id": "1585743961706856599",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-24T19:40:23.015442+00:00"
+      },
+      "completed": true,
+      "completed_at_utc": "2026-12-24T19:40:24.224631+00:00"
+    },
+    "items": [
+      {
+        "item_key": "fdfd2bc2c0c34130",
+        "section": "free",
+        "title": "Pocket Pilots",
+        "url": "https://store.steampowered.com/app/5532770/",
+        "message_id": "1585743862377353269",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-24T19:39:59.095833+00:00",
+        "description": "The best-looking flight sim the 90s never had. Pick a job at a real airport, watch your plane fly it in real time, and get paid when it lands. A relaxed flight career over the real world, with live weather, thousands of airports and pilots from everywhere sharing one sky."
+      },
+      {
+        "item_key": "90039f17c31caa39",
+        "section": "free",
+        "title": "Soul Dossier",
+        "url": "https://store.steampowered.com/app/1520470/",
+        "message_id": "1585743870237347851",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-24T19:40:02.085609+00:00",
+        "description": "Soul Dossier is a multiplayer game based on Oriental culture (5vS1). The game is based on a variety of traditional Oriental cultures, including five elements, eight diagrams and folklore."
+      },
+      {
+        "item_key": "06dcc6804b1a0b34",
+        "section": "free",
+        "title": "Totally Accurate Battlegrounds",
+        "url": "https://store.steampowered.com/app/823130/",
+        "message_id": "1585743883285954783",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-24T19:40:04.117684+00:00",
+        "description": "Grab your balloon crossbow and trusty inflatable hammer, because things are about to get wobbly! Be the last weirdo standing in the world-leading physics-based Battle Royale game."
+      },
+      {
+        "item_key": "f78bc39443783c44",
+        "section": "free",
+        "title": "Todo Crew",
+        "url": "https://store.steampowered.com/app/5641690/",
+        "message_id": "1585743891850596482",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-24T19:40:06.284566+00:00",
+        "description": "Construct an entire skyscraper; from pouring foundations, to welding framing, to drywall, painting, and finishing touches! Play alone or in 4 player co-op with your crew."
+      },
+      {
+        "item_key": "559af6fdab9918bb",
+        "section": "free",
+        "title": "Vegas Casino & Slots: Slottist",
+        "url": "https://store.steampowered.com/app/3673150/",
+        "message_id": "1585743900746846402",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-24T19:40:08.603797+00:00",
+        "description": "Discover the world's best Casino Slots Games! Play slots with unique game mechanics, explore amazing mini-games and master your casino skills!"
+      },
+      {
+        "item_key": "8f12c68f24631b0a",
+        "section": "paid",
+        "title": "The Lord of the Rings: War in the North™ - Legacy Edition",
+        "url": "https://store.steampowered.com/app/2523770/",
+        "message_id": "1585743918950129674",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-24T19:40:13.171926+00:00",
+        "description": "Step into a darker, grittier Middle-earth. The Lord of the Rings: War in the North™ - Legacy Edition expands Tolkien’s epic legendarium, delving into the brutal, untold story of Agandaûr, a Black Númenórean and servant of Sauron who has rallied an immense force in the ruins of Fornost."
+      },
+      {
+        "item_key": "69b7fc21b8039fc3",
+        "section": "paid",
+        "title": "just volleyball",
+        "url": "https://store.steampowered.com/app/5037200/",
+        "message_id": "1585743929746137251",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-24T19:40:15.088133+00:00",
+        "description": "just volleyball is an online and offline volleyball game with unique yet intuitive controls and deep player expression. take on others in anything from 1v1s & 2v2s to full team-based 6v6 matches. there's no right way to play, it's just volleyball!"
+      },
+      {
+        "item_key": "093ac4dabf2cba7f",
+        "section": "paid",
+        "title": "Lethal Company",
+        "url": "https://store.steampowered.com/app/1966720/",
+        "message_id": "1585743937740611825",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-24T19:40:17.263870+00:00",
+        "description": "A co-op horror about scavenging at abandoned moons to sell scrap to the Company."
+      },
+      {
+        "item_key": "679de5a832bf912e",
+        "section": "paid",
+        "title": "WE'RE ALL IN!",
+        "url": "https://store.steampowered.com/app/4183130/",
+        "message_id": "1585743946766622781",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-24T19:40:18.993519+00:00",
+        "description": "Experience minigame chaos in WE’RE ALL IN!, an online party game for 1-8 players where you win by betting on your friends in a series of fast-paced games and challenges."
+      },
+      {
+        "item_key": "46500f5ecb3caeac",
+        "section": "paid",
+        "title": "The Escapists 2",
+        "url": "https://store.steampowered.com/app/641990/",
+        "message_id": "1585743954039799942",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-24T19:40:20.735650+00:00",
+        "description": "Craft, Steal, Brawl and Escape! It’s time to bust out of the toughest prisons in the world as you return to the life of an inmate in The Escapists 2, now with multiplayer! Have you got what it takes to escape?"
       }
     ]
   }
