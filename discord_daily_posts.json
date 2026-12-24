@@ -1,145 +1,4 @@
 {
-  "2026-11-20": {
-    "run_state": {
-      "section_headers": {
-        "free": {
-          "message_id": "1573445982903869485",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-20T21:12:36.005176+00:00"
-        },
-        "paid": {
-          "message_id": "1573446037719224483",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-20T21:12:48.890705+00:00"
-        }
-      },
-      "last_attempt_at_utc": "2026-11-20T21:12:31.177076+00:00",
-      "intro": {
-        "message_id": "1573445965204164649",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-20T21:12:34.166908+00:00"
-      },
-      "footer": {
-        "message_id": "1573446127905144964",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-20T21:13:10.402918+00:00"
-      },
-      "completed": true,
-      "completed_at_utc": "2026-11-20T21:13:11.607055+00:00"
-    },
-    "items": [
-      {
-        "item_key": "276d4e04f23771ce",
-        "section": "free",
-        "title": "Secret World Legends",
-        "url": "https://store.steampowered.com/app/215280/",
-        "message_id": "1573445990713655306",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-20T21:12:38.340093+00:00",
-        "description": "Secret World Legends is a story-driven, shared-world action RPG that plunges players into a shadowy war against the supernatural, where ancient myths and legends cross over into the modern day."
-      },
-      {
-        "item_key": "5e5e784a5002716e",
-        "section": "free",
-        "title": "Hero Zero - Multiplayer RPG",
-        "url": "https://store.steampowered.com/app/482920/",
-        "message_id": "1573446000134201387",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-20T21:12:40.509345+00:00",
-        "description": "Become a hero, build your own Hide-Out and start by saving your neighbourhood. Level up your skills, collect incredibly weird superhero gadgets, and join a superhero team to save the world!"
-      },
-      {
-        "item_key": "1d2058c8559f7ea3",
-        "section": "free",
-        "title": "王于兴师/Order of Kings",
-        "url": "https://store.steampowered.com/app/4192650/",
-        "message_id": "1573446009416187974",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-20T21:12:43.447887+00:00",
-        "description": "Jump into a true real-time strategy, and fully 3D battles! Order of Kings is an MMO game mixing RTS and SLG. You can control massive troops, plan combining 3D terrain and physical collision effects, join in alliances with friends, compete with other server players, and build your own legend!"
-      },
-      {
-        "item_key": "b2904d4e4dd76fa2",
-        "section": "free",
-        "title": "Zula Global",
-        "url": "https://store.steampowered.com/app/747610/",
-        "message_id": "1573446021638520932",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-20T21:12:45.391037+00:00",
-        "description": "Zula is an intense free-to-play FPS in which you can play cooperatively with your teammates to overthrow the enemy side. You can enjoy new content weekly and receive gifts every day. Variety of maps and weapons from the real world so you can immerse yourself 100%."
-      },
-      {
-        "item_key": "70ece899d34064dd",
-        "section": "free",
-        "title": "Mighty Party",
-        "url": "https://store.steampowered.com/app/575720/",
-        "message_id": "1573446029536133223",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-20T21:12:47.276401+00:00",
-        "description": "Lead your MIGHTY PARTY to victory! Fast 3-MINUTE BATTLES will not let you get bored! Dozens of heroes reveal THOUSANDS of unique tactics to defeat all the opponents! Play Imperial Archer, protect him with Wind Ninja, strengthen them with Magic of Divinity and destroy opponent’s forces!"
-      },
-      {
-        "item_key": "347cc4d21236c756",
-        "section": "paid",
-        "title": "Chained Beasts",
-        "url": "https://store.steampowered.com/app/3569420/",
-        "message_id": "1573446047471243317",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-20T21:12:56.186714+00:00",
-        "description": "Chained Beasts is a 1-4 player co-op gladiator roguelike. Fight chaotic battles chained to your friends. Use your chains or the arena to beat up foes in creative ways and win over the bloodthirsty crowd. Endure physical and mental injuries to defeat fearsome bosses and survive the day."
-      },
-      {
-        "item_key": "ce62dd1b56a7376b",
-        "section": "paid",
-        "title": "STAR WARS™ Battlefront",
-        "url": "https://store.steampowered.com/app/1237980/",
-        "message_id": "1573446076000637028",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-20T21:13:01.382625+00:00",
-        "description": "The STAR WARS™ Battlefront™ Ultimate Edition includes the STAR WARS™ Battlefront™ Deluxe Edition as well as the STAR WARS™ Battlefront™ Season Pass."
-      },
-      {
-        "item_key": "315917c19d6c3206",
-        "section": "paid",
-        "title": "Don't Starve Together",
-        "url": "https://store.steampowered.com/app/322330/",
-        "message_id": "1573446097618079756",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-20T21:13:04.291842+00:00",
-        "description": "Fight, Farm, Build and Explore Together in the standalone multiplayer expansion to the uncompromising wilderness survival game, Don't Starve."
-      },
-      {
-        "item_key": "7f31d9b79ee5acc6",
-        "section": "paid",
-        "title": "Golf With Your Friends",
-        "url": "https://store.steampowered.com/app/431240/",
-        "message_id": "1573446109635022998",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-20T21:13:06.399127+00:00",
-        "description": "Why have friends if not to play Golf... With Your Friends! Nothing is out of bounds as you take on courses filled with fast paced, exciting, simultaneous mini golf for up to 12 players!"
-      },
-      {
-        "item_key": "7eb7e41a23cda726",
-        "section": "paid",
-        "title": "How They Built the Pyramids",
-        "url": "https://store.steampowered.com/app/5458210/",
-        "message_id": "1573446118036078732",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-20T21:13:08.609995+00:00",
-        "description": "A chaotic online co-op building game for 1–8 players. Make bricks, build a giant pyramid and turn a small operation into a massive automated production line. Work together, hire help and find increasingly ridiculous ways to get those bricks to the top."
-      }
-    ]
-  },
   "2026-11-21": {
     "run_state": {
       "section_headers": {
@@ -4387,6 +4246,163 @@
         "source_type": "paid_under_20",
         "posted_at": "2026-12-22T20:05:00.291552+00:00",
         "description": "LEGO® Marvel™ Super Heroes features an original story crossing the entire Marvel Universe. Players take control of Iron Man, Spider-Man, the Hulk, Captain America, Wolverine and many more Marvel characters as they unite to stop Loki and a host of other Marvel villains from assembling a super-weapon capable of destroying the world."
+      }
+    ]
+  },
+  "2026-12-23": {
+    "run_state": {
+      "section_headers": {
+        "demo_playtest": {
+          "message_id": "1585381942952595730",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-23T19:41:50.787558+00:00"
+        },
+        "free": {
+          "message_id": "1585381959482220730",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-23T19:41:54.442637+00:00"
+        },
+        "paid": {
+          "message_id": "1585382010761912492",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-23T19:42:06.565029+00:00"
+        }
+      },
+      "last_attempt_at_utc": "2026-12-23T19:41:48.056915+00:00",
+      "intro": {
+        "message_id": "1585381934631223428",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-23T19:41:48.807873+00:00"
+      },
+      "footer": {
+        "message_id": "1585382064075702496",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-23T19:42:21.046904+00:00"
+      },
+      "completed": true,
+      "completed_at_utc": "2026-12-23T19:42:22.264236+00:00"
+    },
+    "items": [
+      {
+        "item_key": "a51c9d84fc05b6a1",
+        "section": "demo_playtest",
+        "title": "Chained Beasts",
+        "url": "https://store.steampowered.com/app/3569420/",
+        "message_id": "1585381951173431417",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_demo_playtest",
+        "posted_at": "2026-12-23T19:41:52.838793+00:00",
+        "description": "Chained Beasts is a 1-4 player co-op gladiator roguelike. Fight chaotic battles chained to your friends. Use your chains or the arena to beat up foes in creative ways and win over the bloodthirsty crowd. Endure physical and mental injuries to defeat fearsome bosses and survive the day."
+      },
+      {
+        "item_key": "3acb607b2bf31801",
+        "section": "free",
+        "title": "Once Human",
+        "url": "https://store.steampowered.com/app/2139460/",
+        "message_id": "1585381966419730642",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-23T19:41:56.372611+00:00",
+        "description": "Once Human is a Strange Worlds Survival Game set in a strange, post-apocalyptic future. Unite with friends to fight monstrous enemies, uncover secret plots, compete for resources, and build your own territory. Once, you were merely human. Now, you have the power to remake the world."
+      },
+      {
+        "item_key": "9a7b54283952e9ea",
+        "section": "free",
+        "title": "Enlisted",
+        "url": "https://store.steampowered.com/app/2051620/",
+        "message_id": "1585381974669918229",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-23T19:41:59.150712+00:00",
+        "description": "In Enlisted, you are not only commanding a single soldier, but an entire squad! This MMO squad based shooter recreates the key battles of the bloodiest war of the 20th century, with hundreds of soldiers, tanks and aircraft taking part in each battle."
+      },
+      {
+        "item_key": "04a8e7a2f9ef80a2",
+        "section": "free",
+        "title": "The Lord of the Rings Online™",
+        "url": "https://store.steampowered.com/app/212500/",
+        "message_id": "1585381986443198651",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-23T19:42:01.205069+00:00",
+        "description": "Join the world’s greatest fellowship of players in the award-winning online re-creation of J. R. R. Tolkien’s legendary Middle-earth."
+      },
+      {
+        "item_key": "cdabe708629b6e2f",
+        "section": "free",
+        "title": "Sky: Children of the Light",
+        "url": "https://store.steampowered.com/app/2325290/",
+        "message_id": "1585381994802708560",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-23T19:42:03.027197+00:00",
+        "description": "A breathtaking open-world adventure awaits! Explore magical realms, restore lost light, and form wordless bonds with players worldwide. Complete quests and solve puzzles in seasonal events that celebrate kindness, discovery, and heartfelt connection."
+      },
+      {
+        "item_key": "1d666d4c3e5c8e74",
+        "section": "free",
+        "title": "Kathana",
+        "url": "https://store.steampowered.com/app/2081880/",
+        "message_id": "1585382002423504929",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-23T19:42:05.009297+00:00",
+        "description": "Adventure awaits in Kathana, a classic MMORPG. Choose from eight distinct classes, complete quests with friends, challenge powerful bosses, explore dangerous dungeons, and compete in guild wars and PvP battles."
+      },
+      {
+        "item_key": "8d59306e1eced3a5",
+        "section": "paid",
+        "title": "ARC Raiders",
+        "url": "https://store.steampowered.com/app/1808500/",
+        "message_id": "1585382017225199739",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-23T19:42:08.458297+00:00",
+        "description": "ARC Raiders is a multiplayer extraction adventure, set in a lethal future earth, ravaged by a mysterious mechanized threat known as ARC."
+      },
+      {
+        "item_key": "2c4280ed7d5afd2c",
+        "section": "paid",
+        "title": "PEAK",
+        "url": "https://store.steampowered.com/app/3527290/",
+        "message_id": "1585382025228189818",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-23T19:42:10.424812+00:00",
+        "description": "PEAK is a co-op climbing game where the slightest mistake can spell your doom. Either solo or as a group of lost nature scouts, your only hope of rescue from a mysterious island is to scale the mountain at its center. Do you have what it takes to reach the PEAK?"
+      },
+      {
+        "item_key": "634fdaca86d79475",
+        "section": "paid",
+        "title": "Defilade",
+        "url": "https://store.steampowered.com/app/5246700/",
+        "message_id": "1585382033591632063",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-23T19:42:12.499646+00:00",
+        "description": "Defilade is an ambitious real-time strategy game that brings a never-before-seen smart AI soldier system to the genre. Set in the modern day, it has three factions (West, East and Rebels) fighting it out from advanced trench warfare to urban combat to the desert plains."
+      },
+      {
+        "item_key": "23566794276c4c59",
+        "section": "paid",
+        "title": "Schedule I",
+        "url": "https://store.steampowered.com/app/3164500/",
+        "message_id": "1585382042185760849",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-23T19:42:15.390518+00:00",
+        "description": "From small-time dope pusher to kingpin - manufacture and distribute a range of drugs throughout the grungy city of Hyland Point. Expand your empire with properties, businesses, employees and more."
+      },
+      {
+        "item_key": "5bc6979a6d7740c3",
+        "section": "paid",
+        "title": "Moon Sweepers",
+        "url": "https://store.steampowered.com/app/5335510/",
+        "message_id": "1585382054835789975",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-23T19:42:17.514374+00:00",
+        "description": "An entire Moon to clean. One toothbrush to start. Team up with up to 16 players, collect and sell lunar dust, upgrade your tools, and unlock cleaning vehicles. Turn a ridiculous job into a thriving operation, if your friends actually help."
       }
     ]
   }
