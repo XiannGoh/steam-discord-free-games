@@ -1,35 +1,4 @@
 {
-  "2026-10-05_to_2026-10-11": {
-    "summary_last_synced_at_utc": "2026-10-03T21:03:52.567225+00:00",
-    "summary_data_signature": "f3dbc86da53c34350bdc44be3e857103fb5bdf85b82b1c0042b04ab4a464ba33",
-    "summary_posted": true,
-    "summary_message_id": "1556049173013602465",
-    "summary_message_ids": [
-      "1556049173013602465"
-    ],
-    "summary_message_content": "📊 Availability Summary — Oct 5–11, 2026\n\n*0 of 14 people responded • 14 still missing*\nMissing: <@137123568952672257> <@150522802292785152> <@161248274970443776> <@162382481369071617> <@164270274928181248> <@195462430535581708> <@204517030395641856> <@239951450082377740> <@245393360490201089> <@277285824935231488> <@321367835525775381> <@412746386271109130> <@711603470544797747> <@740065988812341280>\n*Last updated: Oct 3, 5:03 PM ET*\n\n**Monday 10/5**\nNo responses\n\n**Tuesday 10/6**\nNo responses\n\n**Wednesday 10/7**\nNo responses\n\n**Thursday 10/8**\nNo responses\n\n**Friday 10/9**\nNo responses\n\n**Saturday 10/10**\nNo responses\n\n**Sunday 10/11**\nNo responses",
-    "reminder_message_id": "1556049174540193985",
-    "reminder_message_ids": [
-      "1556049174540193985"
-    ],
-    "reminder_missing_users": [
-      "137123568952672257",
-      "150522802292785152",
-      "161248274970443776",
-      "162382481369071617",
-      "164270274928181248",
-      "195462430535581708",
-      "204517030395641856",
-      "239951450082377740",
-      "245393360490201089",
-      "277285824935231488",
-      "321367835525775381",
-      "412746386271109130",
-      "711603470544797747",
-      "740065988812341280"
-    ],
-    "last_reminder_local_date": "2026-10-03"
-  },
   "2026-10-12_to_2026-10-18": {
     "summary_last_synced_at_utc": "2026-10-10T21:37:25.239511+00:00",
     "summary_data_signature": "a3744df505185438726e33958e5f4a7e0e3f8242cfb0ac5405de75ac2dffee36",
@@ -369,5 +338,36 @@
       "740065988812341280"
     ],
     "last_reminder_local_date": "2026-12-19"
+  },
+  "2026-12-28_to_2027-01-03": {
+    "summary_last_synced_at_utc": "2026-12-26T21:46:49.719120+00:00",
+    "summary_data_signature": "ea3d6aeb0594e2505cb81745edb8102fa685a7b90d25bd7d00d5b93f23ec1dec",
+    "summary_posted": true,
+    "summary_message_id": "1586500562902458550",
+    "summary_message_ids": [
+      "1586500562902458550"
+    ],
+    "summary_message_content": "📊 Availability Summary — Dec 28, 2026–Jan 3, 2027\n\n*0 of 14 people responded • 14 still missing*\nMissing: <@137123568952672257> <@150522802292785152> <@161248274970443776> <@162382481369071617> <@164270274928181248> <@195462430535581708> <@204517030395641856> <@239951450082377740> <@245393360490201089> <@277285824935231488> <@321367835525775381> <@412746386271109130> <@711603470544797747> <@740065988812341280>\n*Last updated: Dec 26, 4:46 PM ET*\n\n**Monday 12/28**\nNo responses\n\n**Tuesday 12/29**\nNo responses\n\n**Wednesday 12/30**\nNo responses\n\n**Thursday 12/31**\nNo responses\n\n**Friday 1/1**\nNo responses\n\n**Saturday 1/2**\nNo responses\n\n**Sunday 1/3**\nNo responses",
+    "reminder_message_id": "1586500565439881418",
+    "reminder_message_ids": [
+      "1586500565439881418"
+    ],
+    "reminder_missing_users": [
+      "137123568952672257",
+      "150522802292785152",
+      "161248274970443776",
+      "162382481369071617",
+      "164270274928181248",
+      "195462430535581708",
+      "204517030395641856",
+      "239951450082377740",
+      "245393360490201089",
+      "277285824935231488",
+      "321367835525775381",
+      "412746386271109130",
+      "711603470544797747",
+      "740065988812341280"
+    ],
+    "last_reminder_local_date": "2026-12-26"
   }
 }
