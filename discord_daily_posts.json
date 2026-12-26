@@ -1,161 +1,4 @@
 {
-  "2026-11-22": {
-    "run_state": {
-      "section_headers": {
-        "demo_playtest": {
-          "message_id": "1574157989747761338",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-22T20:21:51.849381+00:00"
-        },
-        "free": {
-          "message_id": "1574158006151553035",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-22T20:21:55.389870+00:00"
-        },
-        "paid": {
-          "message_id": "1574158064041336883",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-22T20:22:09.371801+00:00"
-        }
-      },
-      "last_attempt_at_utc": "2026-11-22T20:21:47.640188+00:00",
-      "intro": {
-        "message_id": "1574157975483060327",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-22T20:21:49.912087+00:00"
-      },
-      "footer": {
-        "message_id": "1574158117464186904",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-22T20:22:22.009357+00:00"
-      },
-      "completed": true,
-      "completed_at_utc": "2026-11-22T20:22:23.215898+00:00"
-    },
-    "items": [
-      {
-        "item_key": "a51c9d84fc05b6a1",
-        "section": "demo_playtest",
-        "title": "Chained Beasts",
-        "url": "https://store.steampowered.com/app/3569420/",
-        "message_id": "1574157998132035594",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_demo_playtest",
-        "posted_at": "2026-11-22T20:21:53.744532+00:00",
-        "description": "Chained Beasts is a 1-4 player co-op gladiator roguelike. Fight chaotic battles chained to your friends. Use your chains or the arena to beat up foes in creative ways and win over the bloodthirsty crowd. Endure physical and mental injuries to defeat fearsome bosses and survive the day."
-      },
-      {
-        "item_key": "3acb607b2bf31801",
-        "section": "free",
-        "title": "Once Human",
-        "url": "https://store.steampowered.com/app/2139460/",
-        "message_id": "1574158013017882746",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-22T20:21:59.001333+00:00",
-        "description": "Once Human is a Strange Worlds Survival Game set in a strange, post-apocalyptic future. Unite with friends to fight monstrous enemies, uncover secret plots, compete for resources, and build your own territory. Once, you were merely human. Now, you have the power to remake the world."
-      },
-      {
-        "item_key": "9a7b54283952e9ea",
-        "section": "free",
-        "title": "Enlisted",
-        "url": "https://store.steampowered.com/app/2051620/",
-        "message_id": "1574158027919986809",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-22T20:22:01.307978+00:00",
-        "description": "In Enlisted, you are not only commanding a single soldier, but an entire squad! This MMO squad based shooter recreates the key battles of the bloodiest war of the 20th century, with hundreds of soldiers, tanks and aircraft taking part in each battle."
-      },
-      {
-        "item_key": "04a8e7a2f9ef80a2",
-        "section": "free",
-        "title": "The Lord of the Rings Online™",
-        "url": "https://store.steampowered.com/app/212500/",
-        "message_id": "1574158037864677396",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-22T20:22:03.221684+00:00",
-        "description": "Join the world’s greatest fellowship of players in the award-winning online re-creation of J. R. R. Tolkien’s legendary Middle-earth."
-      },
-      {
-        "item_key": "cdabe708629b6e2f",
-        "section": "free",
-        "title": "Sky: Children of the Light",
-        "url": "https://store.steampowered.com/app/2325290/",
-        "message_id": "1574158045859024898",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-22T20:22:05.290465+00:00",
-        "description": "A breathtaking open-world adventure awaits! Explore magical realms, restore lost light, and form wordless bonds with players worldwide. Complete quests and solve puzzles in seasonal events that celebrate kindness, discovery, and heartfelt connection."
-      },
-      {
-        "item_key": "9c3b0d3a74e9b7f1",
-        "section": "free",
-        "title": "The Eminence in Shadow: Master of Garden",
-        "url": "https://store.steampowered.com/app/2776900/",
-        "message_id": "1574158054138843159",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-22T20:22:07.539458+00:00",
-        "description": "Enter the world of The Eminence in Shadow: Master of Garden, a multiplayer, narrative driven, action-RPG where players form their own party from a deep roster of unique characters, voiced by the actors from the anime, and engage in new stories, to take down the world-threatening Cult of Diabolos."
-      },
-      {
-        "item_key": "8d59306e1eced3a5",
-        "section": "paid",
-        "title": "ARC Raiders",
-        "url": "https://store.steampowered.com/app/1808500/",
-        "message_id": "1574158071465517238",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-22T20:22:11.325693+00:00",
-        "description": "ARC Raiders is a multiplayer extraction adventure, set in a lethal future earth, ravaged by a mysterious mechanized threat known as ARC."
-      },
-      {
-        "item_key": "1fd56795a17d7ba8",
-        "section": "paid",
-        "title": "Shift At Midnight",
-        "url": "https://store.steampowered.com/app/3722330/",
-        "message_id": "1574158079875092710",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-22T20:22:13.409133+00:00",
-        "description": "An online co-op detective horror for up to 3 players. Work together across randomly generated shifts to investigate your customers, as some are only pretending to be human. Make one mistake, and you’ll be forced to board up, set traps, and hide."
-      },
-      {
-        "item_key": "46500f5ecb3caeac",
-        "section": "paid",
-        "title": "The Escapists 2",
-        "url": "https://store.steampowered.com/app/641990/",
-        "message_id": "1574158088653635705",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-22T20:22:15.704180+00:00",
-        "description": "Craft, Steal, Brawl and Escape! It’s time to bust out of the toughest prisons in the world as you return to the life of an inmate in The Escapists 2, now with multiplayer! Have you got what it takes to escape?"
-      },
-      {
-        "item_key": "782e51dff04df74a",
-        "section": "paid",
-        "title": "Call to Arms - Gates of Hell: Ostfront",
-        "url": "https://store.steampowered.com/app/400750/",
-        "message_id": "1574158098258600136",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-22T20:22:17.833137+00:00",
-        "description": "Call to Arms - Gates of Hell is a realistic RTS/ RTT game that offers endless replay value. Command all types of troops in historical singleplayer, dynamic campaign, PvP and PvE battles. Are you ready for some serious immersion in World War 2?"
-      },
-      {
-        "item_key": "23566794276c4c59",
-        "section": "paid",
-        "title": "Schedule I",
-        "url": "https://store.steampowered.com/app/3164500/",
-        "message_id": "1574158106848657540",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-22T20:22:20.033611+00:00",
-        "description": "From small-time dope pusher to kingpin - manufacture and distribute a range of drugs throughout the grungy city of Hyland Point. Expand your empire with properties, businesses, employees and more."
-      }
-    ]
-  },
   "2026-11-24": {
     "run_state": {
       "section_headers": {
@@ -4403,6 +4246,147 @@
         "source_type": "paid_under_20",
         "posted_at": "2026-12-24T19:40:20.735650+00:00",
         "description": "Craft, Steal, Brawl and Escape! It’s time to bust out of the toughest prisons in the world as you return to the life of an inmate in The Escapists 2, now with multiplayer! Have you got what it takes to escape?"
+      }
+    ]
+  },
+  "2026-12-25": {
+    "run_state": {
+      "section_headers": {
+        "free": {
+          "message_id": "1586102963301130302",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-25T19:26:55.192576+00:00"
+        },
+        "paid": {
+          "message_id": "1586103011686490254",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-25T19:27:06.761020+00:00"
+        }
+      },
+      "last_attempt_at_utc": "2026-12-25T19:26:52.986839+00:00",
+      "intro": {
+        "message_id": "1586102956011430050",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-25T19:26:53.513952+00:00"
+      },
+      "footer": {
+        "message_id": "1586103058566483969",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-25T19:27:17.879079+00:00"
+      },
+      "completed": true,
+      "completed_at_utc": "2026-12-25T19:27:19.085137+00:00"
+    },
+    "items": [
+      {
+        "item_key": "518dc0cccca04c22",
+        "section": "free",
+        "title": "MapleStory M",
+        "url": "https://store.steampowered.com/app/3969080/",
+        "message_id": "1586102970250952746",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-25T19:26:56.943586+00:00",
+        "description": "The MapleStory you missed is calling you. MapleStory M is an MMORPG full of MapleStory's signature charm and worldview. Enjoy jobs bursting with personality, lighthearted battles, an easy leveling-up system, and even co-op gameplay. Begin your own adventure in this adorable 2D side-scrolling world."
+      },
+      {
+        "item_key": "3e69cb38b0080764",
+        "section": "free",
+        "title": "ARES: THE IRON VANGUARD",
+        "url": "https://store.steampowered.com/app/5366290/",
+        "message_id": "1586102977330942045",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-25T19:26:58.776194+00:00",
+        "description": "ARES: THE IRON VANGUARD is a stylish sci-fi action RPG. Switch between combat Suits and classes in real time, master perfect dodges and powerful combos, and take on colossal enemies across vast battlefields."
+      },
+      {
+        "item_key": "b6910706cbf47ec0",
+        "section": "free",
+        "title": "Idol Party 2 - Love Vibe",
+        "url": "https://store.steampowered.com/app/3798230/",
+        "message_id": "1586102985346256956",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-25T19:27:00.413677+00:00",
+        "description": "Step into a dreamy journey in Idol Party 2! Enjoy rhythm gameplay, fashion dress-up, face customization, social interaction, romantic marriage, fishing, and ranked battles—all in one vibrant world. Join now and start your exclusive singing and dancing adventur!"
+      },
+      {
+        "item_key": "62d1e036a5cd91a0",
+        "section": "free",
+        "title": "Battle Tanks: World War II",
+        "url": "https://store.steampowered.com/app/782670/",
+        "message_id": "1586102992396886188",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-25T19:27:03.142785+00:00",
+        "description": "Are you ready to fight? Download this incredibly addictive tank game right now! Choose a tank and fight with your friends in dynamic real-time battles.Meet the legendary tank shooter Battle Tanks! Show the whole world who's in charge here!"
+      },
+      {
+        "item_key": "02fc3e45178157d6",
+        "section": "free",
+        "title": "Hired Ops",
+        "url": "https://store.steampowered.com/app/374280/",
+        "message_id": "1586103004032016617",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-25T19:27:04.998030+00:00",
+        "description": "Hired Ops is a session-based online shooter dedicated to fierce conflicts between rival mercenary groups battling on a global scale."
+      },
+      {
+        "item_key": "749d344db1a47ff9",
+        "section": "paid",
+        "title": "Left 4 Dead 2",
+        "url": "https://store.steampowered.com/app/550/",
+        "message_id": "1586103018787705023",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-25T19:27:08.938329+00:00",
+        "description": "Set in the zombie apocalypse, Left 4 Dead 2 is a co-operative action horror FPS takes you and your friends through the cities, swamps and cemeteries of the Deep South, from Savannah to New Orleans across five expansive campaigns."
+      },
+      {
+        "item_key": "017b9b3acb90730f",
+        "section": "paid",
+        "title": "STAR WARS™ Battlefront™ II",
+        "url": "https://store.steampowered.com/app/1237950/",
+        "message_id": "1586103028036010024",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-25T19:27:10.912499+00:00",
+        "description": "Be the hero in the ultimate STAR WARS™ battle fantasy with STAR WARS™ Battlefront™ II: Celebration Edition!"
+      },
+      {
+        "item_key": "315917c19d6c3206",
+        "section": "paid",
+        "title": "Don't Starve Together",
+        "url": "https://store.steampowered.com/app/322330/",
+        "message_id": "1586103036273492238",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-25T19:27:12.635881+00:00",
+        "description": "Fight, Farm, Build and Explore Together in the standalone multiplayer expansion to the uncompromising wilderness survival game, Don't Starve."
+      },
+      {
+        "item_key": "bd8a2c50eebfcccb",
+        "section": "paid",
+        "title": "Easy Red 2",
+        "url": "https://store.steampowered.com/app/1324780/",
+        "message_id": "1586103043320188983",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-25T19:27:14.291721+00:00",
+        "description": "Experience massive battles with infantry, tanks, artillery, and aircraft on large destructible open-world maps. Equip yourself, coordinate with your squad, and fight through World War II in singleplayer, co-op, or multiplayer!"
+      },
+      {
+        "item_key": "1e56a58615ed3d6c",
+        "section": "paid",
+        "title": "Witchspire",
+        "url": "https://store.steampowered.com/app/2679100/",
+        "message_id": "1586103050366484645",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-25T19:27:16.111097+00:00",
+        "description": "An open-world witch survival adventure for 1-6 players. Master magic on your journey through the world, gather resources to build your base, battle creatures and bond with familiars as you face a spreading corruption of magic."
       }
     ]
   }
