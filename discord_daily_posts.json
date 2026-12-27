@@ -1,150 +1,4 @@
 {
-  "2026-11-24": {
-    "run_state": {
-      "section_headers": {
-        "free": {
-          "message_id": "1574588037843656795",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-24T00:50:43.205322+00:00"
-        },
-        "paid": {
-          "message_id": "1574588087093428224",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-24T00:50:54.875262+00:00"
-        }
-      },
-      "last_attempt_at_utc": "2026-11-24T23:11:07.223478+00:00",
-      "intro": {
-        "message_id": "1574588022379380840",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-24T00:50:41.274246+00:00"
-      },
-      "footer": {
-        "message_id": "1574588135893901373",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-24T00:51:07.589238+00:00"
-      },
-      "completed": true,
-      "completed_at_utc": "2026-11-24T00:51:08.793531+00:00"
-    },
-    "items": [
-      {
-        "item_key": "3e69cb38b0080764",
-        "section": "free",
-        "title": "ARES: THE IRON VANGUARD",
-        "url": "https://store.steampowered.com/app/5366290/",
-        "message_id": "1574588045909426318",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-24T00:50:45.192298+00:00",
-        "description": "▣ Stylish Sci-Fi Action RPG ▣ ■ Switch combat suits and classes in real time. ■ Master parries, perfect dodges, and powerful combos. ■ Battle massive enemies across vast battlefields with other Guardians."
-      },
-      {
-        "item_key": "4e1afa8cfe14d47c",
-        "section": "free",
-        "title": "Pixel Worlds: MMO Sandbox",
-        "url": "https://store.steampowered.com/app/636040/",
-        "message_id": "1574588053991854132",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-24T00:50:47.055396+00:00",
-        "description": "Pixel Worlds is a free-to-play sandbox MMO where players build worlds, craft items, explore dungeons, farm resources, and trade in a player-driven economy, all within a shared online universe rebuilt as a fresh start for a fair and stable long-term experience."
-      },
-      {
-        "item_key": "90039f17c31caa39",
-        "section": "free",
-        "title": "Soul Dossier",
-        "url": "https://store.steampowered.com/app/1520470/",
-        "message_id": "1574588061814095872",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-24T00:50:48.830574+00:00",
-        "description": "Soul Dossier is a multiplayer game based on Oriental culture (5vS1). The game is based on a variety of traditional Oriental cultures, including five elements, eight diagrams and folklore."
-      },
-      {
-        "item_key": "06dcc6804b1a0b34",
-        "section": "free",
-        "title": "Totally Accurate Battlegrounds",
-        "url": "https://store.steampowered.com/app/823130/",
-        "message_id": "1574588069326229575",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-24T00:50:51.011110+00:00",
-        "description": "Grab your balloon crossbow and trusty inflatable hammer, because things are about to get wobbly! Be the last weirdo standing in the world-leading physics-based Battle Royale game."
-      },
-      {
-        "item_key": "28f48d0f24928ff1",
-        "section": "free",
-        "title": "Milky Way Idle",
-        "url": "https://store.steampowered.com/app/3224420/",
-        "message_id": "1574588078595772463",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-24T00:50:52.923307+00:00",
-        "description": "Milky Way Idle: A multiplayer idle RPG where automation replaces grinding. Level up skills, gather resources, craft powerful items, and battle monsters—all while AFK. Trade in the marketplace, join a guild, team up for party combat, and socialize in chat as you progress effortlessly."
-      },
-      {
-        "item_key": "4bdd7dec1e05f34f",
-        "section": "paid",
-        "title": "World War Z",
-        "url": "https://store.steampowered.com/app/699130/",
-        "message_id": "1574588094642917570",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-24T00:50:56.605004+00:00",
-        "description": "World War Z is a heart-pounding co-op shooter for up to 4 players featuring massive swarms of hundreds of zombies, focused on fast-paced, gruesomely spectacular action and a new first-person mode."
-      },
-      {
-        "item_key": "679de5a832bf912e",
-        "section": "paid",
-        "title": "WE'RE ALL IN!",
-        "url": "https://store.steampowered.com/app/4183130/",
-        "message_id": "1574588101538488452",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-24T00:50:58.428785+00:00",
-        "description": "Experience minigame chaos in WE’RE ALL IN!, an online party game for 1-8 players where you win by betting on your friends in a series of fast-paced games and challenges."
-      },
-      {
-        "item_key": "8e021c55ae157a36",
-        "section": "paid",
-        "title": "Fraymakers",
-        "url": "https://store.steampowered.com/app/1420350/",
-        "message_id": "1574588109637558273",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-24T00:51:00.568782+00:00",
-        "description": "Fraymakers is the ultimate customizable platform fighting game, featuring a cast of some of indie gaming's biggest icons. Duke it out with up to 4 players and call on assists to help out in the heat of battle. Create and play custom characters, stages, modes, and more for infinite fun!"
-      },
-      {
-        "item_key": "093ac4dabf2cba7f",
-        "section": "paid",
-        "title": "Lethal Company",
-        "url": "https://store.steampowered.com/app/1966720/",
-        "message_id": "1574588118579806208",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-24T00:51:02.510410+00:00",
-        "description": "A co-op horror about scavenging at abandoned moons to sell scrap to the Company."
-      },
-      {
-        "item_key": "09e9845cfe953ed4",
-        "section": "paid",
-        "title": "Brick by Brick: Tidy Up the Small Town!",
-        "url": "https://store.steampowered.com/app/5228920/",
-        "message_id": "1574588126863818823",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-24T00:51:04.484892+00:00",
-        "description": "Brick By Brick is a relaxing tidy-up game you can play solo or co-op with up to 5 players. Collect, sort, and place 18,490 bricks to rebuild a charming town. Unlock helpful abilities and watch scattered piles become finished buildings. One brick at a time!"
-      }
-    ],
-    "winners_state": {
-      "status": "skipped",
-      "skipped_reason": "no_eligible_winners",
-      "updated_at_utc": "2026-11-24T06:42:35.794040+00:00"
-    }
-  },
   "2026-11-25": {
     "run_state": {
       "section_headers": {
@@ -4387,6 +4241,136 @@
         "source_type": "paid_under_20",
         "posted_at": "2026-12-25T19:27:16.111097+00:00",
         "description": "An open-world witch survival adventure for 1-6 players. Master magic on your journey through the world, gather resources to build your base, battle creatures and bond with familiars as you face a spreading corruption of magic."
+      }
+    ]
+  },
+  "2026-12-26": {
+    "run_state": {
+      "section_headers": {
+        "free": {
+          "message_id": "1586447183375237142",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-26T18:14:43.582192+00:00"
+        },
+        "paid": {
+          "message_id": "1586447224538402989",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-26T18:14:53.712939+00:00"
+        }
+      },
+      "last_attempt_at_utc": "2026-12-26T18:14:41.262610+00:00",
+      "intro": {
+        "message_id": "1586447175708184577",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-26T18:14:42.003484+00:00"
+      },
+      "footer": {
+        "message_id": "1586447285888225402",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-26T18:15:08.143651+00:00"
+      },
+      "completed": true,
+      "completed_at_utc": "2026-12-26T18:15:09.349910+00:00"
+    },
+    "items": [
+      {
+        "item_key": "dfaebf39616a3342",
+        "section": "free",
+        "title": "WonderKing",
+        "url": "https://store.steampowered.com/app/3825780/",
+        "message_id": "1586447190300168422",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-26T18:14:45.425484+00:00",
+        "description": "Free-to-play 2D side-scrolling MMORPG on PC. Party up for boss raids, collect costumes and pets, and level through colorful worlds. New players get 10,000 Diamonds automatically at Lv.100. Auto-battle is built in for busy days."
+      },
+      {
+        "item_key": "3ce645e712d6d172",
+        "section": "free",
+        "title": "Sweetie's Motel",
+        "url": "https://store.steampowered.com/app/5553140/",
+        "message_id": "1586447198076543016",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-26T18:14:47.180726+00:00",
+        "description": "A free co-op horror game for 1-4 players about exploring an endless liminal motel, running from scary things, and collecting room service trays."
+      },
+      {
+        "item_key": "53a5365d059f342f",
+        "section": "free",
+        "title": "Steel Aces",
+        "url": "https://store.steampowered.com/app/2560840/",
+        "message_id": "1586447205412114662",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-26T18:14:49.255330+00:00",
+        "description": "The free-to-play tank MMO where skill wins, not spending. Fight battles with historically authentic vehicles, realistic line-of-sight combat and component-based damage. No pay-to-win."
+      },
+      {
+        "item_key": "2ff7701b63b7b2c5",
+        "section": "free",
+        "title": "Combat Arms: Reloaded",
+        "url": "https://store.steampowered.com/app/905640/",
+        "message_id": "1586447214207836382",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-26T18:14:51.735494+00:00",
+        "description": "Combat Arms is a multiplayer game, free-to-play modern first-person shooter. The game enlists players into various battlefields across the globe to face-off against other ambitious soldiers of fortune, delivering gamers a high-quality FPS with an extensive arsenal of weapons."
+      },
+      {
+        "item_key": "347cc4d21236c756",
+        "section": "paid",
+        "title": "Chained Beasts",
+        "url": "https://store.steampowered.com/app/3569420/",
+        "message_id": "1586447232792530944",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-26T18:14:55.560555+00:00",
+        "description": "Chained Beasts is a 1-4 player co-op gladiator roguelike. Fight chaotic battles chained to your friends. Use your chains or the arena to beat up foes in creative ways and win over the bloodthirsty crowd. Endure physical and mental injuries to defeat fearsome bosses and survive the day."
+      },
+      {
+        "item_key": "73266fa75a67805c",
+        "section": "paid",
+        "title": "NARUTO TO BORUTO: SHINOBI STRIKER",
+        "url": "https://store.steampowered.com/app/633230/",
+        "message_id": "1586447240585814290",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-26T18:14:57.775983+00:00",
+        "description": "Battle as a team of 4 to compete against other teams online! Graphically, SHINOBI STRIKER is also built from the ground up in a completely new graphic style. Lead your team and fight online to see who the best ninjas are!"
+      },
+      {
+        "item_key": "0036293dcec4b917",
+        "section": "paid",
+        "title": "Dimraeth",
+        "url": "https://store.steampowered.com/app/2402680/",
+        "message_id": "1586447249855225898",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-26T18:15:00.396217+00:00",
+        "description": "A 1-8 player fantasy RPG set in a handcrafted pixel world. Build your hero across 8 races and 6 classes. Explore ancient lands, master elemental combat, forge relationships, and shape a stronghold to call home. Fight for the fate of Dimraeth either together or alone."
+      },
+      {
+        "item_key": "adc1b004ccb149ce",
+        "section": "paid",
+        "title": "The Crew Motorfest",
+        "url": "https://store.steampowered.com/app/2698940/",
+        "message_id": "1586447260974190693",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-26T18:15:02.224139+00:00",
+        "description": "Welcome to Motorfest, the ultimate open-world driving experience. Explore the Hawaiian islands of O'ahu and Maui. Celebrate the best of car culture through 20+ themed campaigns (street racing, offroad, drift...) and collect hundreds of iconic vehicles. Enjoy the game free for 5 hours!"
+      },
+      {
+        "item_key": "7f31d9b79ee5acc6",
+        "section": "paid",
+        "title": "Golf With Your Friends",
+        "url": "https://store.steampowered.com/app/431240/",
+        "message_id": "1586447268381327541",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-26T18:15:06.230198+00:00",
+        "description": "Why have friends if not to play Golf... With Your Friends! Nothing is out of bounds as you take on courses filled with fast paced, exciting, simultaneous mini golf for up to 12 players!"
       }
     ]
   }
