@@ -1,145 +1,4 @@
 {
-  "2026-11-25": {
-    "run_state": {
-      "section_headers": {
-        "free": {
-          "message_id": "1575275460324229206",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-25T22:22:17.350857+00:00"
-        },
-        "paid": {
-          "message_id": "1575275513101164635",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-25T22:22:29.861818+00:00"
-        }
-      },
-      "last_attempt_at_utc": "2026-11-25T22:22:12.723116+00:00",
-      "intro": {
-        "message_id": "1575275443924246650",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-25T22:22:15.584609+00:00"
-      },
-      "footer": {
-        "message_id": "1575275569518608446",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-25T22:22:43.442695+00:00"
-      },
-      "completed": true,
-      "completed_at_utc": "2026-11-25T22:22:44.647998+00:00"
-    },
-    "items": [
-      {
-        "item_key": "f60eae9251b69c17",
-        "section": "free",
-        "title": "Combat Arms: the Classic",
-        "url": "https://store.steampowered.com/app/1263550/",
-        "message_id": "1575275467655741490",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-25T22:22:19.348248+00:00",
-        "description": "Combat Arms: the Classic is a multiplayer game, free-to-play modern first-person shooter. The game is a relaunch of Combat Arms in its glory days delivering gamers a nostalgic high-quality FPS with an extensive arsenal of weapons."
-      },
-      {
-        "item_key": "28e68ab9b5609c38",
-        "section": "free",
-        "title": "America's Army: Proving Grounds",
-        "url": "https://store.steampowered.com/app/203290/",
-        "message_id": "1575275476107403264",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-25T22:22:21.274791+00:00",
-        "description": "America’s Army: Proving Grounds is the official game of the U.S. Army and part of the highly acclaimed America’s Army game series. This free military game focuses on small unit tactical maneuvers and puts you to the test in a wide variety of new America’s Army maps and AA fan favorites."
-      },
-      {
-        "item_key": "3c8026c927cc11c2",
-        "section": "free",
-        "title": "CosmicBreak Universal",
-        "url": "https://store.steampowered.com/app/1140620/",
-        "message_id": "1575275483833040969",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-25T22:22:23.217446+00:00",
-        "description": "CosmicBreak Universal is an MMO action game that lets you play massive battles of up to 30 vs 30 players using customizable robots and humanoids! Create your own original character and aim for victory with your allies!"
-      },
-      {
-        "item_key": "ae25a3d5197cf3fa",
-        "section": "free",
-        "title": "8 Ball by Pokerist™",
-        "url": "https://store.steampowered.com/app/3760100/",
-        "message_id": "1575275492293214208",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-25T22:22:26.070536+00:00",
-        "description": "Play the most realistic pool game with amazing graphics! Play for free with millions of players from all over the world!"
-      },
-      {
-        "item_key": "94f20e5ae06cb0dd",
-        "section": "free",
-        "title": "Tidal Nexus Online",
-        "url": "https://store.steampowered.com/app/2937310/",
-        "message_id": "1575275504255373322",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-25T22:22:28.196645+00:00",
-        "description": "Tidal Nexus Online is a submarine themed old school open world MMO. Fight with monsters, trade and collect valuables in the depths to upgrade your sub. Join clans, participate in world events, make friends and enemies along the way."
-      },
-      {
-        "item_key": "73266fa75a67805c",
-        "section": "paid",
-        "title": "NARUTO TO BORUTO: SHINOBI STRIKER",
-        "url": "https://store.steampowered.com/app/633230/",
-        "message_id": "1575275520252317858",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-25T22:22:31.983355+00:00",
-        "description": "Battle as a team of 4 to compete against other teams online! Graphically, SHINOBI STRIKER is also built from the ground up in a completely new graphic style. Lead your team and fight online to see who the best ninjas are!"
-      },
-      {
-        "item_key": "7523582aa8ebde73",
-        "section": "paid",
-        "title": "Cosmoteer: Starship Architect & Commander",
-        "url": "https://store.steampowered.com/app/799600/",
-        "message_id": "1575275529160892646",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-25T22:22:33.869005+00:00",
-        "description": "Design and simulate the starships of your dreams! Command your ship or fleet in epic battles and manage your crew while exploring a dangerous galaxy. Play alone or with friends, test your ships in online PvP, and let your imagination reach for the stars!"
-      },
-      {
-        "item_key": "e9650158f9c790c8",
-        "section": "paid",
-        "title": "Party Animals",
-        "url": "https://store.steampowered.com/app/1260320/",
-        "message_id": "1575275536911962133",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-25T22:22:35.747214+00:00",
-        "description": "Fight your friends as puppies, kittens and other fuzzy creatures in PARTY ANIMALS! Paw it out with your friends remotely, or huddle together for chaotic fun on the same screen. Interact with the world under our realistic physics engine. Did I mention PUPPIES?"
-      },
-      {
-        "item_key": "bfdeed31d3e6572f",
-        "section": "paid",
-        "title": "The Jackbox Party Pack 9",
-        "url": "https://store.steampowered.com/app/1850960/",
-        "message_id": "1575275551717855272",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-25T22:22:39.181508+00:00",
-        "description": "Save your next party! 5 new games in 1 Party Pack: the trivia bluff-off Fibbage 4, the team test Quixort, the joke auction Junktopia, the silly guessfest Nonsensory and the reality TV game Roomerang."
-      },
-      {
-        "item_key": "c5f3538f6c839e4c",
-        "section": "paid",
-        "title": "Mechabellum",
-        "url": "https://store.steampowered.com/app/669330/",
-        "message_id": "1575275559267864637",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-25T22:22:41.412898+00:00",
-        "description": "Command massive armies in this epic mech auto-battler. Draft your troops, customize your units, master your formations, and crush enemies in spectacular 3D battles. All strategy, no clickfest. Outsmart opponents in 1v1, 2v2, free-for-all, or Survival Mode."
-      }
-    ]
-  },
   "2026-11-26": {
     "run_state": {
       "section_headers": {
@@ -4371,6 +4230,147 @@
         "source_type": "paid_under_20",
         "posted_at": "2026-12-26T18:15:06.230198+00:00",
         "description": "Why have friends if not to play Golf... With Your Friends! Nothing is out of bounds as you take on courses filled with fast paced, exciting, simultaneous mini golf for up to 12 players!"
+      }
+    ]
+  },
+  "2026-12-27": {
+    "run_state": {
+      "section_headers": {
+        "free": {
+          "message_id": "1586814995197595772",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-27T18:36:16.841883+00:00"
+        },
+        "paid": {
+          "message_id": "1586815040517054496",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-27T18:36:27.546977+00:00"
+        }
+      },
+      "last_attempt_at_utc": "2026-12-27T18:36:14.506942+00:00",
+      "intro": {
+        "message_id": "1586814987769225340",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-27T18:36:15.138558+00:00"
+      },
+      "footer": {
+        "message_id": "1586815084653576324",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-27T18:36:38.241986+00:00"
+      },
+      "completed": true,
+      "completed_at_utc": "2026-12-27T18:36:39.448152+00:00"
+    },
+    "items": [
+      {
+        "item_key": "07ce3d166b2fdf65",
+        "section": "free",
+        "title": "Nexus Rumble: The Ultimate Showdown",
+        "url": "https://store.steampowered.com/app/3027820/",
+        "message_id": "1586815002277585006",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-27T18:36:18.484239+00:00",
+        "description": "Free 30-player party game where every round is a different mini-game. Unmask the killer in Murder Mystery, dodge the UFOs in Alien Invasion, hide as a chair in Prop Hunt, race karts and survive the Backrooms. 38 mini-games, private lobbies, and cross-play between PC and Android."
+      },
+      {
+        "item_key": "36031786c8d40617",
+        "section": "free",
+        "title": "BLOCKPOST LEGACY",
+        "url": "https://store.steampowered.com/app/706990/",
+        "message_id": "1586815009239990435",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-27T18:36:20.112886+00:00",
+        "description": "Procedural cubic 3D-shooter in the best traditions of the genre. The game is a rich cocktail consisting of the most popular and functional gaming solutions. Customization of characters, opening cases and improving the existing arsenal — all this is available in the game now!"
+      },
+      {
+        "item_key": "83d1ebef4c82908e",
+        "section": "free",
+        "title": "Idle Hacking: An Inaction RPG",
+        "url": "https://store.steampowered.com/app/4453290/",
+        "message_id": "1586815016034635983",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-27T18:36:22.182493+00:00",
+        "description": "A persistent idle MMORPG, with a text-based hacking theme. Enjoy the \"Inaction RPG\" design philosophy by crafting equpiment using ARPG influenced prefix/suffix systems, build or join player managed syndicates, trade on the marketplace, and compete in community events."
+      },
+      {
+        "item_key": "2c950b382af796db",
+        "section": "free",
+        "title": "Infected Shelter",
+        "url": "https://store.steampowered.com/app/926390/",
+        "message_id": "1586815024398205030",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-27T18:36:23.802138+00:00",
+        "description": "Infected Shelter is an ultra-violent rogue-lite post-apocalyptic beat'em up. Singleplayer and co-op for up to four players."
+      },
+      {
+        "item_key": "1d2058c8559f7ea3",
+        "section": "free",
+        "title": "王于兴师/Order of Kings",
+        "url": "https://store.steampowered.com/app/4192650/",
+        "message_id": "1586815033218834596",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-27T18:36:26.000671+00:00",
+        "description": "Jump into a true real-time strategy, and fully 3D battles! Order of Kings is an MMO game mixing RTS and SLG. You can control massive troops, plan combining 3D terrain and physical collision effects, join in alliances with friends, compete with other server players, and build your own legend!"
+      },
+      {
+        "item_key": "cd12988bfcc6bd39",
+        "section": "paid",
+        "title": "Romestead",
+        "url": "https://store.steampowered.com/app/1805320/",
+        "message_id": "1586815047248642238",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-27T18:36:29.518957+00:00",
+        "description": "Rome has fallen! Rebuild civilization in this action-adventure survival game for 1-8 players. Fight hordes of the walking dead, build settlements, restore the Roman gods... or kick back and farm with friends."
+      },
+      {
+        "item_key": "74979fb40118b430",
+        "section": "paid",
+        "title": "Scavland",
+        "url": "https://store.steampowered.com/app/3373500/",
+        "message_id": "1586815055490711633",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-27T18:36:31.477862+00:00",
+        "description": "Survive a post-apocalyptic Soviet world alone or in online co-op for up to 4. Scavland is a hardcore top-down survival RPG: loot bunkers and deep caves, take dangerous jobs, build your reputation and customize your arsenal against mutants, hostile survivors, radiation and the deadly Mist."
+      },
+      {
+        "item_key": "e13aa1d838650155",
+        "section": "paid",
+        "title": "Ultimate Chicken Horse",
+        "url": "https://store.steampowered.com/app/386940/",
+        "message_id": "1586815063669604564",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-27T18:36:33.078961+00:00",
+        "description": "Ultimate Chicken Horse is a party platformer game where you build the level as you play, placing traps and hazards to screw your friends over, but trying not to screw yourself."
+      },
+      {
+        "item_key": "8664a9582f92ec8f",
+        "section": "paid",
+        "title": "LOCKDOWN Protocol",
+        "url": "https://store.steampowered.com/app/2780980/",
+        "message_id": "1586815070380228809",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-27T18:36:34.682365+00:00",
+        "description": "A first person social deduction game, combining real time action and communication, playable up to 16 players. While most players will cooperate to complete objectives to ensure victory, a small portion of dissidents will try their best to stop them at all cost, without being caught."
+      },
+      {
+        "item_key": "7eb7e41a23cda726",
+        "section": "paid",
+        "title": "How They Built the Pyramids",
+        "url": "https://store.steampowered.com/app/5458210/",
+        "message_id": "1586815077091254363",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-27T18:36:36.323780+00:00",
+        "description": "A chaotic online co-op building game for 1–8 players. Make bricks, build a giant pyramid and turn a small operation into a massive automated production line. Work together, hire help and find increasingly ridiculous ways to get those bricks to the top."
       }
     ]
   }
