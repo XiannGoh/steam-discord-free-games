@@ -1,145 +1,4 @@
 {
-  "2026-11-26": {
-    "run_state": {
-      "section_headers": {
-        "free": {
-          "message_id": "1575637141654995036",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-26T22:19:28.992198+00:00"
-        },
-        "paid": {
-          "message_id": "1575637189625389201",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-26T22:19:40.421189+00:00"
-        }
-      },
-      "last_attempt_at_utc": "2026-11-26T22:19:23.171782+00:00",
-      "intro": {
-        "message_id": "1575637119706341437",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-26T22:19:27.209106+00:00"
-      },
-      "footer": {
-        "message_id": "1575637239151460443",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-26T22:19:51.980152+00:00"
-      },
-      "completed": true,
-      "completed_at_utc": "2026-11-26T22:19:53.185956+00:00"
-    },
-    "items": [
-      {
-        "item_key": "9f68107e115ac58a",
-        "section": "free",
-        "title": "Thunder Tier One",
-        "url": "https://store.steampowered.com/app/377300/",
-        "message_id": "1575637149162676407",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-26T22:19:30.818141+00:00",
-        "description": "Thunder Tier One is a realistic top-down shooter where you join an elite special operations team tasked with stopping a dangerous terrorist organization wreaking havoc across the fictional Eastern European country of Salobia."
-      },
-      {
-        "item_key": "7f2eef99465551f5",
-        "section": "free",
-        "title": "Star Conflict",
-        "url": "https://store.steampowered.com/app/212070/",
-        "message_id": "1575637157404610722",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-26T22:19:33.182963+00:00",
-        "description": "Star Conflict is a thrilling space action game that lets you take the helm of a combat starship and take part in large-scale battles. Build your own fleet and set out to explore the galaxy!"
-      },
-      {
-        "item_key": "83d1ebef4c82908e",
-        "section": "free",
-        "title": "Idle Hacking: An Inaction RPG",
-        "url": "https://store.steampowered.com/app/4453290/",
-        "message_id": "1575637166460117115",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-26T22:19:35.033811+00:00",
-        "description": "A persistent idle MMORPG, with a text-based hacking theme. Enjoy the \"Inaction RPG\" design philosophy by crafting equpiment using ARPG influenced prefix/suffix systems, build or join player managed syndicates, trade on the marketplace, and compete in community events."
-      },
-      {
-        "item_key": "cc5239aef1abeed5",
-        "section": "free",
-        "title": "Wheelchair Wizards",
-        "url": "https://store.steampowered.com/app/3832630/",
-        "message_id": "1575637174903250994",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-26T22:19:37.013206+00:00",
-        "description": "Wheelchair Wizards is a 2-8 player party game where you battle your friends while upgrading your wizard."
-      },
-      {
-        "item_key": "2965d5caf4c589eb",
-        "section": "free",
-        "title": "Jono",
-        "url": "https://store.steampowered.com/app/5257200/",
-        "message_id": "1575637182759051264",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-26T22:19:38.683093+00:00",
-        "description": "Work together to complete one million levels, one player at a time. Continue where the previous left off. Chat with others while you wait for your turn. How long will it take?"
-      },
-      {
-        "item_key": "dd8ebba758ac4f49",
-        "section": "paid",
-        "title": "Sephiria",
-        "url": "https://store.steampowered.com/app/2436940/",
-        "message_id": "1575637196789256344",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-26T22:19:42.171998+00:00",
-        "description": "Save Bunnyville from a doomed fate: a top-down action/RPG roguelite from the makers of Dungreed. Explore the depths of the tower, collect and upgrade artifacts, and defeat hordes of demons to keep your village safe."
-      },
-      {
-        "item_key": "d15862fcc0449659",
-        "section": "paid",
-        "title": "Heroes of Hammerwatch II",
-        "url": "https://store.steampowered.com/app/619820/",
-        "message_id": "1575637204535873728",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-26T22:19:45.429218+00:00",
-        "description": "A rogue-lite action-rpg that offers extensive persistent progression. Build your town, upgrade and equip your heroes, before taking on the ever-changing Dark Citadel - either solo or with a team of friends."
-      },
-      {
-        "item_key": "9121000d2c1eb5fa",
-        "section": "paid",
-        "title": "Backrooms: Escape Together",
-        "url": "https://store.steampowered.com/app/2141730/",
-        "message_id": "1575637217743999139",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-26T22:19:47.092226+00:00",
-        "description": "A visually lifelike co-op horror game for 1-6 people. Journey through 11 procedurally generated levels, using what's available to survive and progress deeper into the Backrooms."
-      },
-      {
-        "item_key": "b4bce9738198b4a7",
-        "section": "paid",
-        "title": "Killer Bean",
-        "url": "https://store.steampowered.com/app/1597080/",
-        "message_id": "1575637225083773090",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-26T22:19:48.705951+00:00",
-        "description": "You are Killer Bean, a rogue assassin coffee bean, who takes out the trash in this world, one bullet at a time. This is a first person / third person action roguelike."
-      },
-      {
-        "item_key": "2df30b7e589bf56e",
-        "section": "paid",
-        "title": "The Jackbox Party Starter",
-        "url": "https://store.steampowered.com/app/1755580/",
-        "message_id": "1575637231866220584",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-26T22:19:50.374428+00:00",
-        "description": "Get the party started with The Jackbox Party Starter! Featuring three updated titles: Quiplash 3, Trivia Murder Party 2 and Tee K.O., this starter pack is sure to entertain!"
-      }
-    ]
-  },
   "2026-11-27": {
     "run_state": {
       "section_headers": {
@@ -4371,6 +4230,147 @@
         "source_type": "paid_under_20",
         "posted_at": "2026-12-27T18:36:36.323780+00:00",
         "description": "A chaotic online co-op building game for 1–8 players. Make bricks, build a giant pyramid and turn a small operation into a massive automated production line. Work together, hire help and find increasingly ridiculous ways to get those bricks to the top."
+      }
+    ]
+  },
+  "2026-12-28": {
+    "run_state": {
+      "section_headers": {
+        "free": {
+          "message_id": "1587250975478124597",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-28T23:28:43.339705+00:00"
+        },
+        "paid": {
+          "message_id": "1587251028687061044",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-28T23:28:55.234448+00:00"
+        }
+      },
+      "last_attempt_at_utc": "2026-12-28T23:28:39.419805+00:00",
+      "intro": {
+        "message_id": "1587250964375797872",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-28T23:28:40.950336+00:00"
+      },
+      "footer": {
+        "message_id": "1587251077596717104",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-28T23:29:07.106032+00:00"
+      },
+      "completed": true,
+      "completed_at_utc": "2026-12-28T23:29:08.311214+00:00"
+    },
+    "items": [
+      {
+        "item_key": "7a1724acb16da7c3",
+        "section": "free",
+        "title": "Unturned",
+        "url": "https://store.steampowered.com/app/304930/",
+        "message_id": "1587250985812889600",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-28T23:28:45.805146+00:00",
+        "description": "Unturned is an open-world zombie survival sandbox game. As one of the few not yet turned, you must fight to remain among the living."
+      },
+      {
+        "item_key": "403862495ee9c4f8",
+        "section": "free",
+        "title": "Path of Exile",
+        "url": "https://store.steampowered.com/app/238960/",
+        "message_id": "1587250996009107589",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-28T23:28:47.732135+00:00",
+        "description": "You are an Exile, struggling to survive on the dark continent of Wraeclast, as you fight to earn power that will allow you to exact your revenge against those who wronged you. Path of Exile is an online Action RPG set in a dark fantasy world. The game is completely free and will never be pay-to-win."
+      },
+      {
+        "item_key": "155f3cf7f568e8b3",
+        "section": "free",
+        "title": "War Selection",
+        "url": "https://store.steampowered.com/app/1022450/",
+        "message_id": "1587251004175286322",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-28T23:28:49.726962+00:00",
+        "description": "War Selection is a compelling RTS game featuring base building, resource extraction and warfare. Evolve from a stone age tribe to a distinct industrial nation with unique game mechanics and battle for supremacy with dozens of players on a unique procedurally generated map."
+      },
+      {
+        "item_key": "6b3fc02e8112cd09",
+        "section": "free",
+        "title": "Goose Goose Duck",
+        "url": "https://store.steampowered.com/app/1568590/",
+        "message_id": "1587251012488528077",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-28T23:28:51.683619+00:00",
+        "description": "Goose Goose Duck is a game of social deduction for up to 16 players. Players are separated into different groups that are each assigned a different objective. Complete your team’s objective to win!"
+      },
+      {
+        "item_key": "04ef4f2a0de234bb",
+        "section": "free",
+        "title": "PUBG: BATTLEGROUNDS",
+        "url": "https://store.steampowered.com/app/578080/",
+        "message_id": "1587251020516298814",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-28T23:28:53.614170+00:00",
+        "description": "PUBG: BATTLEGROUNDS, the high-stakes winner-take-all shooter that started the Battle Royale craze, is free-to-play! Drop into diverse maps, loot unique weapons and supplies, and survive in an ever-shrinking zone where every turn could be your last."
+      },
+      {
+        "item_key": "aaabe8bc498dd077",
+        "section": "paid",
+        "title": "Scam With Your Friends",
+        "url": "https://store.steampowered.com/app/4954910/",
+        "message_id": "1587251035620253858",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-28T23:28:57.153711+00:00",
+        "description": "Run a scam call center with your friends. Use increasingly ridiculous schemes to trick AI callers out of their life savings. Hit your daily quota, cause chaos around the office, and survive a brutal performance review from your rageaholic boss."
+      },
+      {
+        "item_key": "8307dba7849cd278",
+        "section": "paid",
+        "title": "theHunter: Call of the Wild™",
+        "url": "https://store.steampowered.com/app/518790/",
+        "message_id": "1587251043266469971",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-28T23:28:59.104155+00:00",
+        "description": "Discover an authentic hunting game in a dynamic open world that reacts to your every move. Track prey, face unscripted encounters, and master the hunt alone or with friends."
+      },
+      {
+        "item_key": "8bf04724432cc55c",
+        "section": "paid",
+        "title": "Potato Please",
+        "url": "https://store.steampowered.com/app/5266240/",
+        "message_id": "1587251051499888753",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-28T23:29:01.294890+00:00",
+        "description": "A first-person potato peeling game. You have a knife. You have a bucket. You have a mountain of potatoes. Peel them with real physics. Cut thin, waste nothing. Buy better tools. Finish the pile."
+      },
+      {
+        "item_key": "26b4eb00f1c74c6e",
+        "section": "paid",
+        "title": "PowerWash Simulator 2",
+        "url": "https://store.steampowered.com/app/2968420/",
+        "message_id": "1587251060974686299",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-28T23:29:03.119288+00:00",
+        "description": "PowerWash Simulator is back, bubbling with fresh locations, soap-erior equipment and splashy features. Effortlessly transform soiled surroundings into clean, serene scenes, solo or with pals. Satisfaction is a spray away!"
+      },
+      {
+        "item_key": "d90f06d6fd71e362",
+        "section": "paid",
+        "title": "FINAL FANTASY XIV Online",
+        "url": "https://store.steampowered.com/app/39210/",
+        "message_id": "1587251068662710473",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-28T23:29:05.065433+00:00",
+        "description": "Join over 35 million adventurers worldwide and take part in an epic and ever-changing FINAL FANTASY. Experience an unforgettable story, exhilarating battles, and a myriad of captivating environments to explore."
       }
     ]
   }
