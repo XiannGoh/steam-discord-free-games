@@ -1,145 +1,4 @@
 {
-  "2026-11-27": {
-    "run_state": {
-      "section_headers": {
-        "free": {
-          "message_id": "1575996906683891825",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-27T22:09:03.541675+00:00"
-        },
-        "paid": {
-          "message_id": "1575996961171964016",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-27T22:09:16.697953+00:00"
-        }
-      },
-      "last_attempt_at_utc": "2026-11-27T22:08:58.819760+00:00",
-      "intro": {
-        "message_id": "1575996891412439102",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-27T22:09:01.834452+00:00"
-      },
-      "footer": {
-        "message_id": "1575997054860402852",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-27T22:09:41.037665+00:00"
-      },
-      "completed": true,
-      "completed_at_utc": "2026-11-27T22:09:42.243485+00:00"
-    },
-    "items": [
-      {
-        "item_key": "0af93b9f64b6af4c",
-        "section": "free",
-        "title": "Blood Strike",
-        "url": "https://store.steampowered.com/app/3199170/",
-        "message_id": "1575996913906618428",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-27T22:09:05.777715+00:00",
-        "description": "Gather your friends and dive into the action-packed Battle Royale, Squad Fight, or Hot Zone like there's no tomorrow! Blood Strike offers a wide range of playable Strikers, each with a unique active and passive ability letting you deploy drones, shield walls and everything in between."
-      },
-      {
-        "item_key": "7cbac6608de9d8af",
-        "section": "free",
-        "title": "Aniimo",
-        "url": "https://store.steampowered.com/app/4126040/",
-        "message_id": "1575996923209322496",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-27T22:09:07.549434+00:00",
-        "description": "Aniimo is a free-to-play, next-gen creature-catching open-world RPG. Explore the vast continent of Idyll, Twine with unique Aniimo, unlock new abilities. Travel to a sky-floating metropolis, meet other Pathfinders, and battle in exciting competitions. Choose your Aniimo and begin your epic journey!"
-      },
-      {
-        "item_key": "7a1724acb16da7c3",
-        "section": "free",
-        "title": "Unturned",
-        "url": "https://store.steampowered.com/app/304930/",
-        "message_id": "1575996930713063545",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-27T22:09:09.384987+00:00",
-        "description": "Unturned is an open-world zombie survival sandbox game. As one of the few not yet turned, you must fight to remain among the living."
-      },
-      {
-        "item_key": "403862495ee9c4f8",
-        "section": "free",
-        "title": "Path of Exile",
-        "url": "https://store.steampowered.com/app/238960/",
-        "message_id": "1575996938413801595",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-27T22:09:11.550536+00:00",
-        "description": "You are an Exile, struggling to survive on the dark continent of Wraeclast, as you fight to earn power that will allow you to exact your revenge against those who wronged you. Path of Exile is an online Action RPG set in a dark fantasy world. The game is completely free and will never be pay-to-win."
-      },
-      {
-        "item_key": "6b3fc02e8112cd09",
-        "section": "free",
-        "title": "Goose Goose Duck",
-        "url": "https://store.steampowered.com/app/1568590/",
-        "message_id": "1575996947574161640",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-27T22:09:14.761219+00:00",
-        "description": "Goose Goose Duck is a game of social deduction for up to 16 players. Players are separated into different groups that are each assigned a different objective. Complete your team’s objective to win!"
-      },
-      {
-        "item_key": "e1dff6efdeb289dd",
-        "section": "paid",
-        "title": "Conan Exiles Enhanced",
-        "url": "https://store.steampowered.com/app/440900/",
-        "message_id": "1575996969149665451",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-27T22:09:19.630094+00:00",
-        "description": "Conan Exiles Enhanced is an open world survival game set in the mythical lands of Hyboria, now fully upgraded to Unreal Engine 5 with stunning visuals and improved performance. SURVIVE, BUILD, and DOMINATE alone or with friends in a world brimming with adventure!"
-      },
-      {
-        "item_key": "6648359df71a90b6",
-        "section": "paid",
-        "title": "No Asteroids",
-        "url": "https://store.steampowered.com/app/5527800/",
-        "message_id": "1575996983951368403",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-27T22:09:25.220882+00:00",
-        "description": "An asteroid will hit Earth in 90 days. The government held a tender, and one miner came with his own pickaxe. He asked for no money and said the asteroid would pay for itself. Dig 5,000,000 m³ in first person, solo or in online co-op for up to 8. Sell the ore and buy ship guns that fire as you dig."
-      },
-      {
-        "item_key": "bdcbd99a05120d17",
-        "section": "paid",
-        "title": "The Isle",
-        "url": "https://store.steampowered.com/app/376210/",
-        "message_id": "1575997004981608468",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-27T22:09:27.668254+00:00",
-        "description": "Experience fierce open world survival gameplay as you attempt to stay alive on an unforgiving island inhabited by dinosaurs! Hunt. Grow. Survive."
-      },
-      {
-        "item_key": "6aee59dfae72d574",
-        "section": "paid",
-        "title": "PC Store Together",
-        "url": "https://store.steampowered.com/app/4990940/",
-        "message_id": "1575997014804664552",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-27T22:09:34.943218+00:00",
-        "description": "Run your own PC shop with friends! Build and repair computers, diagnose faulty parts, stock shelves, set prices, sell hardware and custom PCs, serve customers, manage orders, upgrade your store, unlock new components and grow your business together."
-      },
-      {
-        "item_key": "4b3a7ee77479bfa3",
-        "section": "paid",
-        "title": "SHRED A BILLION",
-        "url": "https://store.steampowered.com/app/5472080/",
-        "message_id": "1575997045779726457",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-27T22:09:36.880516+00:00",
-        "description": "SHRED A BILLION is a first-person incremental game about a mountain of money! Grab bills by hand, scoop them with a bucket, level up and feed a billion dollars to the shredder. Only 999,999,999 bills left to go!"
-      }
-    ]
-  },
   "2026-11-28": {
     "run_state": {
       "section_headers": {
@@ -4371,6 +4230,147 @@
         "source_type": "paid_under_20",
         "posted_at": "2026-12-28T23:29:05.065433+00:00",
         "description": "Join over 35 million adventurers worldwide and take part in an epic and ever-changing FINAL FANTASY. Experience an unforgettable story, exhilarating battles, and a myriad of captivating environments to explore."
+      }
+    ]
+  },
+  "2026-12-29": {
+    "run_state": {
+      "section_headers": {
+        "free": {
+          "message_id": "1587574370778353749",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-29T20:53:46.060400+00:00"
+        },
+        "paid": {
+          "message_id": "1587574415674056757",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-29T20:53:56.779670+00:00"
+        }
+      },
+      "last_attempt_at_utc": "2026-12-29T20:53:43.788866+00:00",
+      "intro": {
+        "message_id": "1587574363220222014",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-29T20:53:44.435324+00:00"
+      },
+      "footer": {
+        "message_id": "1587574469067673784",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-29T20:54:09.530873+00:00"
+      },
+      "completed": true,
+      "completed_at_utc": "2026-12-29T20:54:10.736881+00:00"
+    },
+    "items": [
+      {
+        "item_key": "1563beed7e9db9f8",
+        "section": "free",
+        "title": "FrontWars",
+        "url": "https://store.steampowered.com/app/4002270/",
+        "message_id": "1587574377904341022",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-29T20:53:47.893032+00:00",
+        "description": "FrontWars is a free-to-play multiplayer strategy game where hundreds of players battle for global domination! Build alliances, command armies, grow your economy, and unleash nuclear strikes to wipe your rivals off the map. No pay-to-win: only the strongest will rule the world."
+      },
+      {
+        "item_key": "4e1afa8cfe14d47c",
+        "section": "free",
+        "title": "Pixel Worlds: MMO Sandbox",
+        "url": "https://store.steampowered.com/app/636040/",
+        "message_id": "1587574385672462430",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-29T20:53:49.753603+00:00",
+        "description": "Pixel Worlds is a free-to-play sandbox MMO where players build worlds, craft items, explore dungeons, farm resources, and trade in a player-driven economy, all within a shared online universe rebuilt as a fresh start for a fair and stable long-term experience."
+      },
+      {
+        "item_key": "6d086f64a6fc3788",
+        "section": "free",
+        "title": "Godius Eternal War",
+        "url": "https://store.steampowered.com/app/4559140/",
+        "message_id": "1587574393293508731",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-29T20:53:51.443826+00:00",
+        "description": "A classic 2D pixel MMORPG inspired by the golden age of online RPGs. Join nation wars, explore an open multiplayer world, trade with players, battle in PvP, and experience a community-driven adventure that has continued since 1999."
+      },
+      {
+        "item_key": "97d163a3892a14c2",
+        "section": "free",
+        "title": "Poker Master - Texas Hold'em, Roulette, Blackjack, Baccarat, Omaha, Slots, Teen Patti, Mahjong, Landlord, Showhand, Bullfighting, Chinese poker",
+        "url": "https://store.steampowered.com/app/994910/",
+        "message_id": "1587574400180289579",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-29T20:53:53.247557+00:00",
+        "description": "Free chips!Including Texas Hold'em, Slots, Blackjack, Teen Patti, Omaha, Baccarat, Roulette, Mahjong, Landlord and more poker games."
+      },
+      {
+        "item_key": "639965f044516bb7",
+        "section": "free",
+        "title": "Marbles on Stream",
+        "url": "https://store.steampowered.com/app/1170970/",
+        "message_id": "1587574408094941277",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-29T20:53:55.112719+00:00",
+        "description": "The marble racing game your chat plays with you. Viewers type !play to drop in as their own marble, then race, battle, tilt and survive across dozens of tracks and modes. Stream it to your community, race on your own, or team up with friends. Free to play. Let's roll!"
+      },
+      {
+        "item_key": "1fd56795a17d7ba8",
+        "section": "paid",
+        "title": "Shift At Midnight",
+        "url": "https://store.steampowered.com/app/3722330/",
+        "message_id": "1587574422829539418",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-29T20:53:58.544495+00:00",
+        "description": "An online co-op detective horror for up to 3 players. Work together across randomly generated shifts to investigate your customers, as some are only pretending to be human. Make one mistake, and you’ll be forced to board up, set traps, and hide."
+      },
+      {
+        "item_key": "050a182498b86046",
+        "section": "paid",
+        "title": "MONSTER HUNTER RISE",
+        "url": "https://store.steampowered.com/app/1446780/",
+        "message_id": "1587574430207447110",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-29T20:54:00.523308+00:00",
+        "description": "Rise to the challenge and join the hunt! In Monster Hunter Rise, the latest installment in the award-winning and top-selling Monster Hunter series, you’ll become a hunter, explore brand new maps and use a variety of weapons to take down fearsome monsters as part of an all-new storyline."
+      },
+      {
+        "item_key": "782e51dff04df74a",
+        "section": "paid",
+        "title": "Call to Arms - Gates of Hell: Ostfront",
+        "url": "https://store.steampowered.com/app/400750/",
+        "message_id": "1587574438558310563",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-29T20:54:02.501316+00:00",
+        "description": "Call to Arms - Gates of Hell is a realistic RTS/ RTT game that offers endless replay value. Command all types of troops in historical singleplayer, dynamic campaign, PvP and PvE battles. Are you ready for some serious immersion in World War 2?"
+      },
+      {
+        "item_key": "88c4bdf410d9f4c5",
+        "section": "paid",
+        "title": "Teardown",
+        "url": "https://store.steampowered.com/app/1167630/",
+        "message_id": "1587574447022284992",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-29T20:54:04.738305+00:00",
+        "description": "Prepare the perfect heist in a fully destructible, simulated voxel world. Tear down walls with vehicles or use explosives to create your own shortcuts. Shape the environment to your advantage in the most creative ways you can imagine. Play solo or with up to 12 players in multiplayer."
+      },
+      {
+        "item_key": "6648359df71a90b6",
+        "section": "paid",
+        "title": "No Asteroids",
+        "url": "https://store.steampowered.com/app/5527800/",
+        "message_id": "1587574457764155613",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-29T20:54:07.616788+00:00",
+        "description": "An asteroid will hit Earth in 90 days. The government held a tender, and one miner came with his own pickaxe. He asked for no money and said the asteroid would pay for itself. Dig 5,000,000 m³ in first person, solo or in online co-op for up to 8. Sell the ore and buy ship guns that fire as you dig."
       }
     ]
   }
