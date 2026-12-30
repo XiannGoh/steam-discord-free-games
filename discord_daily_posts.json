@@ -1,161 +1,4 @@
 {
-  "2026-11-28": {
-    "run_state": {
-      "section_headers": {
-        "demo_playtest": {
-          "message_id": "1576341841245110443",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-28T20:59:42.224489+00:00"
-        },
-        "free": {
-          "message_id": "1576341855057084578",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-28T20:59:45.670232+00:00"
-        },
-        "paid": {
-          "message_id": "1576341914444239041",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-28T20:59:59.991025+00:00"
-        }
-      },
-      "last_attempt_at_utc": "2026-11-28T20:59:38.681490+00:00",
-      "intro": {
-        "message_id": "1576341827911684127",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-28T20:59:40.650400+00:00"
-      },
-      "footer": {
-        "message_id": "1576341968332652675",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-28T21:00:12.700472+00:00"
-      },
-      "completed": true,
-      "completed_at_utc": "2026-11-28T21:00:13.985134+00:00"
-    },
-    "items": [
-      {
-        "item_key": "0c474883904cc39e",
-        "section": "demo_playtest",
-        "title": "Hawthorn Proof-of-Concept Demo",
-        "url": "https://store.steampowered.com/app/4787870/",
-        "message_id": "1576341847792681062",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_demo_playtest",
-        "posted_at": "2026-11-28T20:59:43.931212+00:00",
-        "description": "Former developers from Bethesda, BioWare, and Naughty Dog bring you a sandbox RPG realm of anthropomorphic animals and fairy creatures. Play co-op or solo as you build a village of memorable NPCs, farm, craft, explore, and celebrate the seasons in an ever-changing world bigger than you."
-      },
-      {
-        "item_key": "97d163a3892a14c2",
-        "section": "free",
-        "title": "Poker Master - Texas Hold'em, Roulette, Blackjack, Baccarat, Omaha, Slots, Teen Patti, Mahjong, Landlord, Showhand, Bullfighting, Chinese poker",
-        "url": "https://store.steampowered.com/app/994910/",
-        "message_id": "1576341862619545602",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-28T20:59:48.414553+00:00",
-        "description": "Free chips!Including Texas Hold'em, Slots, Blackjack, Teen Patti, Omaha, Baccarat, Roulette, Mahjong, Landlord and more poker games."
-      },
-      {
-        "item_key": "639965f044516bb7",
-        "section": "free",
-        "title": "Marbles on Stream",
-        "url": "https://store.steampowered.com/app/1170970/",
-        "message_id": "1576341874040381470",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-28T20:59:50.587628+00:00",
-        "description": "The marble racing game your chat plays with you. Viewers type !play to drop in as their own marble, then race, battle, tilt and survive across dozens of tracks and modes. Stream it to your community, race on your own, or team up with friends. Free to play. Let's roll!"
-      },
-      {
-        "item_key": "1563beed7e9db9f8",
-        "section": "free",
-        "title": "FrontWars",
-        "url": "https://store.steampowered.com/app/4002270/",
-        "message_id": "1576341883259584573",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-28T20:59:54.085166+00:00",
-        "description": "FrontWars is a free-to-play multiplayer strategy game where hundreds of players battle for global domination! Build alliances, command armies, grow your economy, and unleash nuclear strikes to wipe your rivals off the map. No pay-to-win: only the strongest will rule the world."
-      },
-      {
-        "item_key": "155f3cf7f568e8b3",
-        "section": "free",
-        "title": "War Selection",
-        "url": "https://store.steampowered.com/app/1022450/",
-        "message_id": "1576341897562038482",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-28T20:59:55.927475+00:00",
-        "description": "War Selection is a compelling RTS game featuring base building, resource extraction and warfare. Evolve from a stone age tribe to a distinct industrial nation with unique game mechanics and battle for supremacy with dozens of players on a unique procedurally generated map."
-      },
-      {
-        "item_key": "ad87be601591caf7",
-        "section": "free",
-        "title": "Idle Clans",
-        "url": "https://store.steampowered.com/app/2103530/",
-        "message_id": "1576341905426350140",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-28T20:59:58.080101+00:00",
-        "description": "Idle Clans offers the classic MMORPG grind and experience we all know and love, but in a way that respects your time. Dozens of skills, clans, a player-driven economy, quests, bosses, raids and more. Frequently updated and shaped by the community."
-      },
-      {
-        "item_key": "a1f3607f408fcd54",
-        "section": "paid",
-        "title": "Deep Dish Dungeon",
-        "url": "https://store.steampowered.com/app/2871520/",
-        "message_id": "1576341922312622263",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-28T21:00:01.686860+00:00",
-        "description": "A survival exploration game where you navigate through a puzzly hand-crafted dungeon, with metroidvania and crafting elements. Unravel the enigmas of the dungeon’s depths solo or online co-op multiplayer."
-      },
-      {
-        "item_key": "3de2f752cefeb15c",
-        "section": "paid",
-        "title": "the cabin game",
-        "url": "https://store.steampowered.com/app/4406280/",
-        "message_id": "1576341929518440648",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-28T21:00:03.586109+00:00",
-        "description": "the cabin game is a 1-4 player, chaotic horror game where you are trapped inside a cabin and the only way out is through a game of cards. Just beware, as the cards you play have a surprising twist on this humble abode..."
-      },
-      {
-        "item_key": "de297b2fb39ed4c6",
-        "section": "paid",
-        "title": "Rekindled: Cozy Tavern Life",
-        "url": "https://store.steampowered.com/app/4156500/",
-        "message_id": "1576341937877950635",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-28T21:00:06.855052+00:00",
-        "description": "Rekindled is a co-op tavern game with a twist - there's no stress! Forage, Fish, Farm and Cook at your own pace, then decorate your dishes and tavern before welcoming your customers in."
-      },
-      {
-        "item_key": "7cbb99bf092cb898",
-        "section": "paid",
-        "title": "Squad",
-        "url": "https://store.steampowered.com/app/393380/",
-        "message_id": "1576341951177822339",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-28T21:00:08.882733+00:00",
-        "description": "Squad is a tactical FPS that provides authentic combat experiences through teamwork, communication, and realistic combat. It bridges the gap between arcade shooter and military realism with 100-player battles, combined-arms warfare, and base building."
-      },
-      {
-        "item_key": "65a7f77f97f0f2e5",
-        "section": "paid",
-        "title": "Need for Speed™ Heat",
-        "url": "https://store.steampowered.com/app/1222680/",
-        "message_id": "1576341959444799642",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-28T21:00:10.749904+00:00",
-        "description": "Hustle by day and risk it all at night in Need for Speed™ Heat Deluxe Edition, a white-knuckle street racer, where the lines of the law fade as the sun starts to set."
-      }
-    ]
-  },
   "2026-11-29": {
     "run_state": {
       "section_headers": {
@@ -4371,6 +4214,163 @@
         "source_type": "paid_under_20",
         "posted_at": "2026-12-29T20:54:07.616788+00:00",
         "description": "An asteroid will hit Earth in 90 days. The government held a tender, and one miner came with his own pickaxe. He asked for no money and said the asteroid would pay for itself. Dig 5,000,000 m³ in first person, solo or in online co-op for up to 8. Sell the ore and buy ship guns that fire as you dig."
+      }
+    ]
+  },
+  "2026-12-30": {
+    "run_state": {
+      "section_headers": {
+        "demo_playtest": {
+          "message_id": "1587928448263921857",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-30T20:20:45.354686+00:00"
+        },
+        "free": {
+          "message_id": "1587928466605604885",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-30T20:20:49.692970+00:00"
+        },
+        "paid": {
+          "message_id": "1587928522171613365",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-30T20:21:02.463833+00:00"
+        }
+      },
+      "last_attempt_at_utc": "2026-12-30T20:20:41.830565+00:00",
+      "intro": {
+        "message_id": "1587928438180946012",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-30T20:20:42.873313+00:00"
+      },
+      "footer": {
+        "message_id": "1587928573233340428",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-30T20:21:15.186304+00:00"
+      },
+      "completed": true,
+      "completed_at_utc": "2026-12-30T20:21:16.392669+00:00"
+    },
+    "items": [
+      {
+        "item_key": "422553a6a0c38f0c",
+        "section": "demo_playtest",
+        "title": "Muv-Luv Girls Garden",
+        "url": "https://store.steampowered.com/app/4789870/",
+        "message_id": "1587928458187641055",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_demo_playtest",
+        "posted_at": "2026-12-30T20:20:47.148104+00:00",
+        "description": "The latest Muv-Luv title, with over 800,000 copies sold worldwide! Become an amnesiac commander and lead girls piloting giant humanoid machines called \"MGs\" in this full-auto idle RPG. Explore the underground abyss known as the Maze and uncover the hidden truth behind the world."
+      },
+      {
+        "item_key": "a9e05ec88105319f",
+        "section": "free",
+        "title": "Ascenfell",
+        "url": "https://store.steampowered.com/app/5539860/",
+        "message_id": "1587928476424605806",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-30T20:20:51.636217+00:00",
+        "description": "A top-down pixel-art dungeon crawler for 1 to 4 players. Pick a Warrior, Ranger or Mage, survive waves of enemies, kill the boss on each floor and go deeper, with your own loot and a skill tree to build your hero."
+      },
+      {
+        "item_key": "b5af5604704bda00",
+        "section": "free",
+        "title": "Fate War",
+        "url": "https://store.steampowered.com/app/3581600/",
+        "message_id": "1587928484712292474",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-30T20:20:54.010026+00:00",
+        "description": "2025's latest epic strategy simulation game! Lead your Tribe in a vast world with dynamic seasons. Survive using your wit and uncover the secrets of a lost god."
+      },
+      {
+        "item_key": "dcfb1af7202023a9",
+        "section": "free",
+        "title": "Tanki Online",
+        "url": "https://store.steampowered.com/app/562010/",
+        "message_id": "1587928494934069308",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-30T20:20:56.615743+00:00",
+        "description": "Tanki Online is the free-to-play MMO-shooter with real-time PvP-battles. Throw yourself into furious tank battles shoulder to shoulder with other living players and master your skills – destroy enemy tanks, customize your futuristic armored vehicle and compete with tankers from all over the world."
+      },
+      {
+        "item_key": "cadc257b39432194",
+        "section": "free",
+        "title": "War Planet Online: Global Conquest",
+        "url": "https://store.steampowered.com/app/719640/",
+        "message_id": "1587928505335939114",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-30T20:20:58.500424+00:00",
+        "description": "Build your army, dominate your region and lead your alliance to conquer the globe!"
+      },
+      {
+        "item_key": "daf051a30c11f8df",
+        "section": "free",
+        "title": "SWORD OF JUSTICE",
+        "url": "https://store.steampowered.com/app/2782500/",
+        "message_id": "1587928513250328626",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-30T20:21:00.619729+00:00",
+        "description": "“Sword of Justice” is sparking a rebellion against outdated RPG builds! This groundbreaking Open World MMO defies tradition with stunning visuals and an immersive, lifelike atmosphere that deeply influences the game world. Step into \"The Pulsing Martial World\" and experience its breath-taking allure"
+      },
+      {
+        "item_key": "4bdd7dec1e05f34f",
+        "section": "paid",
+        "title": "World War Z",
+        "url": "https://store.steampowered.com/app/699130/",
+        "message_id": "1587928530208034959",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-30T20:21:04.757428+00:00",
+        "description": "World War Z is a heart-pounding co-op shooter for up to 4 players featuring massive swarms of hundreds of zombies, focused on fast-paced, gruesomely spectacular action and a new first-person mode."
+      },
+      {
+        "item_key": "ba330d77dd4afb4a",
+        "section": "paid",
+        "title": "Plants vs. Zombies™ Garden Warfare 2: Deluxe Edition",
+        "url": "https://store.steampowered.com/app/1922560/",
+        "message_id": "1587928539422793728",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-30T20:21:06.592738+00:00",
+        "description": "Ready the Peashooters and prepare for the craziest, funniest shooter in the universe: Plants vs. Zombies Garden Warfare 2."
+      },
+      {
+        "item_key": "e9650158f9c790c8",
+        "section": "paid",
+        "title": "Party Animals",
+        "url": "https://store.steampowered.com/app/1260320/",
+        "message_id": "1587928547127988354",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-30T20:21:08.354208+00:00",
+        "description": "Fight your friends as puppies, kittens and other fuzzy creatures in PARTY ANIMALS! Paw it out with your friends remotely, or huddle together for chaotic fun on the same screen. Interact with the world under our realistic physics engine. Did I mention PUPPIES?"
+      },
+      {
+        "item_key": "2e5df6d1552fd007",
+        "section": "paid",
+        "title": "Incursion Red River",
+        "url": "https://store.steampowered.com/app/2116120/",
+        "message_id": "1587928554623205376",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-30T20:21:10.510058+00:00",
+        "description": "IRR is a tactical PvE Co-Op extract shooter set in a de-stabilized and immersive modern-day Vietnam. As a PMC for a mysterious organization, deal with 3 factions that stand to gain from the chaos. Engage in ruthless combat, plan your deployment, and explore the world as your journey unfolds."
+      },
+      {
+        "item_key": "122d5cd5f545d6d0",
+        "section": "paid",
+        "title": "Overcooked! 2",
+        "url": "https://store.steampowered.com/app/728880/",
+        "message_id": "1587928563661672591",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-30T20:21:12.481098+00:00",
+        "description": "Overcooked returns with a brand-new helping of chaotic cooking action! Journey back to the Onion Kingdom and assemble your team of chefs in classic couch co-op or online play for up to four players. Hold onto your aprons… it’s time to save the world again!"
       }
     ]
   }
