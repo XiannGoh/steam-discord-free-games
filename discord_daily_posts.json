@@ -1,145 +1,4 @@
 {
-  "2026-11-29": {
-    "run_state": {
-      "section_headers": {
-        "free": {
-          "message_id": "1576709895645040793",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-29T21:22:13.888562+00:00"
-        },
-        "paid": {
-          "message_id": "1576709954683932883",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-11-29T21:22:27.351695+00:00"
-        }
-      },
-      "last_attempt_at_utc": "2026-11-29T21:22:09.859438+00:00",
-      "intro": {
-        "message_id": "1576709883179438121",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-29T21:22:11.601129+00:00"
-      },
-      "footer": {
-        "message_id": "1576710019469279492",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-11-29T21:22:42.914606+00:00"
-      },
-      "completed": true,
-      "completed_at_utc": "2026-11-29T21:22:44.120340+00:00"
-    },
-    "items": [
-      {
-        "item_key": "215024575597e491",
-        "section": "free",
-        "title": "Digimon Masters Online",
-        "url": "https://store.steampowered.com/app/537180/",
-        "message_id": "1576709905073570022",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-29T21:22:16.598202+00:00",
-        "description": "DMO is MMO featuring the ever-popular Digimon franchise. This long awaited game will feature a deeper RPG experience, enhanced graphics and adrenaline-pumping real-time combat. Both new and long-time Digimon fans can now immerse themselves into this new epic adventure with their very own Digimons."
-      },
-      {
-        "item_key": "b5af5604704bda00",
-        "section": "free",
-        "title": "Fate War",
-        "url": "https://store.steampowered.com/app/3581600/",
-        "message_id": "1576709916536873110",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-29T21:22:18.859764+00:00",
-        "description": "2025's latest epic strategy simulation game! Lead your Tribe in a vast world with dynamic seasons. Survive using your wit and uncover the secrets of a lost god."
-      },
-      {
-        "item_key": "dcfb1af7202023a9",
-        "section": "free",
-        "title": "Tanki Online",
-        "url": "https://store.steampowered.com/app/562010/",
-        "message_id": "1576709926338957522",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-29T21:22:21.346407+00:00",
-        "description": "Tanki Online is the free-to-play MMO-shooter with real-time PvP-battles. Throw yourself into furious tank battles shoulder to shoulder with other living players and master your skills – destroy enemy tanks, customize your futuristic armored vehicle and compete with tankers from all over the world."
-      },
-      {
-        "item_key": "cadc257b39432194",
-        "section": "free",
-        "title": "War Planet Online: Global Conquest",
-        "url": "https://store.steampowered.com/app/719640/",
-        "message_id": "1576709936191115405",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-29T21:22:23.468739+00:00",
-        "description": "Build your army, dominate your region and lead your alliance to conquer the globe!"
-      },
-      {
-        "item_key": "daf051a30c11f8df",
-        "section": "free",
-        "title": "SWORD OF JUSTICE",
-        "url": "https://store.steampowered.com/app/2782500/",
-        "message_id": "1576709945083044033",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-11-29T21:22:25.717901+00:00",
-        "description": "“Sword of Justice” is sparking a rebellion against outdated RPG builds! This groundbreaking Open World MMO defies tradition with stunning visuals and an immersive, lifelike atmosphere that deeply influences the game world. Step into \"The Pulsing Martial World\" and experience its breath-taking allure"
-      },
-      {
-        "item_key": "3f075733622b4252",
-        "section": "paid",
-        "title": "Overcooked! All You Can Eat",
-        "url": "https://store.steampowered.com/app/1243830/",
-        "message_id": "1576709961717911794",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-29T21:22:29.373848+00:00",
-        "description": "Experience all the Onion Kingdom has to offer, Overcooked! 1 & 2 infused with 4k goodness running at a smooth 60 FPS. Fully remastered and cooked up from scratch. Enjoy 200+ levels (22 new) and 80+ chefs (3 new), this is the ultimate Overcooked! experience."
-      },
-      {
-        "item_key": "fc3303a67cab4f26",
-        "section": "paid",
-        "title": "Guild Wars® Reforged",
-        "url": "https://store.steampowered.com/app/29720/",
-        "message_id": "1576709970177556550",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-29T21:22:31.282656+00:00",
-        "description": "Step into Guild Wars Reforged, the award-winning online roleplaying game enjoyed by millions, now re-energized with system enhancements and Steam Deck verified. Experience the complete saga— from the fall of Ascalon to the desperate stand against Nightfall. Your adventure is just getting started!"
-      },
-      {
-        "item_key": "ba330d77dd4afb4a",
-        "section": "paid",
-        "title": "Plants vs. Zombies™ Garden Warfare 2: Deluxe Edition",
-        "url": "https://store.steampowered.com/app/1922560/",
-        "message_id": "1576709978612437134",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-29T21:22:35.949481+00:00",
-        "description": "Ready the Peashooters and prepare for the craziest, funniest shooter in the universe: Plants vs. Zombies Garden Warfare 2."
-      },
-      {
-        "item_key": "0f1e409befc2afe0",
-        "section": "paid",
-        "title": "OPERATOR",
-        "url": "https://store.steampowered.com/app/1913370/",
-        "message_id": "1576709997595861103",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-29T21:22:37.758654+00:00",
-        "description": "In OPERATOR, you will play as an elite Tier 1 operator undergoing dangerous clandestine operations all over the globe. With a strategic, measured, and unforgiving style of gameplay. You are the tactical advantage, Good luck."
-      },
-      {
-        "item_key": "f3aa470bb2fa04b6",
-        "section": "paid",
-        "title": "Among Us",
-        "url": "https://store.steampowered.com/app/945360/",
-        "message_id": "1576710005326090312",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-11-29T21:22:40.165819+00:00",
-        "description": "An online and local party game of teamwork and betrayal for 4-15 players...in space!"
-      }
-    ]
-  },
   "2026-12-01": {
     "run_state": {
       "section_headers": {
@@ -4371,6 +4230,136 @@
         "source_type": "paid_under_20",
         "posted_at": "2026-12-30T20:21:12.481098+00:00",
         "description": "Overcooked returns with a brand-new helping of chaotic cooking action! Journey back to the Onion Kingdom and assemble your team of chefs in classic couch co-op or online play for up to four players. Hold onto your aprons… it’s time to save the world again!"
+      }
+    ]
+  },
+  "2026-12-31": {
+    "run_state": {
+      "section_headers": {
+        "free": {
+          "message_id": "1588295976396001282",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-31T20:41:10.521691+00:00"
+        },
+        "paid": {
+          "message_id": "1588296017479204917",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2026-12-31T20:41:19.941634+00:00"
+        }
+      },
+      "last_attempt_at_utc": "2026-12-31T20:41:07.552822+00:00",
+      "intro": {
+        "message_id": "1588295967185043587",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-31T20:41:08.444873+00:00"
+      },
+      "footer": {
+        "message_id": "1588296065092948142",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2026-12-31T20:41:31.257719+00:00"
+      },
+      "completed": true,
+      "completed_at_utc": "2026-12-31T20:41:32.462914+00:00"
+    },
+    "items": [
+      {
+        "item_key": "e991fbc22975fd93",
+        "section": "free",
+        "title": "Loamward",
+        "url": "https://store.steampowered.com/app/5464210/",
+        "message_id": "1588295984855650505",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-31T20:41:12.369163+00:00",
+        "description": "ALPHA: in active development, with patches most days. Shape a living world one spadeful at a time. Dig, level and pave the land, fell timber, mine deep veins and smith your own tools, raise houses piece by piece and found a settlement with your neighbors."
+      },
+      {
+        "item_key": "016e82147d0b491e",
+        "section": "free",
+        "title": "Bro Falls",
+        "url": "https://store.steampowered.com/app/1590320/",
+        "message_id": "1588295992732557528",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-31T20:41:14.392668+00:00",
+        "description": "Bro Falls is an asymmetric massively multiplayer party game with chaotic elements, trap activations and big Falls. Up-to 60 online players in a showdown party and only one who can get the victory. Play as Brokkoli to activate the traps or avoid them as a juicy food and win the rounds."
+      },
+      {
+        "item_key": "3c8026c927cc11c2",
+        "section": "free",
+        "title": "CosmicBreak Universal",
+        "url": "https://store.steampowered.com/app/1140620/",
+        "message_id": "1588296001184071902",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-31T20:41:16.486741+00:00",
+        "description": "CosmicBreak Universal is an MMO action game that lets you play massive battles of up to 30 vs 30 players using customizable robots and humanoids! Create your own original character and aim for victory with your allies!"
+      },
+      {
+        "item_key": "929e1ea46294e25f",
+        "section": "free",
+        "title": "Urban Rivals",
+        "url": "https://store.steampowered.com/app/715310/",
+        "message_id": "1588296009681735823",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2026-12-31T20:41:18.271464+00:00",
+        "description": "Build your gang from thousands of characters and challenge players from around the world. Collect and trade cards, manage your Pillz and master the art of bluffing in fast-paced battles where every decision can turn the tide."
+      },
+      {
+        "item_key": "fc3303a67cab4f26",
+        "section": "paid",
+        "title": "Guild Wars® Reforged",
+        "url": "https://store.steampowered.com/app/29720/",
+        "message_id": "1588296024202678413",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-31T20:41:21.767615+00:00",
+        "description": "Step into Guild Wars Reforged, the award-winning online roleplaying game enjoyed by millions, now re-energized with system enhancements and Steam Deck verified. Experience the complete saga— from the fall of Ascalon to the desperate stand against Nightfall. Your adventure is just getting started!"
+      },
+      {
+        "item_key": "3023cbc64464b02c",
+        "section": "paid",
+        "title": "Arctic Drive",
+        "url": "https://store.steampowered.com/app/4009490/",
+        "message_id": "1588296031810879558",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-31T20:41:23.866046+00:00",
+        "description": "Explore and survive in the Arctic, where your car is the only thing keeping you alive. Arctic Drive is a 1–4 player co-op survival sim set in a procedurally generated winter wilderness. Find supplies, repair your rig, and haul it all onwards with only one hope left: there must be safety out there."
+      },
+      {
+        "item_key": "9121000d2c1eb5fa",
+        "section": "paid",
+        "title": "Backrooms: Escape Together",
+        "url": "https://store.steampowered.com/app/2141730/",
+        "message_id": "1588296040648548496",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-31T20:41:25.766225+00:00",
+        "description": "A visually lifelike co-op horror game for 1-6 people. Journey through 11 procedurally generated levels, using what's available to survive and progress deeper into the Backrooms."
+      },
+      {
+        "item_key": "1f0c5c32095fcb67",
+        "section": "paid",
+        "title": "Pave The Universe",
+        "url": "https://store.steampowered.com/app/5551820/",
+        "message_id": "1588296048630309099",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-31T20:41:27.574396+00:00",
+        "description": "Your home planet sent you and your alien crew with one job: pave the whole planet, every last square metre. Dig, level, cut pavers to size, build factories and robots, and take over a wild little planet. Solo or with up to 8 friends."
+      },
+      {
+        "item_key": "a1f3607f408fcd54",
+        "section": "paid",
+        "title": "Deep Dish Dungeon",
+        "url": "https://store.steampowered.com/app/2871520/",
+        "message_id": "1588296056041377836",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2026-12-31T20:41:29.503673+00:00",
+        "description": "A survival exploration game where you navigate through a puzzly hand-crafted dungeon, with metroidvania and crafting elements. Unravel the enigmas of the dungeon’s depths solo or online co-op multiplayer."
       }
     ]
   }
