@@ -10417,6 +10417,44 @@
       },
       "completed": true,
       "completed_at_utc": "2026-12-31T05:31:57.135715+00:00"
+    },
+    "2027-01-01": {
+      "messages": {
+        "header": {
+          "message_id": "1588435550233170062",
+          "channel_id": "1492038691248410676"
+        },
+        "section:other": {
+          "message_id": "1588435555589431449",
+          "channel_id": "1492038691248410676"
+        },
+        "steam:3041230": {
+          "message_id": "1588435557825118316",
+          "channel_id": "1492038691248410676"
+        },
+        "empty:demo_playtest": {
+          "message_id": "1588435570252709900",
+          "channel_id": "1492038691248410676"
+        },
+        "empty:free_picks": {
+          "message_id": "1588435572442271905",
+          "channel_id": "1492038691248410676"
+        },
+        "empty:paid_picks": {
+          "message_id": "1588435574203879585",
+          "channel_id": "1492038691248410676"
+        },
+        "empty:creator_picks": {
+          "message_id": "1588435575042740361",
+          "channel_id": "1492038691248410676"
+        },
+        "footer": {
+          "message_id": "1588435577429168220",
+          "channel_id": "1492038691248410676"
+        }
+      },
+      "completed": true,
+      "completed_at_utc": "2027-01-01T05:55:53.628610+00:00"
     }
   },
   "previous_day_games": {
@@ -10434,14 +10472,14 @@
       "assignments": {
         "195462430535581708": {
           "status": "dropped",
-          "updated_at_utc": "2026-12-30T21:03:16.448809+00:00"
+          "updated_at_utc": "2026-12-31T21:12:26.932266+00:00"
         }
       },
       "archived": true,
       "created_at_utc": "2026-04-10T09:39:19.389733+00:00",
-      "updated_at_utc": "2026-12-30T21:03:16.448832+00:00",
+      "updated_at_utc": "2026-12-31T21:12:26.932286+00:00",
       "conflicting_users": [],
-      "last_activity_date": "2026-12-30"
+      "last_activity_date": "2026-12-31"
     },
     "url:https://www.instagram.com/p/dw6y_zjj2tc/": {
       "identity_key": "url:https://www.instagram.com/p/dw6y_zjj2tc/",
@@ -10457,14 +10495,14 @@
       "assignments": {
         "195462430535581708": {
           "status": "dropped",
-          "updated_at_utc": "2026-12-30T21:03:22.162681+00:00"
+          "updated_at_utc": "2026-12-31T21:12:33.221129+00:00"
         }
       },
       "archived": true,
       "created_at_utc": "2026-04-10T09:39:31.041650+00:00",
-      "updated_at_utc": "2026-12-30T21:03:22.162705+00:00",
+      "updated_at_utc": "2026-12-31T21:12:33.221154+00:00",
       "conflicting_users": [],
-      "last_activity_date": "2026-12-30"
+      "last_activity_date": "2026-12-31"
     },
     "steam:3716600": {
       "identity_key": "steam:3716600",
@@ -10480,14 +10518,14 @@
       "assignments": {
         "195462430535581708": {
           "status": "dropped",
-          "updated_at_utc": "2026-12-30T21:03:21.144148+00:00"
+          "updated_at_utc": "2026-12-31T21:12:32.434439+00:00"
         }
       },
       "archived": true,
       "created_at_utc": "2026-04-13T09:19:36.758638+00:00",
-      "updated_at_utc": "2026-12-30T21:03:21.144175+00:00",
+      "updated_at_utc": "2026-12-31T21:12:32.434462+00:00",
       "conflicting_users": [],
-      "last_activity_date": "2026-12-30"
+      "last_activity_date": "2026-12-31"
     },
     "steam:408400": {
       "identity_key": "steam:408400",
@@ -10503,14 +10541,14 @@
       "assignments": {
         "195462430535581708": {
           "status": "dropped",
-          "updated_at_utc": "2026-12-30T21:03:11.501332+00:00"
+          "updated_at_utc": "2026-12-31T21:12:21.334502+00:00"
         }
       },
       "archived": true,
       "created_at_utc": "2026-04-13T09:19:36.851684+00:00",
-      "updated_at_utc": "2026-12-30T21:03:11.501360+00:00",
+      "updated_at_utc": "2026-12-31T21:12:21.334531+00:00",
       "conflicting_users": [],
-      "last_activity_date": "2026-12-30"
+      "last_activity_date": "2026-12-31"
     },
     "url:https://www.instagram.com/p/dwrvg40brws/": {
       "identity_key": "url:https://www.instagram.com/p/dwrvg40brws/",
@@ -10526,14 +10564,14 @@
       "assignments": {
         "195462430535581708": {
           "status": "dropped",
-          "updated_at_utc": "2026-12-30T21:03:27.192990+00:00"
+          "updated_at_utc": "2026-12-31T21:12:38.705211+00:00"
         }
       },
       "archived": true,
       "created_at_utc": "2026-04-13T09:19:41.011252+00:00",
-      "updated_at_utc": "2026-12-30T21:03:27.193013+00:00",
+      "updated_at_utc": "2026-12-31T21:12:38.705234+00:00",
       "conflicting_users": [],
-      "last_activity_date": "2026-12-30"
+      "last_activity_date": "2026-12-31"
     },
     "url:https://www.instagram.com/p/dwrqgefhfmd/": {
       "identity_key": "url:https://www.instagram.com/p/dwrqgefhfmd/",
@@ -10549,14 +10587,14 @@
       "assignments": {
         "195462430535581708": {
           "status": "dropped",
-          "updated_at_utc": "2026-12-30T21:03:26.747203+00:00"
+          "updated_at_utc": "2026-12-31T21:12:38.181036+00:00"
         }
       },
       "archived": true,
       "created_at_utc": "2026-04-13T09:19:41.234758+00:00",
-      "updated_at_utc": "2026-12-30T21:03:26.747247+00:00",
+      "updated_at_utc": "2026-12-31T21:12:38.181061+00:00",
       "conflicting_users": [],
-      "last_activity_date": "2026-12-30"
+      "last_activity_date": "2026-12-31"
     },
     "steam:2422870": {
       "identity_key": "steam:2422870",
@@ -10568,13 +10606,13 @@
       "assignments": {
         "195462430535581708": {
           "status": "dropped",
-          "updated_at_utc": "2026-12-30T21:17:10.585665+00:00"
+          "updated_at_utc": "2026-12-31T21:26:27.553308+00:00"
         }
       },
       "archived": true,
       "created_at_utc": "2026-05-11T08:58:07.272764+00:00",
-      "updated_at_utc": "2026-12-30T21:17:10.585692+00:00",
-      "last_activity_date": "2026-12-30",
+      "updated_at_utc": "2026-12-31T21:26:27.553331+00:00",
+      "last_activity_date": "2026-12-31",
       "conflicting_users": []
     },
     "steam:2141730": {
@@ -10591,13 +10629,13 @@
       "assignments": {
         "195462430535581708": {
           "status": "dropped",
-          "updated_at_utc": "2026-12-30T21:16:59.071774+00:00"
+          "updated_at_utc": "2026-12-31T21:26:16.090237+00:00"
         }
       },
       "archived": true,
       "created_at_utc": "2026-05-12T02:54:35.624275+00:00",
-      "updated_at_utc": "2026-12-30T21:16:59.071806+00:00",
-      "last_activity_date": "2026-12-30",
+      "updated_at_utc": "2026-12-31T21:26:16.090262+00:00",
+      "last_activity_date": "2026-12-31",
       "conflicting_users": []
     },
     "steam:648800": {
@@ -10614,17 +10652,17 @@
       "assignments": {
         "195462430535581708": {
           "status": "dropped",
-          "updated_at_utc": "2026-12-30T21:16:58.654521+00:00"
+          "updated_at_utc": "2026-12-31T21:26:15.556849+00:00"
         },
         "137123568952672257": {
           "status": "dropped",
-          "updated_at_utc": "2026-12-30T21:17:21.989684+00:00"
+          "updated_at_utc": "2026-12-31T21:26:38.474853+00:00"
         }
       },
       "archived": true,
       "created_at_utc": "2026-05-12T02:54:41.069604+00:00",
-      "updated_at_utc": "2026-12-30T21:17:21.989707+00:00",
-      "last_activity_date": "2026-12-30",
+      "updated_at_utc": "2026-12-31T21:26:38.474877+00:00",
+      "last_activity_date": "2026-12-31",
       "conflicting_users": []
     },
     "steam:3643170": {
@@ -10641,13 +10679,13 @@
       "assignments": {
         "195462430535581708": {
           "status": "dropped",
-          "updated_at_utc": "2026-12-30T21:03:50.840912+00:00"
+          "updated_at_utc": "2026-12-31T21:13:01.786308+00:00"
         }
       },
       "archived": true,
       "created_at_utc": "2026-05-13T01:59:55.906699+00:00",
-      "updated_at_utc": "2026-12-30T21:03:50.840937+00:00",
-      "last_activity_date": "2026-12-30",
+      "updated_at_utc": "2026-12-31T21:13:01.786342+00:00",
+      "last_activity_date": "2026-12-31",
       "conflicting_users": []
     },
     "url:https://www.instagram.com/p/dynmtimtvfg/": {
@@ -10664,13 +10702,13 @@
       "assignments": {
         "195462430535581708": {
           "status": "dropped",
-          "updated_at_utc": "2026-12-30T21:03:55.979133+00:00"
+          "updated_at_utc": "2026-12-31T21:13:07.323715+00:00"
         }
       },
       "archived": true,
       "created_at_utc": "2026-05-13T01:59:56.299096+00:00",
-      "updated_at_utc": "2026-12-30T21:03:55.979157+00:00",
-      "last_activity_date": "2026-12-30",
+      "updated_at_utc": "2026-12-31T21:13:07.323740+00:00",
+      "last_activity_date": "2026-12-31",
       "conflicting_users": []
     },
     "steam:3041230": {
@@ -10683,11 +10721,11 @@
       "assignments": {
         "195462430535581708": {
           "status": "dropped",
-          "updated_at_utc": "2026-12-30T21:17:10.031514+00:00"
+          "updated_at_utc": "2026-12-31T21:26:27.096375+00:00"
         },
         "137123568952672257": {
           "status": "dropped",
-          "updated_at_utc": "2026-12-30T21:17:27.455930+00:00"
+          "updated_at_utc": "2026-12-31T21:26:44.018497+00:00"
         },
         "164270274928181248": {
           "status": "active",
@@ -10696,8 +10734,8 @@
       },
       "archived": false,
       "created_at_utc": "2026-05-13T02:00:36.917438+00:00",
-      "updated_at_utc": "2026-12-30T21:27:55.705297+00:00",
-      "last_activity_date": "2026-12-30",
+      "updated_at_utc": "2026-12-31T21:37:13.736684+00:00",
+      "last_activity_date": "2026-12-31",
       "conflicting_users": []
     },
     "steam:3527290": {
@@ -10714,13 +10752,13 @@
       "assignments": {
         "195462430535581708": {
           "status": "dropped",
-          "updated_at_utc": "2026-12-30T21:17:04.551763+00:00"
+          "updated_at_utc": "2026-12-31T21:26:21.584414+00:00"
         }
       },
       "archived": true,
       "created_at_utc": "2026-05-19T09:41:20.701657+00:00",
-      "updated_at_utc": "2026-12-30T21:17:04.551788+00:00",
-      "last_activity_date": "2026-12-30",
+      "updated_at_utc": "2026-12-31T21:26:21.584437+00:00",
+      "last_activity_date": "2026-12-31",
       "conflicting_users": []
     }
   },
