@@ -1,150 +1,4 @@
 {
-  "2026-12-01": {
-    "run_state": {
-      "section_headers": {
-        "free": {
-          "message_id": "1577168662303871037",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-12-01T03:45:11.838504+00:00"
-        },
-        "paid": {
-          "message_id": "1577168715835772979",
-          "channel_id": "592534544708796474",
-          "posted_at_utc": "2026-12-01T03:45:24.567348+00:00"
-        }
-      },
-      "last_attempt_at_utc": "2026-12-01T03:45:06.644033+00:00",
-      "intro": {
-        "message_id": "1577168643052277904",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-12-01T03:45:10.109750+00:00"
-      },
-      "footer": {
-        "message_id": "1577168765609713816",
-        "channel_id": "592534544708796474",
-        "posted_at_utc": "2026-12-01T03:45:36.537658+00:00"
-      },
-      "completed": true,
-      "completed_at_utc": "2026-12-01T03:45:37.741118+00:00"
-    },
-    "items": [
-      {
-        "item_key": "15d94962f28fe1b6",
-        "section": "free",
-        "title": "[2.0.3] MEH 🖥️",
-        "url": "https://store.steampowered.com/app/3065090/",
-        "message_id": "1577168669400629442",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-12-01T03:45:14.006448+00:00",
-        "description": "Meh is a game where you click on a computer to earn random computers from time to time. Collect them all!"
-      },
-      {
-        "item_key": "4c250c8ac610233e",
-        "section": "free",
-        "title": "Hot Meals Fast Wheels - Prologue",
-        "url": "https://store.steampowered.com/app/5167810/",
-        "message_id": "1577168678682763314",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-12-01T03:45:16.062608+00:00",
-        "description": "A co-op cooking game where small mistakes quickly turn into chaos. Go shopping, cook in your food truck, and drive through the city to deliver orders on time."
-      },
-      {
-        "item_key": "6a20104c09d6f033",
-        "section": "free",
-        "title": "Habbo Hotel: Origins",
-        "url": "https://store.steampowered.com/app/3809900/",
-        "message_id": "1577168686970568777",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-12-01T03:45:18.357803+00:00",
-        "description": "Habbo, as you remember it, now with everything it never had. Build rooms with free furniture in Creative, light them your way and hear the lamps click on. Catch fish, earn furniture and grow your own garden in the pixel hotel. Free to play."
-      },
-      {
-        "item_key": "a07d33379c8da5d8",
-        "section": "free",
-        "title": "Pixel Puzzles Ultimate Jigsaw Puzzles",
-        "url": "https://store.steampowered.com/app/351030/",
-        "message_id": "1577168696848293909",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-12-01T03:45:20.533355+00:00",
-        "description": "The Number 1 Jigsaw Puzzle Game."
-      },
-      {
-        "item_key": "aff21777cabefb9a",
-        "section": "free",
-        "title": "Nova: Space Armada",
-        "url": "https://store.steampowered.com/app/1108270/",
-        "message_id": "1577168706151252049",
-        "channel_id": "592534544708796474",
-        "source_type": "steam_free",
-        "posted_at": "2026-12-01T03:45:22.857289+00:00",
-        "description": "An exceptional sci-fi strategy game based on space adventure as its core."
-      },
-      {
-        "item_key": "200d78a98da95e85",
-        "section": "paid",
-        "title": "Finals Week ✍🏻",
-        "url": "https://store.steampowered.com/app/4715160/",
-        "message_id": "1577168722785865750",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-12-01T03:45:26.706681+00:00",
-        "description": "A 1-4 player co-op cheating simulator where you and your friends try to survive the final week of exams. Steal answers, elude the teacher, and use every tool in your cheating arsenal to graduate from school without studying a single page."
-      },
-      {
-        "item_key": "34759c5b9757946c",
-        "section": "paid",
-        "title": "Gunfire Reborn",
-        "url": "https://store.steampowered.com/app/1217060/",
-        "message_id": "1577168731686043759",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-12-01T03:45:28.806521+00:00",
-        "description": "Gunfire Reborn is a level-based adventure game featuring FPS, Roguelite and RPG. Players can control heroes with various abilities to experience diverse Build gameplay, use various weapons to explore procedurally-generated levels. You can play the game alone, or join 4-player coop."
-      },
-      {
-        "item_key": "eb3bc8b84efbea79",
-        "section": "paid",
-        "title": "Burglin' Gnomes",
-        "url": "https://store.steampowered.com/app/3844970/",
-        "message_id": "1577168740603142237",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-12-01T03:45:30.621996+00:00",
-        "description": "An online Co-op game about breaking into houses and causing havoc as a tiny gnome. Avoid danger, repurpose stolen household items, and complete tasks to meet the High-Gnome’s demands. Craft equipment and upgrade your home to make your missions easier and more successful."
-      },
-      {
-        "item_key": "3dfbd7d7c138a06e",
-        "section": "paid",
-        "title": "Funnel Runners",
-        "url": "https://store.steampowered.com/app/3712080/",
-        "message_id": "1577168748341895239",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-12-01T03:45:32.589907+00:00",
-        "description": "Trapped in a doomed city, you and up to 7 friends must scavenge parts, fix your van, and escape the brutal tornado that approaches. A first-person co-op survival game with escalating disasters and total environmental destruction."
-      },
-      {
-        "item_key": "32ee86ed44818c2c",
-        "section": "paid",
-        "title": "Injustice™ 2",
-        "url": "https://store.steampowered.com/app/627270/",
-        "message_id": "1577168756558401576",
-        "channel_id": "592534544708796474",
-        "source_type": "paid_under_20",
-        "posted_at": "2026-12-01T03:45:34.568043+00:00",
-        "description": "Build and power up the ultimate version of your favourite DC legends in INJUSTICE 2. This is your Legend. Your Journey. Your Injustice."
-      }
-    ],
-    "winners_state": {
-      "status": "skipped",
-      "skipped_reason": "no_eligible_winners",
-      "updated_at_utc": "2026-12-01T11:26:56.970732+00:00"
-    }
-  },
   "2026-12-02": {
     "run_state": {
       "section_headers": {
@@ -4360,6 +4214,147 @@
         "source_type": "paid_under_20",
         "posted_at": "2026-12-31T20:41:29.503673+00:00",
         "description": "A survival exploration game where you navigate through a puzzly hand-crafted dungeon, with metroidvania and crafting elements. Unravel the enigmas of the dungeon’s depths solo or online co-op multiplayer."
+      }
+    ]
+  },
+  "2027-01-01": {
+    "run_state": {
+      "section_headers": {
+        "free": {
+          "message_id": "1588662135335161898",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2027-01-01T20:56:09.236052+00:00"
+        },
+        "paid": {
+          "message_id": "1588662177550835845",
+          "channel_id": "592534544708796474",
+          "posted_at_utc": "2027-01-01T20:56:19.411487+00:00"
+        }
+      },
+      "last_attempt_at_utc": "2027-01-01T20:56:05.803844+00:00",
+      "intro": {
+        "message_id": "1588662122685145119",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2027-01-01T20:56:07.698339+00:00"
+      },
+      "footer": {
+        "message_id": "1588662223742566422",
+        "channel_id": "592534544708796474",
+        "posted_at_utc": "2027-01-01T20:56:30.550140+00:00"
+      },
+      "completed": true,
+      "completed_at_utc": "2027-01-01T20:56:31.754846+00:00"
+    },
+    "items": [
+      {
+        "item_key": "a6c8d31e0bcfdf8f",
+        "section": "free",
+        "title": "Warpscape",
+        "url": "https://store.steampowered.com/app/5053190/",
+        "message_id": "1588662141798449302",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2027-01-01T20:56:10.885181+00:00",
+        "description": "An open-world space MMORPG with no-target combat. You fly the ship and aim yourself, travel between sectors, take on bosses and dungeons with friends, fight in the arena and build your clan's base."
+      },
+      {
+        "item_key": "9f68107e115ac58a",
+        "section": "free",
+        "title": "Thunder Tier One",
+        "url": "https://store.steampowered.com/app/377300/",
+        "message_id": "1588662148748415048",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2027-01-01T20:56:12.510554+00:00",
+        "description": "Thunder Tier One is a realistic top-down shooter where you join an elite special operations team tasked with stopping a dangerous terrorist organization wreaking havoc across the fictional Eastern European country of Salobia."
+      },
+      {
+        "item_key": "89b72d8958715a24",
+        "section": "free",
+        "title": "Kaetram",
+        "url": "https://store.steampowered.com/app/2716120/",
+        "message_id": "1588662155530735666",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2027-01-01T20:56:14.328034+00:00",
+        "description": "A cross-platform 2D pixel-based MMORPG set in medieval times with many turns and twists to spice up your adventure. Join other players in your adventure of defeating bosses, completing quests, discovering achievements, and so much more."
+      },
+      {
+        "item_key": "0f825384f112e585",
+        "section": "free",
+        "title": "Stellar Odyssey",
+        "url": "https://store.steampowered.com/app/4629900/",
+        "message_id": "1588662163206312056",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2027-01-01T20:56:15.943954+00:00",
+        "description": "An Idle Space MMORPG where you progress at your own pace, but the universe is built together. Explore a procedural galaxy of nearly 50 million star systems alone — or join a Squadron to pool resources, raise space stations, upgrade shared buildings, and expand across the stars as one."
+      },
+      {
+        "item_key": "2cf0bdc43af3972f",
+        "section": "free",
+        "title": "Goddess Cultivation: Idle RPG",
+        "url": "https://store.steampowered.com/app/5179280/",
+        "message_id": "1588662170042900641",
+        "channel_id": "592534544708796474",
+        "source_type": "steam_free",
+        "posted_at": "2027-01-01T20:56:17.792955+00:00",
+        "description": "Goddess Cultivation: Idle RPG is a fantasy idle JRPG. Summon goddesses, forge bonds, fight goblins & minotaurs, and uncover a conspiracy. It blends turn-based combat, collection & customization, balancing tactics with relaxed offline growth."
+      },
+      {
+        "item_key": "12a25d8f4a7183f3",
+        "section": "paid",
+        "title": "UNFIT",
+        "url": "https://store.steampowered.com/app/5402540/",
+        "message_id": "1588662184517312676",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2027-01-01T20:56:21.091691+00:00",
+        "description": "A party game for 2–8 friends where your friends are your worst enemies. 40+ short, deadly trials: shove, set up, trick and survive. Only one wins."
+      },
+      {
+        "item_key": "66a7d79dd0d186b6",
+        "section": "paid",
+        "title": "Species: Unknown",
+        "url": "https://store.steampowered.com/app/2747330/",
+        "message_id": "1588662191639494763",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2027-01-01T20:56:23.009351+00:00",
+        "description": "Species: Unknown is a 1 to 4 players co-op survival horror. Complete high-risk missions aboard an abandoned ship while being hunted by an unknown creature. Survive and upgrade your gear to face each new threat that lurks in the dark."
+      },
+      {
+        "item_key": "1b35e22b671eba22",
+        "section": "paid",
+        "title": "Riders Republic",
+        "url": "https://store.steampowered.com/app/2290180/",
+        "message_id": "1588662199717470268",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2027-01-01T20:56:24.789736+00:00",
+        "description": "Jump into a massive multiplayer playground! Bike, ski, snowboard, or wingsuit across an open world sports paradise where the rules are yours to make or break."
+      },
+      {
+        "item_key": "1bc1a4d3c7f5056d",
+        "section": "paid",
+        "title": "Act Normal",
+        "url": "https://store.steampowered.com/app/4929280/",
+        "message_id": "1588662207007170671",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2027-01-01T20:56:26.558419+00:00",
+        "description": "Everyone looks like an NPC. Some of them are players. Blend in, spot the others, and outsmart your opponents across chaotic multiplayer game modes. Just remember one thing: Act Normal."
+      },
+      {
+        "item_key": "63c96828ed2fdb77",
+        "section": "paid",
+        "title": "Chained Together",
+        "url": "https://store.steampowered.com/app/2567870/",
+        "message_id": "1588662214276153537",
+        "channel_id": "592534544708796474",
+        "source_type": "paid_under_20",
+        "posted_at": "2027-01-01T20:56:28.671991+00:00",
+        "description": "Climb up from the depths of Hell. Scale various worlds solo or chained together with your friends in the 1-4 player platforming sensation."
       }
     ]
   }
